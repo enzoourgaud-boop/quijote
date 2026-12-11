@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "pres-pos-mi-padre",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "posesivos"
+    ],
+    "level": 1,
+    "label": "Le bon possessif",
+    "prompt": "___ padre se llama Juan. (mon)",
+    "answer": "Mi",
+    "accept": [],
+    "distractors": [
+      "Mis",
+      "Tu",
+      "Su"
+    ],
+    "writable": true,
+    "translation": "Mon père s’appelle Juan.",
+    "explanation": "Possessifs : mi / mis (mon, ma / mes) · tu / tus (ton, ta / tes) · su / sus (son, sa / ses). Au pluriel : mis, tus, sus.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-pos-mis-hermanos",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "posesivos"
+    ],
+    "level": 1,
+    "label": "Le bon possessif",
+    "prompt": "___ hermanos son altos. (mes)",
+    "answer": "Mis",
+    "accept": [],
+    "distractors": [
+      "Mi",
+      "Tus",
+      "Sus"
+    ],
+    "writable": true,
+    "translation": "Mes frères sont grands.",
+    "explanation": "Possessifs : mi / mis (mon, ma / mes) · tu / tus (ton, ta / tes) · su / sus (son, sa / ses). Au pluriel : mis, tus, sus.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-pos-tu-madre",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "posesivos"
+    ],
+    "level": 1,
+    "label": "Le bon possessif",
+    "prompt": "¿Cómo se llama ___ madre? (ta)",
+    "answer": "tu",
+    "accept": [],
+    "distractors": [
+      "tus",
+      "mi",
+      "su"
+    ],
+    "writable": true,
+    "translation": "Comment s’appelle ta mère ?",
+    "explanation": "Possessifs : mi / mis (mon, ma / mes) · tu / tus (ton, ta / tes) · su / sus (son, sa / ses). Au pluriel : mis, tus, sus.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-pos-tus-primos",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "posesivos"
+    ],
+    "level": 2,
+    "label": "Le bon possessif",
+    "prompt": "¿Son ___ primos? (tes)",
+    "answer": "tus",
+    "accept": [],
+    "distractors": [
+      "tu",
+      "mis",
+      "sus"
+    ],
+    "writable": true,
+    "translation": "Ce sont tes cousins ?",
+    "explanation": "Possessifs : mi / mis (mon, ma / mes) · tu / tus (ton, ta / tes) · su / sus (son, sa / ses). Au pluriel : mis, tus, sus.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-pos-su-hermano",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "posesivos"
+    ],
+    "level": 2,
+    "label": "Le bon possessif",
+    "prompt": "Ana y ___ hermano son rubios. (son)",
+    "answer": "su",
+    "accept": [],
+    "distractors": [
+      "sus",
+      "mi",
+      "tu"
+    ],
+    "writable": true,
+    "translation": "Ana et son frère sont blonds.",
+    "explanation": "Possessifs : mi / mis (mon, ma / mes) · tu / tus (ton, ta / tes) · su / sus (son, sa / ses). Au pluriel : mis, tus, sus.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-pos-sus-abuelos",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "posesivos"
+    ],
+    "level": 2,
+    "label": "Le bon possessif",
+    "prompt": "Pedro vive con ___ abuelos. (ses)",
+    "answer": "sus",
+    "accept": [],
+    "distractors": [
+      "su",
+      "mis",
+      "tus"
+    ],
+    "writable": true,
+    "translation": "Pedro vit avec ses grands-parents.",
+    "explanation": "Possessifs : mi / mis (mon, ma / mes) · tu / tus (ton, ta / tes) · su / sus (son, sa / ses). Au pluriel : mis, tus, sus.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-pos-mi-abuela",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "posesivos"
+    ],
+    "level": 1,
+    "label": "Le bon possessif",
+    "prompt": "___ abuela tiene el pelo blanco. (ma)",
+    "answer": "Mi",
+    "accept": [],
+    "distractors": [
+      "Mis",
+      "Su",
+      "Tus"
+    ],
+    "writable": true,
+    "translation": "Ma grand-mère a les cheveux blancs.",
+    "explanation": "Possessifs : mi / mis (mon, ma / mes) · tu / tus (ton, ta / tes) · su / sus (son, sa / ses). Au pluriel : mis, tus, sus.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-pos-sus-hijos",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "posesivos"
+    ],
+    "level": 3,
+    "label": "Le bon possessif",
+    "prompt": "Mi tía y ___ hijos llevan gafas. (ses)",
+    "answer": "sus",
+    "accept": [],
+    "distractors": [
+      "su",
+      "mis",
+      "tus"
+    ],
+    "writable": true,
+    "translation": "Ma tante et ses enfants portent des lunettes.",
+    "explanation": "Possessifs : mi / mis (mon, ma / mes) · tu / tus (ton, ta / tes) · su / sus (son, sa / ses). Au pluriel : mis, tus, sus.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-esta-madre",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 1,
+    "prompt": "___ es mi madre.",
+    "answer": "Esta",
+    "accept": [],
+    "distractors": [
+      "Este",
+      "Estos",
+      "Estas"
+    ],
+    "writable": true,
+    "translation": "Voici ma mère.",
+    "explanation": "Este (masculin) / Esta (féminin) / Estos, Estas (pluriel) : « Esta es mi madre ».",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-este-padre",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 1,
+    "prompt": "___ es mi padre.",
+    "answer": "Este",
+    "accept": [],
+    "distractors": [
+      "Esta",
+      "Estos",
+      "Estas"
+    ],
+    "writable": true,
+    "translation": "Voici mon père.",
+    "explanation": "« Este es mi padre » (masculin singulier).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-estos-abuelos",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 2,
+    "prompt": "___ son mis abuelos.",
+    "answer": "Estos",
+    "accept": [],
+    "distractors": [
+      "Este",
+      "Esta",
+      "Estas"
+    ],
+    "writable": true,
+    "translation": "Voici mes grands-parents.",
+    "explanation": "« Estos son mis abuelos » (pluriel).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-te-presento",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 1,
+    "prompt": "Te ___ a mi familia.",
+    "answer": "presento",
+    "accept": [],
+    "distractors": [
+      "presenta",
+      "presentas",
+      "llamo"
+    ],
+    "writable": true,
+    "translation": "Je te présente ma famille.",
+    "explanation": "presentar, yo → presento : « Te presento a mi familia ».",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-se-llama",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 1,
+    "prompt": "Mi hermano ___ llama Luis.",
+    "answer": "se",
+    "accept": [],
+    "distractors": [
+      "me",
+      "te",
+      "es"
+    ],
+    "writable": true,
+    "translation": "Mon frère s’appelle Luis.",
+    "explanation": "Pour quelqu’un d’autre : se llama.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-me-llamo",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 1,
+    "prompt": "Hola, ___ llamo Lucía.",
+    "answer": "me",
+    "accept": [],
+    "distractors": [
+      "se",
+      "te",
+      "mi"
+    ],
+    "writable": true,
+    "translation": "Bonjour, je m’appelle Lucía.",
+    "explanation": "Pour soi : me llamo.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-dos-hermanos",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 1,
+    "prompt": "Tengo ___ hermanos: Luis y Eva. (deux)",
+    "answer": "dos",
+    "accept": [],
+    "distractors": [
+      "tres",
+      "un",
+      "cuatro"
+    ],
+    "writable": true,
+    "translation": "J'ai deux frères et sœurs : Luis et Eva.",
+    "explanation": "dos = deux.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-hijo-unico",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 2,
+    "prompt": "No tengo hermanos: soy hija ___.",
+    "answer": "única",
+    "accept": [],
+    "distractors": [
+      "único",
+      "mayor",
+      "menor"
+    ],
+    "writable": true,
+    "translation": "Je n'ai pas de frères et sœurs : je suis fille unique.",
+    "explanation": "hijo único (garçon) / hija única (fille).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-mayor",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 3,
+    "prompt": "Mi hermano ___ tiene veinte años. (aîné)",
+    "answer": "mayor",
+    "accept": [],
+    "distractors": [
+      "menor",
+      "único",
+      "alto"
+    ],
+    "writable": true,
+    "translation": "Mon frère aîné a vingt ans.",
+    "explanation": "el hermano mayor = le grand frère ; el hermano menor = le petit frère.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-somos-cinco",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 3,
+    "prompt": "En mi familia ___ cinco: mis padres, mis dos hermanos y yo.",
+    "answer": "somos",
+    "accept": [],
+    "distractors": [
+      "son",
+      "tenemos",
+      "sois"
+    ],
+    "writable": true,
+    "translation": "Dans ma famille, nous sommes cinq : mes parents, mes deux frères et sœurs et moi.",
+    "explanation": "« Somos cinco » = nous sommes cinq (SER, nosotros).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-preg-cuantos-hermanos",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "preguntas"
+    ],
+    "level": 1,
+    "label": "Complète la question",
+    "prompt": "¿___ hermanos tienes? — Tengo tres.",
+    "answer": "Cuántos",
+    "accept": [],
+    "distractors": [
+      "Quién",
+      "Cómo",
+      "Dónde"
+    ],
+    "writable": true,
+    "translation": "Combien de frères et sœurs as-tu ? — J’en ai trois.",
+    "explanation": "Les questions : ¿Quién? = qui ? · ¿Cómo? = comment ? · ¿Cuántos / Cuántas? = combien ? · ¿Dónde? = où ? Attention à l’accent.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-preg-como-padre",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "preguntas"
+    ],
+    "level": 1,
+    "label": "Complète la question",
+    "prompt": "¿___ es tu padre? — Es alto y moreno.",
+    "answer": "Cómo",
+    "accept": [],
+    "distractors": [
+      "Quién",
+      "Cuántos",
+      "Dónde"
+    ],
+    "writable": true,
+    "translation": "Comment est ton père ? — Il est grand et brun.",
+    "explanation": "Les questions : ¿Quién? = qui ? · ¿Cómo? = comment ? · ¿Cuántos / Cuántas? = combien ? · ¿Dónde? = où ? Attention à l’accent.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-preg-como-madre",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "preguntas"
+    ],
+    "level": 1,
+    "label": "Complète la question",
+    "prompt": "¿___ se llama tu madre? — Se llama Ana.",
+    "answer": "Cómo",
+    "accept": [],
+    "distractors": [
+      "Quién",
+      "Cuántos",
+      "Dónde"
+    ],
+    "writable": true,
+    "translation": "Comment s’appelle ta mère ? — Elle s’appelle Ana.",
+    "explanation": "Les questions : ¿Quién? = qui ? · ¿Cómo? = comment ? · ¿Cuántos / Cuántas? = combien ? · ¿Dónde? = où ? Attention à l’accent.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-preg-cuantos-anos",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "preguntas"
+    ],
+    "level": 2,
+    "label": "Complète la question",
+    "prompt": "¿___ años tiene tu abuela? — Tiene setenta años.",
+    "answer": "Cuántos",
+    "accept": [],
+    "distractors": [
+      "Quién",
+      "Cómo",
+      "Dónde"
+    ],
+    "writable": true,
+    "translation": "Quel âge a ta grand-mère ? — Elle a soixante-dix ans.",
+    "explanation": "Les questions : ¿Quién? = qui ? · ¿Cómo? = comment ? · ¿Cuántos / Cuántas? = combien ? · ¿Dónde? = où ? Attention à l’accent.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-preg-quien",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "preguntas"
+    ],
+    "level": 2,
+    "label": "Complète la question",
+    "prompt": "¿___ es él? — Es mi tío Tomás.",
+    "answer": "Quién",
+    "accept": [],
+    "distractors": [
+      "Cómo",
+      "Cuántos",
+      "Dónde"
+    ],
+    "writable": true,
+    "translation": "Qui est-ce ? — C’est mon oncle Tomás.",
+    "explanation": "Les questions : ¿Quién? = qui ? · ¿Cómo? = comment ? · ¿Cuántos / Cuántas? = combien ? · ¿Dónde? = où ? Attention à l’accent.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-preg-donde",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "preguntas"
+    ],
+    "level": 2,
+    "label": "Complète la question",
+    "prompt": "¿___ viven tus abuelos? — Viven en un pueblo.",
+    "answer": "Dónde",
+    "accept": [],
+    "distractors": [
+      "Quién",
+      "Cómo",
+      "Cuántos"
+    ],
+    "writable": true,
+    "translation": "Où habitent tes grands-parents ? — Ils habitent dans un village.",
+    "explanation": "Les questions : ¿Quién? = qui ? · ¿Cómo? = comment ? · ¿Cuántos / Cuántas? = combien ? · ¿Dónde? = où ? Attention à l’accent.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-preg-como-ojos",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "preguntas"
+    ],
+    "level": 3,
+    "label": "Complète la question",
+    "prompt": "¿___ tiene los ojos tu hermana? — Los tiene verdes.",
+    "answer": "Cómo",
+    "accept": [],
+    "distractors": [
+      "Quién",
+      "Cuántos",
+      "Dónde"
+    ],
+    "writable": true,
+    "translation": "Comment sont les yeux de ta sœur ? — Elle les a verts.",
+    "explanation": "Les questions : ¿Quién? = qui ? · ¿Cómo? = comment ? · ¿Cuántos / Cuántas? = combien ? · ¿Dónde? = où ? Attention à l’accent.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-num-20",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "numeros"
+    ],
+    "level": 1,
+    "label": "Les nombres et l’âge",
+    "prompt": "Mi abuelo tiene 20 años. Comment dit-on 20 en espagnol ?",
+    "promptLang": "fr",
+    "answer": "veinte",
+    "accept": [],
+    "distractors": [
+      "treinta",
+      "cincuenta",
+      "setenta"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "20 = veinte.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-num-30",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "numeros"
+    ],
+    "level": 1,
+    "label": "Les nombres et l’âge",
+    "prompt": "Mi abuelo tiene 30 años. Comment dit-on 30 en espagnol ?",
+    "promptLang": "fr",
+    "answer": "treinta",
+    "accept": [],
+    "distractors": [
+      "cuarenta",
+      "sesenta",
+      "ochenta"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "30 = treinta.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-num-40",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "numeros"
+    ],
+    "level": 1,
+    "label": "Les nombres et l’âge",
+    "prompt": "Mi abuelo tiene 40 años. Comment dit-on 40 en espagnol ?",
+    "promptLang": "fr",
+    "answer": "cuarenta",
+    "accept": [],
+    "distractors": [
+      "cincuenta",
+      "setenta",
+      "noventa"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "40 = cuarenta.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-num-50",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "numeros"
+    ],
+    "level": 1,
+    "label": "Les nombres et l’âge",
+    "prompt": "Mi abuelo tiene 50 años. Comment dit-on 50 en espagnol ?",
+    "promptLang": "fr",
+    "answer": "cincuenta",
+    "accept": [],
+    "distractors": [
+      "sesenta",
+      "ochenta",
+      "veinte"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "50 = cincuenta.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-num-60",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "numeros"
+    ],
+    "level": 2,
+    "label": "Les nombres et l’âge",
+    "prompt": "Mi abuelo tiene 60 años. Comment dit-on 60 en espagnol ?",
+    "promptLang": "fr",
+    "answer": "sesenta",
+    "accept": [],
+    "distractors": [
+      "setenta",
+      "noventa",
+      "treinta"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "60 = sesenta.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-num-70",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "numeros"
+    ],
+    "level": 2,
+    "label": "Les nombres et l’âge",
+    "prompt": "Mi abuelo tiene 70 años. Comment dit-on 70 en espagnol ?",
+    "promptLang": "fr",
+    "answer": "setenta",
+    "accept": [],
+    "distractors": [
+      "ochenta",
+      "veinte",
+      "cuarenta"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "70 = setenta.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-num-80",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "numeros"
+    ],
+    "level": 2,
+    "label": "Les nombres et l’âge",
+    "prompt": "Mi abuelo tiene 80 años. Comment dit-on 80 en espagnol ?",
+    "promptLang": "fr",
+    "answer": "ochenta",
+    "accept": [],
+    "distractors": [
+      "noventa",
+      "treinta",
+      "cincuenta"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "80 = ochenta.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-num-90",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "numeros"
+    ],
+    "level": 2,
+    "label": "Les nombres et l’âge",
+    "prompt": "Mi abuelo tiene 90 años. Comment dit-on 90 en espagnol ?",
+    "promptLang": "fr",
+    "answer": "noventa",
+    "accept": [],
+    "distractors": [
+      "veinte",
+      "cuarenta",
+      "sesenta"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "90 = noventa.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-lu-padre",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 1,
+    "label": "La familia de Lucía",
+    "prompt": "Lucía : « Mi padre se llama Pedro. Es moreno y lleva gafas.» ¿Cómo se llama el padre de Lucía?",
+    "answer": "Pedro",
+    "accept": [],
+    "distractors": [
+      "Paco",
+      "Luis",
+      "Tomás"
+    ],
+    "writable": true,
+    "translation": "Lucía : « Mon père s’appelle Pedro. Il est brun et porte des lunettes. » Comment s’appelle le père de Lucía ?",
+    "explanation": "Relis la phrase de Lucía : la réponse est « Pedro ».",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-lu-madre",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 1,
+    "label": "La familia de Lucía",
+    "prompt": "Lucía : « Mi madre se llama Ana. Es alta y tiene el pelo largo y rubio.» ¿Cómo es la madre de Lucía?",
+    "answer": "Alta y rubia, con el pelo largo",
+    "accept": [],
+    "distractors": [
+      "Baja y morena, con el pelo corto",
+      "Alta y pelirroja, con gafas",
+      "Baja y calva"
+    ],
+    "writable": false,
+    "translation": "Lucía : « Ma mère s’appelle Ana. Elle est grande et a les cheveux longs et blonds. » Comment est la mère de Lucía ?",
+    "explanation": "Relis la phrase de Lucía : la réponse est « Alta y rubia, con el pelo largo ».",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-lu-hermanos",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 2,
+    "label": "La familia de Lucía",
+    "prompt": "Lucía : « Tengo un hermano, Luis, y una hermana pequeña, Eva.» ¿Cuántos hermanos tiene Lucía?",
+    "answer": "Dos",
+    "accept": [
+      "2",
+      "dos hermanos"
+    ],
+    "distractors": [
+      "Uno",
+      "Tres",
+      "Ninguno: es hija única"
+    ],
+    "writable": true,
+    "translation": "Lucía : « J’ai un frère, Luis, et une petite sœur, Eva. » Combien de frères et sœurs a Lucía ?",
+    "explanation": "Relis la phrase de Lucía : la réponse est « Dos ».",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-lu-gafas",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 1,
+    "label": "La familia de Lucía",
+    "prompt": "Lucía : « Mi padre lleva gafas. Mi madre no.» ¿Quién lleva gafas?",
+    "answer": "El padre de Lucía",
+    "accept": [],
+    "distractors": [
+      "La madre de Lucía",
+      "Lucía",
+      "Los abuelos"
+    ],
+    "writable": false,
+    "translation": "Lucía : « Mon père porte des lunettes. Ma mère, non. » Qui porte des lunettes ?",
+    "explanation": "Relis la phrase de Lucía : la réponse est « El padre de Lucía ».",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-lu-abuelos",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 2,
+    "label": "La familia de Lucía",
+    "prompt": "Lucía : « Mis abuelos se llaman Paco y Lola. Son los padres de mi madre.» ¿Quién es Lola?",
+    "answer": "La abuela de Lucía",
+    "accept": [],
+    "distractors": [
+      "La madre de Lucía",
+      "La tía de Lucía",
+      "La hermana de Lucía"
+    ],
+    "writable": false,
+    "translation": "Lucía : « Mes grands-parents s’appellent Paco et Lola. Ce sont les parents de ma mère. » Qui est Lola ?",
+    "explanation": "Relis la phrase de Lucía : la réponse est « La abuela de Lucía ».",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-lu-tio",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 2,
+    "label": "La familia de Lucía",
+    "prompt": "Lucía : « Tomás es el hermano de mi madre. Es calvo y lleva barba.» ¿Quién es Tomás?",
+    "answer": "El tío de Lucía",
+    "accept": [],
+    "distractors": [
+      "El abuelo de Lucía",
+      "El primo de Lucía",
+      "El hermano de Lucía"
+    ],
+    "writable": false,
+    "translation": "Lucía : « Tomás est le frère de ma mère. Il est chauve et porte une barbe. » Qui est Tomás ?",
+    "explanation": "Relis la phrase de Lucía : la réponse est « El tío de Lucía ».",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-lu-primo",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 3,
+    "label": "La familia de Lucía",
+    "prompt": "Lucía : « Nico es el hijo de mi tío Tomás. Es un bebé.» ¿Quién es Nico para Lucía?",
+    "answer": "Su primo",
+    "accept": [],
+    "distractors": [
+      "Su hermano",
+      "Su sobrino",
+      "Su tío"
+    ],
+    "writable": false,
+    "translation": "Lucía : « Nico est le fils de mon oncle Tomás. C’est un bébé. » Qui est Nico pour Lucía ?",
+    "explanation": "Relis la phrase de Lucía : la réponse est « Su primo ».",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-lu-jefe",
+    "type": "qcm",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": "jefe",
+    "label": "La familia de Lucía",
+    "prompt": "Lucía : « Mi abuela Lola es baja, tiene el pelo blanco y los ojos azules. Mi abuelo Paco es alto y lleva bigote.» ¿Qué frase es correcta?",
+    "answer": "La abuela tiene los ojos azules y el abuelo lleva bigote",
+    "accept": [],
+    "distractors": [
+      "La abuela es alta y lleva bigote",
+      "El abuelo tiene el pelo blanco y los ojos azules",
+      "Los dos son bajos"
+    ],
+    "writable": false,
+    "translation": "Lucía : « Ma grand-mère Lola est petite, a les cheveux blancs et les yeux bleus. Mon grand-père Paco est grand et porte une moustache. » Quelle phrase est correcte ?",
+    "explanation": "Relis la phrase de Lucía : la réponse est « La abuela tiene los ojos azules y el abuelo lleva bigote ».",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-escribe-presento",
+    "type": "ecrit",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 3,
+    "prompt": "Écris en espagnol : « Je te présente mon père. »",
+    "promptLang": "fr",
+    "answer": "Te presento a mi padre",
+    "accept": [
+      "Te presento a mi papá"
+    ],
+    "distractors": [
+      "Te presenta a mi padre",
+      "Te presento mi padre",
+      "Me presento a mi padre"
+    ],
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "",
+    "explanation": "Réponse : Te presento a mi padre.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-escribe-hermano",
+    "type": "ecrit",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 3,
+    "prompt": "Écris en espagnol : « Mon frère s’appelle Luis. »",
+    "promptLang": "fr",
+    "answer": "Mi hermano se llama Luis",
+    "accept": [],
+    "distractors": [
+      "Mi hermano me llama Luis",
+      "Mis hermano se llama Luis",
+      "Mi hermano es llama Luis"
+    ],
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "",
+    "explanation": "Réponse : Mi hermano se llama Luis.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-escribe-hermanas",
+    "type": "ecrit",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 3,
+    "prompt": "Écris en espagnol : « J’ai deux sœurs. »",
+    "promptLang": "fr",
+    "answer": "Tengo dos hermanas",
+    "accept": [
+      "Yo tengo dos hermanas"
+    ],
+    "distractors": [
+      "Tengo dos hermanos",
+      "Soy dos hermanas",
+      "Tiene dos hermanas"
+    ],
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "",
+    "explanation": "Réponse : Tengo dos hermanas.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-escribe-unico",
+    "type": "ecrit",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": "jefe",
+    "prompt": "Écris en espagnol : « Je suis fils unique. »",
+    "promptLang": "fr",
+    "answer": "Soy hijo único",
+    "accept": [
+      "Yo soy hijo único",
+      "Soy hija única"
+    ],
+    "distractors": [
+      "Soy hijo solo",
+      "Tengo hijo único",
+      "Soy único hijo"
+    ],
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "",
+    "explanation": "Réponse : Soy hijo único.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "pres-escribe-madre",
+    "type": "ecrit",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": "jefe",
+    "prompt": "Écris en espagnol : « Ma mère est petite et rousse. »",
+    "promptLang": "fr",
+    "answer": "Mi madre es baja y pelirroja",
+    "accept": [
+      "Mi madre es pequeña y pelirroja"
+    ],
+    "distractors": [
+      "Mi madre es bajo y pelirrojo",
+      "Mi madre tiene baja y pelirroja",
+      "Mi madre es baja y pelirrojo"
+    ],
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "",
+    "explanation": "Réponse : Mi madre es baja y pelirroja.",
+    "source": "contenu-familia"
+  }
+]

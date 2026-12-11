@@ -62,11 +62,11 @@ describe('Leitner', () => {
   });
   it('les questions ratées reviennent plus souvent d’une partie à l’autre', () => {
     const c = content();
-    const target = c.questions.filter(q => q.theme === 'personajes' && q.level === 1 && q.type === 'qcm' && !q.disabled);
+    const target = c.questions.filter(q => q.theme === 'descripcion' && q.level === 1 && q.type === 'qcm' && !q.disabled);
     const l: Leitner = Object.fromEntries(target.map((q, i) => [q.id, i < 3 ? [1, 2, 2] : [5, 5, 0]]));
     const counts: Record<string, number> = {};
     for (let i = 0; i < 150; i++) {
-      const g = Game.newRun(c, { ...S, themes: ['personajes'], types: ['qcm'] }, `LEIT-${i}`);
+      const g = Game.newRun(c, { ...S, themes: ['descripcion'], types: ['qcm'] }, `LEIT-${i}`);
       g.weightOf = q => leitnerWeight(l, q.id);
       g.choose(g.reachable()[0].id);
       counts[g.question!.id] = (counts[g.question!.id] ?? 0) + 1;

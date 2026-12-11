@@ -95,7 +95,7 @@ export function checkCoherence(c: Content): Issue[] {
       q.type === 'ecoute' ? q.say ?? q.answer
       : q.type === 'association' ? JSON.stringify(q.pairs)
       : q.type === 'scene' || (q.type === 'qcm' && q.scene) ? JSON.stringify(q.scene)
-      : '';
+      : q.emoji ?? ''; // même énoncé, autre image (« ¿Cómo es esta persona? » devant deux portraits) : deux questions
     const key = normalize(`${q.label ?? ''} ${q.prompt}`) + '¦' + extra;
     const prev = prompts.get(key);
     if (prev && prev !== q.id) err(w, `même énoncé que la question ${prev}`);

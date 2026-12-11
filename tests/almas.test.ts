@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { CARRY_MAX, DEFAULT_SETTINGS, Game, RETRY_GAP, WARMUP_MAX } from '../src/engine/game';
 import { type Leitner, leitnerUpdate, pendingAlmas } from '../src/engine/meta';
 import { canonicalValue, wrongValue } from '../src/engine/questions';
-import { content } from './helpers';
+import { content, contentWithDisabled } from './helpers';
 import { simulate } from './sim';
 
 const S = { ...DEFAULT_SETTINGS, chrono: true }; // ces tests portent sur le chrono, coupé par défaut
@@ -177,10 +177,11 @@ describe('échauffement de début de partie', () => {
     expect(g.state.retry).toEqual(pend.slice(WARMUP_MAX, CARRY_MAX));
   });
   it('questions inconnues, désactivées ou hors réglages : ignorées', () => {
-    const off = content().questions.find(q => q.disabled)!;
+    const c = contentWithDisabled();
+    const off = c.questions.find(q => q.disabled)!;
     const voc = ids(1, q => q.theme === 'vocabulario')[0];
-    const conj = ids(1, q => q.theme === 'conjugacion')[0];
-    const g = Game.newRun(content(), { ...S, themes: ['conjugacion'] }, 'W2', 0, { pending: ['inconnue', off.id, voc, conj, conj] });
+    const conj = c.questions.find(q => q.theme === 'conjugacion' && !q.disabled)!.id;
+    const g = Game.newRun(c, { ...S, themes: ['conjugacion'] }, 'W2', 0, { pending: ['inconnue', off.id, voc, conj, conj] });
     expect(g.state.warmup!.ids).toEqual([conj]);
   });
   it('chaque âme libérée donne +1 PV ; une erreur renvoie la question dans la partie', () => {

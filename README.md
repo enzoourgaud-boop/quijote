@@ -1,8 +1,8 @@
 # Molinos y gigantes
 
-Un jeu vidéo pour réviser l'espagnol en 5e (niveau A1) sur la séquence **« Presentarse con Don Quijote »**. C'est un « roguelike » : on avance sur une carte, on affronte des créatures en répondant en espagnol, on ramasse des objets, et chaque partie est différente.
+Un jeu vidéo pour réviser l'espagnol en 5e (niveau A1) sur la séquence **« La familia »** : présenter sa famille, le vocabulaire de la famille, la description physique (cheveux, yeux, taille, corpulence) et les verbes **ser, tener, llevar**. C'est un « roguelike » : on avance sur une carte, on affronte des créatures en répondant en espagnol, on ramasse des objets, et chaque partie est différente.
 
-**L'histoire.** Un mago a ensorcelé La Mancha : les livres volent, les fromages roulent, les moulins ressemblent à des géants. L'élève accompagne don Quijote du pueblo jusqu'au Toboso. Chaque ennemi vaincu redevient ce qu'il est *en realidad* : *¡No es un gigante, es un molino!*
+**L'univers.** Le jeu garde l'univers de don Quijote : un mago a ensorcelé La Mancha, les moulins ressemblent à des géants, et l'élève accompagne don Quijote du pueblo jusqu'au Toboso. Les questions et les rencontres, elles, portent sur la famille : présenter les siens, décrire un portrait, aider un enfant à retrouver sa mère d'après sa description, placer une famille dans son arbre généalogique.
 
 - **Durée :** une partie dure 15 à 25 minutes ; une **partie courte** dure 8 à 10 minutes, pour une fin de séance.
 - **Appareils :** le jeu fonctionne dans le navigateur, sur les PC du collège, les tablettes et les téléphones.
@@ -11,7 +11,7 @@ Un jeu vidéo pour réviser l'espagnol en 5e (niveau A1) sur la séquence **« P
 
 Le jeu reprend le moteur d'*El Camino de Cempasúchil* (même fonctionnement, mêmes règles de combat). Seuls changent le contenu, l'univers et les visuels.
 
-> **Où en est le projet.** Étapes 1 (le jeu complet), 2 (la partie courte) et 3 (l'élève choisit ce qu'il travaille) validées et en ligne. Captures dans [`docs/etape-1/`](docs/etape-1/), [`docs/etape-2/`](docs/etape-2/), [`docs/etape-3/`](docs/etape-3/). Conception : [`docs/CONCEPTION.md`](docs/CONCEPTION.md). Points à valider : [`docs/A_VERIFIER.md`](docs/A_VERIFIER.md).
+> **Où en est le projet.** Étapes 1 à 3 (le jeu, la partie courte, le choix des thèmes) en ligne. Étape 4 (la séquence « La familia » remplace « Presentarse con Don Quijote ») sur la branche `etape-4-familia`, captures dans [`docs/etape-4/`](docs/etape-4/). Points à valider : [`docs/A_VERIFIER.md`](docs/A_VERIFIER.md).
 
 ---
 
@@ -65,8 +65,8 @@ Tu peux donner l'adresse aux élèves, ou en faire un QR code. Le plus simple : 
    - un accent oublié donne « ¡Casi! » : ni dégât, ni point.
 5. **Les questions :** sept formes différentes : QCM, réponse écrite, vrai/faux, phrase à remettre en ordre, association mot / image, placement des personnages sur la carte de La Mancha (« qui vit où ? »), écoute.
 6. **Partie courte :** sur l'accueil, « Durée de la partie » → **Partie courte**. Les trois actes sont raccourcis (un combat, un repos, le jefe) et les jefes sont moins résistants : la partie dure 8 à 10 minutes, et l'élève rencontre quand même les trois jefes.
-7. **Choisir ce qu'on travaille :** sur l'accueil, « Ce que je veux travailler » : l'élève coche un ou plusieurs thèmes (Vocabulario, Conjugación, Presentarse, Personajes y textos). Rien de coché = tous les thèmes. Si tu as limité les thèmes avec un code de classe, l'élève ne choisit que parmi les tiens. Les questions ratées des parties précédentes reviennent quand même dans l'échauffement.
-8. **Les objets** viennent de la séquence. Les aides *Léxico* et *Ayuda* rappellent les encadrés du manuel ; *¡Fíjate!*, *Queso*, *Escudo*… Parmi les reliques : Rocinante, Rucio, *la lanza*, *la ficha de identidad*…
+7. **Choisir ce qu'on travaille :** sur l'accueil, « Ce que je veux travailler » : l'élève coche un ou plusieurs thèmes (La familia, Descripción física, Ser, tener, llevar, Presentar a la familia). Rien de coché = tous les thèmes. Si tu as limité les thèmes avec un code de classe, l'élève ne choisit que parmi les tiens. Les questions ratées des parties précédentes reviennent quand même dans l'échauffement.
+8. **Les objets** viennent de l’univers de don Quijote. Les aides *Léxico* et *Ayuda* rappellent les encadrés du manuel ; *¡Fíjate!*, *Queso*, *Escudo*… Parmi les reliques : Rocinante, Rucio, *la lanza*, *la ficha de identidad*…
 
 ---
 
@@ -111,10 +111,10 @@ Pour y accéder : en bas de l'écran d'accueil, clique sur **« Espace professeu
 
 Les quatre thèmes de la banque sont :
 
-- **Vocabulario** : objets, animaux, lieux, personnes, adjectifs, lexique de la vidéo, alphabet et Ñ ;
-- **Conjugación** : ser, estar, tener, verbes réguliers, *me gusta / me gustan* ;
-- **Presentarse** : se présenter, présenter quelqu'un, mots interrogatifs, fiche d'identité, nombres ;
-- **Personajes y textos** : compréhension de tes textes, La Mancha, Cervantes, la scène de théâtre.
+- **La familia** : padre, madre, hermano, abuelo, tío, primo, nieto… et les liens (*la hermana de mi madre es mi tía*) ;
+- **Descripción física** : les cheveux (*rubio, moreno, largo, rizado…*), les yeux, la taille, la corpulence, *gafas, barba, bigote*, l'accord de l'adjectif ; beaucoup de questions montrent un portrait dessiné ;
+- **Ser, tener, llevar** : conjugaison au présent (toutes les personnes, *vosotros* compris) et choix du bon verbe (*es alto, tiene el pelo corto, lleva gafas*) ;
+- **Presentar a la familia** : présenter sa famille (*este es mi padre*), possessifs (*mi, tu, su*), questions (*¿Cuántos hermanos tienes?*), nombres et âge, la famille de Lucía (compréhension), l'arbre généalogique.
 
 ⚠️ Les modifications faites dans l'espace professeur restent **sur l'appareil où tu les fais**. Pour que **tous les élèves** en profitent, envoie-les sur GitHub (partie suivante).
 
@@ -126,10 +126,10 @@ Les questions sont dans le dossier `content/sequences/quijote/questions/`, un fi
 
 | Fichier | Contenu |
 |---|---|
-| `vocabulario.json` | vocabulaire (QCM et mots codés) |
-| `conjugacion.json` | conjugaison (dont tes exercices 1 et 2) |
-| `presentarse.json` | se présenter, présenter quelqu'un, fiche d'identité, nombres |
-| `personajes.json` | compréhension des textes |
+| `familia.json` | vocabulaire de la famille et liens de parenté |
+| `descripcion.json` | description physique (avec portraits) |
+| `conjugacion.json` | ser, tener, llevar |
+| `presentar.json` | présenter sa famille, possessifs, questions, nombres, la famille de Lucía |
 | `vrai-faux.json`, `ordre.json`, `association.json`, `escenas.json`, `ecoute.json` | les autres types |
 
 ### Méthode 1 : avec l'espace professeur (conseillée)
@@ -158,39 +158,41 @@ Deux règles pour le tableur :
 
 Ouvre un fichier `.json` sur github.com, clique sur le crayon ✏️, modifie, puis **Commit changes**. Attention aux virgules et aux guillemets : en cas d'erreur, la pastille d'Actions devient rouge et le site garde l'ancienne version.
 
-### Activer une question « à vérifier »
+### Désactiver une question
 
-Quatre questions s'appuient sur des informations absentes de tes documents. Elles sont créées **désactivées** :
+Si une question ne te convient pas, désactive-la plutôt que de l'effacer :
 
-- le nom civil de don Quijote ;
-- sa nationalité ;
-- le mot *justicia* ;
-- « Rocinante es el caballo de don Quijote ».
+- dans l'espace professeur, onglet **Questions** : décoche la case de la question ; le filtre « Désactivées » les retrouve ;
+- dans le fichier JSON : ajoute la ligne `"disabled": true`.
 
-Pour en activer une, il y a deux moyens :
+### Les portraits
 
-- dans l'espace professeur, onglet **Questions** : filtre sur « désactivées », puis active-la d'un clic ;
-- dans le fichier JSON : supprime la ligne `"disabled": true`.
+Dans le champ `emoji`, une question peut afficher un portrait dessiné par le jeu, décrit par des mots-clés séparés par des tirets : `svg:retrato-rubio-largo-gafas`.
 
-La liste complète est dans [`docs/A_VERIFIER.md`](docs/A_VERIFIER.md).
+- cheveux : `rubio`, `moreno`, `castano`, `pelirrojo`, `canoso` ; `largo`, `corto`, `rizado`, `calvo` ;
+- yeux : `ojosazules`, `ojosverdes`, `ojosmarrones`, `ojosnegros` ;
+- `gafas`, `barba`, `bigote`, `nino` (enfant), `mayor` (âgé).
+
+Autres dessins : les yeux en gros plan (`svg:ojos-verdes`) et les silhouettes à côté d'une porte (`svg:cuerpo-alto`, `bajo`, `delgado`, `gordo`). Un mot-clé mal écrit est signalé par les tests.
 
 ### Les champs d'une question
 
 | Champ | Rôle | Exemple |
 |---|---|---|
-| `id` | identifiant unique (minuscules, chiffres, tirets) | `pers-burro-nombre` |
+| `id` | identifiant unique (minuscules, chiffres, tirets) | `pres-lu-padre` |
 | `type` | `qcm`, `ecrit`, `ecoute`, `vrai-faux`, `ordre`, `association`, `scene` | `qcm` |
-| `theme` | `vocabulario`, `conjugacion`, `identidad` (Presentarse), `personajes` | `personajes` |
+| `theme` | `vocabulario` (La familia), `descripcion`, `conjugacion` (Ser, tener, llevar), `presentar` | `presentar` |
 | `level` | `1`, `2`, `3` ou `"jefe"` (questions du jefe final) | `1` |
-| `notions` | notions travaillées (liste dans `sequence.json`) | `["personajes"]` |
-| `prompt` | énoncé ; `___` pour un trou | `¿Cómo se llama el burro de Sancho?` |
-| `answer` | bonne réponse (plusieurs trous : `es / está`) | `Rucio` |
-| `accept` | autres réponses acceptées | `["50 años", "cincuenta"]` |
-| `distractors` | mauvaises réponses du QCM (au moins 3) | `["Rocinante", "Toboso", "Quijano"]` |
+| `notions` | notions travaillées (liste dans `sequence.json`) | `["presentar"]` |
+| `prompt` | énoncé ; `___` pour un trou | `Mi padre ___ gafas.` |
+| `answer` | bonne réponse (plusieurs trous : `es / tiene`) | `lleva` |
+| `accept` | autres réponses acceptées | `["tiene"]` |
+| `distractors` | mauvaises réponses du QCM (au moins 3) | `["es", "está", "son"]` |
 | `writable` | peut aussi être posée à l'écrit | `true` |
-| `translation` | traduction (aide Léxico) | `Comment s’appelle l’âne de Sancho ?` |
-| `explanation` | correction expliquée en français | `Es un burro: se llama Rucio.` |
-| `source` | document de la séquence : `intro`, `dq1`, `dq2`, `conjugacion`, `dulcinea` | `dq2` |
+| `emoji` | image affichée avec l'énoncé (emoji ou portrait `svg:…`) | `svg:retrato-rubio-largo` |
+| `translation` | traduction (aide Léxico) | `Mon père porte des lunettes.` |
+| `explanation` | correction expliquée en français | `LLEVAR + gafas, barba, bigote.` |
+| `source` | origine du contenu (liste dans `sequence.json`) | `contenu-familia` |
 | `disabled` | `true` pour retirer la question sans l'effacer | `true` |
 
 **Correction tolérante :**
@@ -206,15 +208,10 @@ La liste complète est dans [`docs/A_VERIFIER.md`](docs/A_VERIFIER.md).
 
 ## 6. D'où vient le contenu
 
-- Toutes les questions viennent de tes cinq documents :
-  - les enquêtes (mots codés, phrases en désordre) ;
-  - « Don Quijote de la Mancha » (Ayuda, fiche d'identité, Observa) ;
-  - « ¿Quién es él?, ¿y ella? » ;
-  - l'exercice ser / estar / tener ;
-  - « ¡Hermosa Dulcinea! ».
-- Leur texte est transcrit dans [`sources/contenu-sequence.md`](sources/contenu-sequence.md). **Les PDF ne sont jamais publiés** : le fichier `.gitignore` les exclut du dépôt.
-- Chaque question indique sa source (champ `source`) et a une correction expliquée.
-- Tout ce qui ne vient pas de tes documents est listé dans [`docs/A_VERIFIER.md`](docs/A_VERIFIER.md) : corrigés établis, règles formulées, noms inventés, traductions.
+- Aucun document de cours n'a été fourni pour cette séquence : **tout le contenu a été rédigé pour le jeu** (niveau A1, espagnol d'Espagne). L'inventaire de la langue utilisée est dans [`sources/contenu-sequence.md`](sources/contenu-sequence.md).
+- Chaque question a une correction expliquée et la source `contenu-familia`.
+- **Tout est à relire** : la liste des choix à valider (vocabulaire, règles, famille de Lucía, rencontres) est dans [`docs/A_VERIFIER.md`](docs/A_VERIFIER.md).
+- Si tu as des fiches de cours sur la famille, donne-les : la banque peut être réalignée sur leur vocabulaire exact.
 
 ---
 

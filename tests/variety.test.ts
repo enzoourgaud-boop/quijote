@@ -41,10 +41,10 @@ function history(seed: string, wrongEvery = 3) {
 describe('variété des questions', () => {
   it('repère les questions qui se répondent l’une l’autre', () => {
     const g = Game.newRun(content(), S, 'X');
-    expect(g.closeTo('pers-burro-nombre', 'int-como-burro')).toBe(true); // la réponse « Rucio » est dans l'autre énoncé
-    expect(g.closeTo('voc-libro-es', 'conj-yo-leo')).toBe(true); // libro
-    expect(g.closeTo('pers-quijote-edad', 'conj-ex1-2')).toBe(true); // « cincuenta años »
-    expect(g.closeTo('pers-cervantes', 'int-como-te-llamas')).toBe(false);
+    expect(g.closeTo('pres-lu-padre', 'esc-arbol-2')).toBe(true); // la réponse « Pedro » est dans l'autre énoncé
+    expect(g.closeTo('pres-num-70', 'pres-preg-cuantos-anos')).toBe(true); // « setenta años »
+    expect(g.closeTo('fam-rel-hijo-tio', 'pres-lu-primo')).toBe(true); // primo
+    expect(g.closeTo('pres-pos-mi-padre', 'des-calvo-fr')).toBe(false);
   });
 
   it('presque jamais deux questions proches à moins de 4 questions d’écart', () => {

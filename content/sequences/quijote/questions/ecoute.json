@@ -1,648 +1,540 @@
 [
   {
-    "id": "eco-voc-caballo",
+    "id": "eco-fam-primo",
     "type": "ecoute",
     "theme": "vocabulario",
     "notions": [
-      "voc-objetos"
+      "fam-extendida"
     ],
     "level": 1,
     "label": "Compréhension orale",
     "prompt": "Écoute et choisis le mot que tu entends.",
     "promptLang": "fr",
-    "answer": "el caballo",
+    "answer": "el primo",
     "accept": [],
     "distractors": [
-      "el caballero",
-      "el castillo",
-      "el cabello"
+      "la prima",
+      "el premio",
+      "el primero"
     ],
     "writable": false,
-    "check": {
-      "ignoreArticles": true
-    },
     "translation": "",
-    "explanation": "Tu as entendu « el caballo » (le cheval).",
-    "source": "dq1"
+    "explanation": "Tu as entendu « el primo » (le cousin).",
+    "source": "contenu-familia"
   },
   {
-    "id": "eco-voc-molino",
+    "id": "eco-fam-tia",
     "type": "ecoute",
     "theme": "vocabulario",
     "notions": [
-      "voc-objetos"
+      "fam-extendida"
     ],
     "level": 1,
     "label": "Compréhension orale",
     "prompt": "Écoute et choisis le mot que tu entends.",
     "promptLang": "fr",
-    "answer": "el molino",
+    "answer": "la tía",
     "accept": [],
     "distractors": [
+      "el tío",
+      "el río",
+      "el frío"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Tu as entendu « la tía » (la tante).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "eco-fam-hermana",
+    "type": "ecoute",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 1,
+    "label": "Compréhension orale",
+    "prompt": "Écoute et choisis le mot que tu entends.",
+    "promptLang": "fr",
+    "answer": "la hermana",
+    "accept": [],
+    "distractors": [
+      "la semana",
+      "la ventana",
+      "la mañana"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Tu as entendu « la hermana » (la sœur).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "eco-fam-hijo",
+    "type": "ecoute",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 1,
+    "label": "Compréhension orale",
+    "prompt": "Écoute et choisis le mot que tu entends.",
+    "promptLang": "fr",
+    "answer": "el hijo",
+    "accept": [],
+    "distractors": [
+      "la hija",
+      "el higo",
+      "el hilo"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Tu as entendu « el hijo » (le fils).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "eco-fam-nieta",
+    "type": "ecoute",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 2,
+    "label": "Compréhension orale",
+    "prompt": "Écoute et choisis le mot que tu entends.",
+    "promptLang": "fr",
+    "answer": "la nieta",
+    "accept": [],
+    "distractors": [
+      "el nieto",
+      "la receta",
+      "la maleta"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Tu as entendu « la nieta » (la petite-fille).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "eco-fam-madre",
+    "type": "ecoute",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 1,
+    "label": "Compréhension orale",
+    "prompt": "Écoute et choisis le mot que tu entends.",
+    "promptLang": "fr",
+    "answer": "la madre",
+    "accept": [],
+    "distractors": [
+      "el padre",
+      "la madera",
+      "la sangre"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Tu as entendu « la madre » (la mère).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "eco-fam-abuelos",
+    "type": "ecoute",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 2,
+    "label": "Compréhension orale",
+    "prompt": "Écoute et choisis le mot que tu entends.",
+    "promptLang": "fr",
+    "answer": "los abuelos",
+    "accept": [],
+    "distractors": [
+      "el abuelo",
+      "los vuelos",
+      "los suelos"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Tu as entendu « los abuelos » (les grands-parents).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "eco-fam-sobrino",
+    "type": "ecoute",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 2,
+    "label": "Compréhension orale",
+    "prompt": "Écoute et choisis le mot que tu entends.",
+    "promptLang": "fr",
+    "answer": "el sobrino",
+    "accept": [],
+    "distractors": [
+      "el sobre",
       "el camino",
-      "el vecino",
-      "el pepino"
+      "el vecino"
     ],
     "writable": false,
-    "check": {
-      "ignoreArticles": true
-    },
     "translation": "",
-    "explanation": "Tu as entendu « el molino » (le moulin).",
-    "source": "intro"
+    "explanation": "Tu as entendu « el sobrino » (le neveu).",
+    "source": "contenu-familia"
   },
   {
-    "id": "eco-voc-lanza",
+    "id": "eco-des-1",
     "type": "ecoute",
-    "theme": "vocabulario",
+    "theme": "descripcion",
     "notions": [
-      "voc-objetos"
-    ],
-    "level": 2,
-    "label": "Compréhension orale",
-    "prompt": "Écoute et choisis le mot que tu entends.",
-    "promptLang": "fr",
-    "answer": "la lanza",
-    "accept": [],
-    "distractors": [
-      "la panza",
-      "la danza",
-      "la plaza"
-    ],
-    "writable": false,
-    "check": {
-      "ignoreArticles": true
-    },
-    "translation": "",
-    "explanation": "Tu as entendu « la lanza » (la lance).",
-    "source": "intro"
-  },
-  {
-    "id": "eco-voc-gigante",
-    "type": "ecoute",
-    "theme": "vocabulario",
-    "notions": [
-      "voc-objetos"
+      "ojos"
     ],
     "level": 1,
     "label": "Compréhension orale",
-    "prompt": "Écoute et choisis le mot que tu entends.",
+    "prompt": "Écoute et choisis la phrase que tu entends.",
     "promptLang": "fr",
-    "answer": "el gigante",
+    "answer": "Tiene los ojos verdes.",
     "accept": [],
     "distractors": [
-      "el elegante",
-      "el guante",
-      "el diamante"
+      "Tiene los ojos azules.",
+      "Tiene los ojos negros.",
+      "Tiene el pelo verde."
     ],
     "writable": false,
-    "check": {
-      "ignoreArticles": true
-    },
     "translation": "",
-    "explanation": "Tu as entendu « el gigante » (le géant).",
-    "source": "intro"
+    "explanation": "Tu as entendu : « Tiene los ojos verdes. »",
+    "source": "contenu-familia"
   },
   {
-    "id": "eco-voc-libro",
+    "id": "eco-des-2",
     "type": "ecoute",
-    "theme": "vocabulario",
+    "theme": "descripcion",
     "notions": [
-      "voc-objetos"
+      "estatura"
+    ],
+    "level": 2,
+    "label": "Compréhension orale",
+    "prompt": "Écoute et choisis la phrase que tu entends.",
+    "promptLang": "fr",
+    "answer": "Es alto y delgado.",
+    "accept": [],
+    "distractors": [
+      "Es bajo y delgado.",
+      "Es alto y gordo.",
+      "Es calvo y delgado."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Tu as entendu : « Es alto y delgado. »",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "eco-des-3",
+    "type": "ecoute",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
     ],
     "level": 1,
     "label": "Compréhension orale",
-    "prompt": "Écoute et choisis le mot que tu entends.",
+    "prompt": "Écoute et choisis la phrase que tu entends.",
     "promptLang": "fr",
-    "answer": "el libro",
+    "answer": "Tiene el pelo rizado.",
     "accept": [],
     "distractors": [
-      "el litro",
-      "el lobo",
-      "el libre"
+      "Tiene el pelo liso.",
+      "Tiene el pelo largo.",
+      "Tiene el pelo rubio."
     ],
     "writable": false,
-    "check": {
-      "ignoreArticles": true
-    },
     "translation": "",
-    "explanation": "Tu as entendu « el libro » (le livre).",
-    "source": "intro"
+    "explanation": "Tu as entendu : « Tiene el pelo rizado. »",
+    "source": "contenu-familia"
   },
   {
-    "id": "eco-voc-escudero",
+    "id": "eco-des-4",
     "type": "ecoute",
-    "theme": "vocabulario",
+    "theme": "descripcion",
     "notions": [
-      "voc-personas"
+      "accesorios"
     ],
     "level": 2,
     "label": "Compréhension orale",
-    "prompt": "Écoute et choisis le mot que tu entends.",
+    "prompt": "Écoute et choisis la phrase que tu entends.",
     "promptLang": "fr",
-    "answer": "el escudero",
+    "answer": "Lleva gafas y bigote.",
     "accept": [],
     "distractors": [
-      "el escudo",
-      "el estudio",
-      "el escenario"
+      "Lleva gafas y barba.",
+      "Lleva barba y bigote.",
+      "Es calvo y lleva gafas."
     ],
     "writable": false,
-    "check": {
-      "ignoreArticles": true
-    },
     "translation": "",
-    "explanation": "Tu as entendu « el escudero » (l'écuyer).",
-    "source": "dq1"
+    "explanation": "Tu as entendu : « Lleva gafas y bigote. »",
+    "source": "contenu-familia"
   },
   {
-    "id": "eco-voc-sobrina",
+    "id": "eco-des-5",
     "type": "ecoute",
-    "theme": "vocabulario",
+    "theme": "descripcion",
     "notions": [
-      "voc-personas"
-    ],
-    "level": 2,
-    "label": "Compréhension orale",
-    "prompt": "Écoute et choisis le mot que tu entends.",
-    "promptLang": "fr",
-    "answer": "la sobrina",
-    "accept": [],
-    "distractors": [
-      "la cortina",
-      "la cocina",
-      "la madrina"
-    ],
-    "writable": false,
-    "check": {
-      "ignoreArticles": true
-    },
-    "translation": "",
-    "explanation": "Tu as entendu « la sobrina » (la nièce).",
-    "source": "dq2"
-  },
-  {
-    "id": "eco-voc-queso",
-    "type": "ecoute",
-    "theme": "vocabulario",
-    "notions": [
-      "voc-objetos"
+      "pelo"
     ],
     "level": 1,
     "label": "Compréhension orale",
-    "prompt": "Écoute et choisis le mot que tu entends.",
+    "prompt": "Écoute et choisis la phrase que tu entends.",
     "promptLang": "fr",
-    "answer": "el queso",
+    "answer": "Es pelirroja.",
     "accept": [],
     "distractors": [
-      "el beso",
-      "el peso",
-      "el hueso"
+      "Es morena.",
+      "Es rubia.",
+      "Es pequeña."
     ],
     "writable": false,
-    "check": {
-      "ignoreArticles": true
-    },
     "translation": "",
-    "explanation": "Tu as entendu « el queso » (le fromage).",
-    "source": "conjugacion"
+    "explanation": "Tu as entendu : « Es pelirroja. »",
+    "source": "contenu-familia"
   },
   {
-    "id": "eco-voc-princesa",
+    "id": "eco-des-6",
     "type": "ecoute",
-    "theme": "vocabulario",
+    "theme": "descripcion",
     "notions": [
-      "voc-personas"
+      "pelo"
     ],
-    "level": 2,
+    "level": 3,
     "label": "Compréhension orale",
-    "prompt": "Écoute et choisis le mot que tu entends.",
+    "prompt": "Écoute et choisis la phrase que tu entends.",
     "promptLang": "fr",
-    "answer": "la princesa",
+    "answer": "Mi abuela tiene el pelo blanco.",
     "accept": [],
     "distractors": [
-      "la sorpresa",
-      "la promesa",
-      "la empresa"
+      "Mi abuela tiene el pelo largo.",
+      "Mi abuelo tiene el pelo blanco.",
+      "Mi abuela tiene los ojos negros."
     ],
     "writable": false,
-    "check": {
-      "ignoreArticles": true
-    },
     "translation": "",
-    "explanation": "Tu as entendu « la princesa » (la princesse).",
-    "source": "dulcinea"
+    "explanation": "Tu as entendu : « Mi abuela tiene el pelo blanco. »",
+    "source": "contenu-familia"
   },
   {
-    "id": "eco-voc-burro",
+    "id": "eco-num-20",
     "type": "ecoute",
-    "theme": "vocabulario",
-    "notions": [
-      "voc-objetos"
-    ],
-    "level": 1,
-    "label": "Compréhension orale",
-    "prompt": "Écoute et choisis le mot que tu entends.",
-    "promptLang": "fr",
-    "answer": "el burro",
-    "accept": [],
-    "distractors": [
-      "el barro",
-      "el churro",
-      "el perro"
-    ],
-    "writable": false,
-    "check": {
-      "ignoreArticles": true
-    },
-    "translation": "",
-    "explanation": "Tu as entendu « el burro » (l'âne).",
-    "source": "dq2"
-  },
-  {
-    "id": "eco-voc-pueblo",
-    "type": "ecoute",
-    "theme": "vocabulario",
-    "notions": [
-      "voc-objetos"
-    ],
-    "level": 2,
-    "label": "Compréhension orale",
-    "prompt": "Écoute et choisis le mot que tu entends.",
-    "promptLang": "fr",
-    "answer": "el pueblo",
-    "accept": [],
-    "distractors": [
-      "el puente",
-      "el mueble",
-      "el puerto"
-    ],
-    "writable": false,
-    "check": {
-      "ignoreArticles": true
-    },
-    "translation": "",
-    "explanation": "Tu as entendu « el pueblo » (le village).",
-    "source": "dq1"
-  },
-  {
-    "id": "eco-num-veinte",
-    "type": "ecoute",
-    "theme": "identidad",
+    "theme": "presentar",
     "notions": [
       "numeros"
     ],
     "level": 2,
     "label": "Compréhension orale",
-    "prompt": "Écoute et choisis le nombre que tu entends.",
+    "prompt": "Écoute : quel âge a la grand-mère ?",
     "promptLang": "fr",
-    "say": "veinte",
+    "say": "Mi abuela tiene veinte años.",
     "answer": "20",
     "accept": [],
     "distractors": [
+      "30",
       "40",
-      "50",
-      "3"
+      "60"
     ],
     "writable": false,
     "translation": "",
-    "explanation": "Tu as entendu « veinte » = 20. Exemple : Antonia tiene veinte años.",
-    "source": "dq2"
+    "explanation": "Tu as entendu « veinte » = 20.",
+    "source": "contenu-familia"
   },
   {
-    "id": "eco-num-cuarenta",
+    "id": "eco-num-40",
     "type": "ecoute",
-    "theme": "identidad",
+    "theme": "presentar",
     "notions": [
       "numeros"
     ],
     "level": 2,
     "label": "Compréhension orale",
-    "prompt": "Écoute et choisis le nombre que tu entends.",
+    "prompt": "Écoute : quel âge a la grand-mère ?",
     "promptLang": "fr",
-    "say": "cuarenta",
+    "say": "Mi abuela tiene cuarenta años.",
     "answer": "40",
     "accept": [],
     "distractors": [
-      "20",
       "50",
-      "3"
+      "60",
+      "80"
     ],
     "writable": false,
     "translation": "",
-    "explanation": "Tu as entendu « cuarenta » = 40. Exemple : La sirvienta tiene unos cuarenta años.",
-    "source": "dq2"
+    "explanation": "Tu as entendu « cuarenta » = 40.",
+    "source": "contenu-familia"
   },
   {
-    "id": "eco-num-cincuenta",
+    "id": "eco-num-60",
     "type": "ecoute",
-    "theme": "identidad",
+    "theme": "presentar",
     "notions": [
       "numeros"
     ],
     "level": 2,
     "label": "Compréhension orale",
-    "prompt": "Écoute et choisis le nombre que tu entends.",
+    "prompt": "Écoute : quel âge a la grand-mère ?",
     "promptLang": "fr",
-    "say": "cincuenta",
-    "answer": "50",
+    "say": "Mi abuela tiene sesenta años.",
+    "answer": "60",
     "accept": [],
     "distractors": [
-      "20",
-      "40",
-      "3"
+      "70",
+      "80",
+      "20"
     ],
     "writable": false,
     "translation": "",
-    "explanation": "Tu as entendu « cincuenta » = 50. Exemple : Tengo cincuenta años.",
-    "source": "intro"
+    "explanation": "Tu as entendu « sesenta » = 60.",
+    "source": "contenu-familia"
   },
   {
-    "id": "eco-num-tres",
+    "id": "eco-num-80",
     "type": "ecoute",
-    "theme": "identidad",
+    "theme": "presentar",
     "notions": [
       "numeros"
     ],
     "level": 2,
     "label": "Compréhension orale",
-    "prompt": "Écoute et choisis le nombre que tu entends.",
+    "prompt": "Écoute : quel âge a la grand-mère ?",
     "promptLang": "fr",
-    "say": "tres",
-    "answer": "3",
+    "say": "Mi abuela tiene ochenta años.",
+    "answer": "80",
     "accept": [],
     "distractors": [
+      "90",
       "20",
-      "40",
-      "50"
+      "40"
     ],
     "writable": false,
     "translation": "",
-    "explanation": "Tu as entendu « tres » = 3. Exemple : Sancho se acerca a tres jóvenes del pueblo.",
-    "source": "dulcinea"
+    "explanation": "Tu as entendu « ochenta » = 80.",
+    "source": "contenu-familia"
   },
   {
-    "id": "eco-pregunta-llamas",
+    "id": "eco-preg-1",
     "type": "ecoute",
-    "theme": "identidad",
+    "theme": "presentar",
     "notions": [
-      "interrogativos"
+      "preguntas"
     ],
     "level": 2,
     "label": "Compréhension orale",
     "prompt": "Écoute la question et choisis la bonne réponse.",
     "promptLang": "fr",
-    "say": "¿Cómo te llamas?",
-    "answer": "Me llamo Sancho Panza.",
+    "say": "¿Cuántos hermanos tienes?",
+    "answer": "Tengo un hermano y una hermana.",
     "accept": [],
     "distractors": [
-      "Tengo cincuenta años.",
-      "Vivo en un pueblo de la Mancha.",
-      "Soy de La Mancha."
+      "Se llama Ana.",
+      "Es alto y moreno.",
+      "Tiene setenta años."
     ],
     "writable": false,
     "translation": "",
-    "explanation": "Question entendue : « ¿Cómo te llamas? ». Bonne réponse : « Me llamo Sancho Panza. ». Mots interrogatifs (page Observa) : ¿Quién? = qui ? · ¿Cómo? = comment ? · ¿Dónde? = où ? · ¿Cuántos? = combien ?",
-    "source": "dq1"
+    "explanation": "Question entendue : « ¿Cuántos hermanos tienes? ». Bonne réponse : « Tengo un hermano y una hermana. ».",
+    "source": "contenu-familia"
   },
   {
-    "id": "eco-pregunta-vives",
+    "id": "eco-preg-2",
     "type": "ecoute",
-    "theme": "identidad",
+    "theme": "presentar",
     "notions": [
-      "interrogativos"
+      "preguntas"
     ],
     "level": 2,
     "label": "Compréhension orale",
     "prompt": "Écoute la question et choisis la bonne réponse.",
     "promptLang": "fr",
-    "say": "¿Dónde vives?",
-    "answer": "Vivo en un pueblo de la Mancha.",
+    "say": "¿Cómo es tu madre?",
+    "answer": "Es baja y tiene el pelo rizado.",
     "accept": [],
     "distractors": [
-      "Me llamo Sancho Panza.",
-      "Tengo cincuenta años.",
-      "Soy don Quijote."
+      "Tengo dos hermanos.",
+      "Se llama Lola.",
+      "Tiene cuarenta años."
     ],
     "writable": false,
     "translation": "",
-    "explanation": "Question entendue : « ¿Dónde vives? ». Bonne réponse : « Vivo en un pueblo de la Mancha. ». Mots interrogatifs (page Observa) : ¿Quién? = qui ? · ¿Cómo? = comment ? · ¿Dónde? = où ? · ¿Cuántos? = combien ?",
-    "source": "dq1"
+    "explanation": "Question entendue : « ¿Cómo es tu madre? ». Bonne réponse : « Es baja y tiene el pelo rizado. ».",
+    "source": "contenu-familia"
   },
   {
-    "id": "eco-pregunta-anos",
+    "id": "eco-preg-3",
     "type": "ecoute",
-    "theme": "identidad",
+    "theme": "presentar",
     "notions": [
-      "interrogativos"
+      "preguntas"
+    ],
+    "level": 1,
+    "label": "Compréhension orale",
+    "prompt": "Écoute la question et choisis la bonne réponse.",
+    "promptLang": "fr",
+    "say": "¿Cómo se llama tu padre?",
+    "answer": "Se llama Pedro.",
+    "accept": [],
+    "distractors": [
+      "Es alto.",
+      "Lleva gafas.",
+      "Tengo tres primos."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Question entendue : « ¿Cómo se llama tu padre? ». Bonne réponse : « Se llama Pedro. ».",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "eco-preg-4",
+    "type": "ecoute",
+    "theme": "presentar",
+    "notions": [
+      "preguntas"
     ],
     "level": 2,
     "label": "Compréhension orale",
     "prompt": "Écoute la question et choisis la bonne réponse.",
     "promptLang": "fr",
-    "say": "¿Cuántos años tienes?",
-    "answer": "Tengo cincuenta años.",
+    "say": "¿Cuántos años tiene tu abuelo?",
+    "answer": "Tiene ochenta años.",
     "accept": [],
     "distractors": [
-      "Me llamo don Quijote.",
-      "Vivo en La Mancha.",
-      "Soy un caballero."
+      "Es calvo.",
+      "Se llama Paco.",
+      "Tengo ocho años."
     ],
     "writable": false,
     "translation": "",
-    "explanation": "Question entendue : « ¿Cuántos años tienes? ». Bonne réponse : « Tengo cincuenta años. ». Mots interrogatifs (page Observa) : ¿Quién? = qui ? · ¿Cómo? = comment ? · ¿Dónde? = où ? · ¿Cuántos? = combien ?",
-    "source": "dq1"
+    "explanation": "Question entendue : « ¿Cuántos años tiene tu abuelo? ». Bonne réponse : « Tiene ochenta años. ».",
+    "source": "contenu-familia"
   },
   {
-    "id": "eco-pregunta-eres",
+    "id": "eco-preg-5",
     "type": "ecoute",
-    "theme": "identidad",
+    "theme": "presentar",
     "notions": [
-      "interrogativos"
+      "preguntas"
     ],
     "level": 3,
     "label": "Compréhension orale",
     "prompt": "Écoute la question et choisis la bonne réponse.",
     "promptLang": "fr",
-    "say": "¿Quién eres?",
-    "answer": "Soy don Quijote.",
+    "say": "¿Quién es la mujer de la foto?",
+    "answer": "Es mi tía Rosa.",
     "accept": [],
     "distractors": [
-      "Tengo cincuenta años.",
-      "Vivo en el Toboso.",
-      "Me gustan los libros."
+      "Es rubia.",
+      "Tiene los ojos azules.",
+      "Somos cinco."
     ],
     "writable": false,
     "translation": "",
-    "explanation": "Question entendue : « ¿Quién eres? ». Bonne réponse : « Soy don Quijote. ». Mots interrogatifs (page Observa) : ¿Quién? = qui ? · ¿Cómo? = comment ? · ¿Dónde? = où ? · ¿Cuántos? = combien ?",
-    "source": "dq1"
-  },
-  {
-    "id": "eco-pregunta-dulcinea",
-    "type": "ecoute",
-    "theme": "identidad",
-    "notions": [
-      "interrogativos"
-    ],
-    "level": 3,
-    "label": "Compréhension orale",
-    "prompt": "Écoute la question et choisis la bonne réponse.",
-    "promptLang": "fr",
-    "say": "¿Quién es Dulcinea?",
-    "answer": "Se llama en realidad Aldonza Lorenzo.",
-    "accept": [],
-    "distractors": [
-      "Tiene veinte años.",
-      "Es un burro.",
-      "Vive con don Quijote."
-    ],
-    "writable": false,
-    "translation": "",
-    "explanation": "Question entendue : « ¿Quién es Dulcinea? ». Bonne réponse : « Se llama en realidad Aldonza Lorenzo. ». Mots interrogatifs (page Observa) : ¿Quién? = qui ? · ¿Cómo? = comment ? · ¿Dónde? = où ? · ¿Cuántos? = combien ?",
-    "source": "dq2"
-  },
-  {
-    "id": "eco-quien-quijote",
-    "type": "ecoute",
-    "theme": "personajes",
-    "notions": [
-      "personajes"
-    ],
-    "level": 2,
-    "label": "Compréhension orale",
-    "prompt": "Écoute : qui parle ?",
-    "promptLang": "fr",
-    "say": "Tengo cincuenta años. Me gustan los libros.",
-    "answer": "Don Quijote",
-    "accept": [],
-    "distractors": [
-      "Sancho Panza",
-      "Aldonza",
-      "Antonia"
-    ],
-    "writable": false,
-    "translation": "",
-    "explanation": "Tu as entendu : « Tengo cincuenta años. Me gustan los libros. » C’est Don Quijote.",
-    "source": "intro"
-  },
-  {
-    "id": "eco-quien-sancho",
-    "type": "ecoute",
-    "theme": "personajes",
-    "notions": [
-      "personajes"
-    ],
-    "level": 2,
-    "label": "Compréhension orale",
-    "prompt": "Écoute : qui parle ?",
-    "promptLang": "fr",
-    "say": "Soy el escudero. Tengo un burro: se llama Rucio.",
-    "answer": "Sancho Panza",
-    "accept": [],
-    "distractors": [
-      "Don Quijote",
-      "Aldonza",
-      "Antonia"
-    ],
-    "writable": false,
-    "translation": "",
-    "explanation": "Tu as entendu : « Soy el escudero. Tengo un burro: se llama Rucio. » C’est Sancho Panza.",
-    "source": "dq1"
-  },
-  {
-    "id": "eco-quien-aldonza",
-    "type": "ecoute",
-    "theme": "personajes",
-    "notions": [
-      "teatro-dulcinea"
-    ],
-    "level": 2,
-    "label": "Compréhension orale",
-    "prompt": "Écoute : qui parle ?",
-    "promptLang": "fr",
-    "say": "En el Toboso vivo, sí, pero ¡no soy princesa!",
-    "answer": "Aldonza",
-    "accept": [],
-    "distractors": [
-      "Antonia",
-      "Sancho Panza",
-      "Don Quijote"
-    ],
-    "writable": false,
-    "translation": "",
-    "explanation": "Tu as entendu : « En el Toboso vivo, sí, pero ¡no soy princesa! » C’est Aldonza.",
-    "source": "dulcinea"
-  },
-  {
-    "id": "eco-quien-antonia",
-    "type": "ecoute",
-    "theme": "personajes",
-    "notions": [
-      "personajes"
-    ],
-    "level": 3,
-    "label": "Compréhension orale",
-    "prompt": "Écoute : qui parle ?",
-    "promptLang": "fr",
-    "say": "Soy la sobrina de don Quijote. Tengo veinte años.",
-    "answer": "Antonia",
-    "accept": [],
-    "distractors": [
-      "Aldonza",
-      "La sirvienta",
-      "Sancho Panza"
-    ],
-    "writable": false,
-    "translation": "",
-    "explanation": "Tu as entendu : « Soy la sobrina de don Quijote. Tengo veinte años. » C’est Antonia.",
-    "source": "dq2"
-  },
-  {
-    "id": "eco-quien-amor",
-    "type": "ecoute",
-    "theme": "personajes",
-    "notions": [
-      "teatro-dulcinea"
-    ],
-    "level": 3,
-    "label": "Compréhension orale",
-    "prompt": "Écoute : qui parle ?",
-    "promptLang": "fr",
-    "say": "Tú eres mi único amor. Por favor, mírame, Dulcinea.",
-    "answer": "Don Quijote",
-    "accept": [],
-    "distractors": [
-      "Sancho Panza",
-      "Aldonza",
-      "Una aldeana"
-    ],
-    "writable": false,
-    "translation": "",
-    "explanation": "Tu as entendu : « Tú eres mi único amor. Por favor, mírame, Dulcinea. » C’est Don Quijote.",
-    "source": "dulcinea"
-  },
-  {
-    "id": "eco-quien-aldeanas",
-    "type": "ecoute",
-    "theme": "personajes",
-    "notions": [
-      "teatro-dulcinea"
-    ],
-    "level": 3,
-    "label": "Compréhension orale",
-    "prompt": "Écoute : qui parle ?",
-    "promptLang": "fr",
-    "say": "¡Dejadnos pasar! ¡Tenemos prisa!",
-    "answer": "Las aldeanas",
-    "accept": [],
-    "distractors": [
-      "Don Quijote",
-      "Sancho Panza",
-      "El galgo"
-    ],
-    "writable": false,
-    "translation": "",
-    "explanation": "Tu as entendu : « ¡Dejadnos pasar! ¡Tenemos prisa! » C’est Las aldeanas.",
-    "source": "dulcinea"
+    "explanation": "Question entendue : « ¿Quién es la mujer de la foto? ». Bonne réponse : « Es mi tía Rosa. ».",
+    "source": "contenu-familia"
   }
 ]

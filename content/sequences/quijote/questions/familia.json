@@ -1,0 +1,1634 @@
+[
+  {
+    "id": "fam-padre-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "le père",
+    "promptLang": "fr",
+    "emoji": "👨",
+    "answer": "el padre",
+    "accept": [],
+    "distractors": [
+      "la madre",
+      "el hermano",
+      "los hermanos"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "el padre = le père.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-padre-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "el padre",
+    "emoji": "👨",
+    "answer": "le père",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "la mère",
+      "le frère",
+      "les frères et sœurs"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "el padre = le père.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-madre-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "la mère",
+    "promptLang": "fr",
+    "emoji": "👩",
+    "answer": "la madre",
+    "accept": [],
+    "distractors": [
+      "los padres",
+      "la hermana",
+      "el hijo"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "la madre = la mère.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-madre-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "la madre",
+    "emoji": "👩",
+    "answer": "la mère",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "les parents",
+      "la sœur",
+      "le fils"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "la madre = la mère.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-padres-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "les parents",
+    "promptLang": "fr",
+    "answer": "los padres",
+    "accept": [],
+    "distractors": [
+      "el hermano",
+      "los hermanos",
+      "la hija"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "los padres = les parents.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-padres-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "los padres",
+    "answer": "les parents",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "le frère",
+      "les frères et sœurs",
+      "la fille (de quelqu’un)"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "los padres = les parents.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hermano-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "le frère",
+    "promptLang": "fr",
+    "emoji": "👦",
+    "answer": "el hermano",
+    "accept": [],
+    "distractors": [
+      "la hermana",
+      "el hijo",
+      "los hijos"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "el hermano = le frère.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hermano-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "el hermano",
+    "emoji": "👦",
+    "answer": "le frère",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "la sœur",
+      "le fils",
+      "les enfants (de quelqu’un)"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "el hermano = le frère.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hermana-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "la sœur",
+    "promptLang": "fr",
+    "emoji": "👧",
+    "answer": "la hermana",
+    "accept": [],
+    "distractors": [
+      "los hermanos",
+      "la hija",
+      "el bebé"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "la hermana = la sœur.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hermana-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "la hermana",
+    "emoji": "👧",
+    "answer": "la sœur",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "les frères et sœurs",
+      "la fille (de quelqu’un)",
+      "le bébé"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "la hermana = la sœur.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hermanos-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 2,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "les frères et sœurs",
+    "promptLang": "fr",
+    "answer": "los hermanos",
+    "accept": [],
+    "distractors": [
+      "el hijo",
+      "los hijos",
+      "el marido"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "los hermanos = les frères et sœurs.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hermanos-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "los hermanos",
+    "answer": "les frères et sœurs",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "le fils",
+      "les enfants (de quelqu’un)",
+      "le mari"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "los hermanos = les frères et sœurs.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hijo-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "le fils",
+    "promptLang": "fr",
+    "answer": "el hijo",
+    "accept": [],
+    "distractors": [
+      "la hija",
+      "el bebé",
+      "la mujer"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "el hijo = le fils.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hijo-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "el hijo",
+    "answer": "le fils",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "la fille (de quelqu’un)",
+      "le bébé",
+      "la femme (l’épouse)"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "el hijo = le fils.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hija-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "la fille (de quelqu’un)",
+    "promptLang": "fr",
+    "answer": "la hija",
+    "accept": [],
+    "distractors": [
+      "los hijos",
+      "el marido",
+      "la familia"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "la hija = la fille (de quelqu’un).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hija-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "la hija",
+    "answer": "la fille (de quelqu’un)",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "les enfants (de quelqu’un)",
+      "le mari",
+      "la famille"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "la hija = la fille (de quelqu’un).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hijos-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 2,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "les enfants (de quelqu’un)",
+    "promptLang": "fr",
+    "answer": "los hijos",
+    "accept": [],
+    "distractors": [
+      "el bebé",
+      "la mujer",
+      "el abuelo"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "los hijos = les enfants (de quelqu’un).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hijos-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "los hijos",
+    "answer": "les enfants (de quelqu’un)",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "le bébé",
+      "la femme (l’épouse)",
+      "le grand-père"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "los hijos = les enfants (de quelqu’un).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-bebe-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "le bébé",
+    "promptLang": "fr",
+    "emoji": "👶",
+    "answer": "el bebé",
+    "accept": [],
+    "distractors": [
+      "el marido",
+      "la familia",
+      "la abuela"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "el bebé = le bébé.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-bebe-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "el bebé",
+    "emoji": "👶",
+    "answer": "le bébé",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "le mari",
+      "la famille",
+      "la grand-mère"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "el bebé = le bébé.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-marido-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 2,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "le mari",
+    "promptLang": "fr",
+    "answer": "el marido",
+    "accept": [],
+    "distractors": [
+      "la mujer",
+      "el abuelo",
+      "los abuelos"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "el marido = le mari.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-marido-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "el marido",
+    "answer": "le mari",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "la femme (l’épouse)",
+      "le grand-père",
+      "les grands-parents"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "el marido = le mari.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-mujer-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 2,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "la femme (l’épouse)",
+    "promptLang": "fr",
+    "answer": "la mujer",
+    "accept": [],
+    "distractors": [
+      "la familia",
+      "la abuela",
+      "el nieto"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "la mujer = la femme (l’épouse).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-mujer-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "la mujer",
+    "answer": "la femme (l’épouse)",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "la famille",
+      "la grand-mère",
+      "le petit-fils"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "la mujer = la femme (l’épouse).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-familia-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "la famille",
+    "promptLang": "fr",
+    "answer": "la familia",
+    "accept": [],
+    "distractors": [
+      "el abuelo",
+      "los abuelos",
+      "la nieta"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "la familia = la famille.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-familia-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "la familia",
+    "answer": "la famille",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "le grand-père",
+      "les grands-parents",
+      "la petite-fille"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "la familia = la famille.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-abuelo-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "le grand-père",
+    "promptLang": "fr",
+    "emoji": "👴",
+    "answer": "el abuelo",
+    "accept": [],
+    "distractors": [
+      "la abuela",
+      "el nieto",
+      "el tío"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "el abuelo = le grand-père.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-abuelo-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "el abuelo",
+    "emoji": "👴",
+    "answer": "le grand-père",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "la grand-mère",
+      "le petit-fils",
+      "l’oncle"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "el abuelo = le grand-père.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-abuela-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "la grand-mère",
+    "promptLang": "fr",
+    "emoji": "👵",
+    "answer": "la abuela",
+    "accept": [],
+    "distractors": [
+      "los abuelos",
+      "la nieta",
+      "la tía"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "la abuela = la grand-mère.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-abuela-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "la abuela",
+    "emoji": "👵",
+    "answer": "la grand-mère",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "les grands-parents",
+      "la petite-fille",
+      "la tante"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "la abuela = la grand-mère.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-abuelos-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 2,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "les grands-parents",
+    "promptLang": "fr",
+    "answer": "los abuelos",
+    "accept": [],
+    "distractors": [
+      "el nieto",
+      "el tío",
+      "el primo"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "los abuelos = les grands-parents.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-abuelos-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "los abuelos",
+    "answer": "les grands-parents",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "le petit-fils",
+      "l’oncle",
+      "le cousin"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "los abuelos = les grands-parents.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-nieto-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 2,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "le petit-fils",
+    "promptLang": "fr",
+    "answer": "el nieto",
+    "accept": [],
+    "distractors": [
+      "la nieta",
+      "la tía",
+      "la prima"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "el nieto = le petit-fils.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-nieto-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "el nieto",
+    "answer": "le petit-fils",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "la petite-fille",
+      "la tante",
+      "la cousine"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "el nieto = le petit-fils.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-nieta-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 2,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "la petite-fille",
+    "promptLang": "fr",
+    "answer": "la nieta",
+    "accept": [],
+    "distractors": [
+      "el tío",
+      "el primo",
+      "el sobrino"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "la nieta = la petite-fille.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-nieta-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "la nieta",
+    "answer": "la petite-fille",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "l’oncle",
+      "le cousin",
+      "le neveu"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "la nieta = la petite-fille.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-tio-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "l’oncle",
+    "promptLang": "fr",
+    "answer": "el tío",
+    "accept": [],
+    "distractors": [
+      "la tía",
+      "la prima",
+      "la sobrina"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "el tío = l’oncle.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-tio-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "el tío",
+    "answer": "l’oncle",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "la tante",
+      "la cousine",
+      "la nièce"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "el tío = l’oncle.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-tia-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "la tante",
+    "promptLang": "fr",
+    "answer": "la tía",
+    "accept": [],
+    "distractors": [
+      "el primo",
+      "el sobrino",
+      "el hijo único"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "la tía = la tante.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-tia-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "la tía",
+    "answer": "la tante",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "le cousin",
+      "le neveu",
+      "le fils unique"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "la tía = la tante.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-primo-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "le cousin",
+    "promptLang": "fr",
+    "answer": "el primo",
+    "accept": [],
+    "distractors": [
+      "la prima",
+      "la sobrina",
+      "el hermano mayor"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "el primo = le cousin.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-primo-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "el primo",
+    "answer": "le cousin",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "la cousine",
+      "la nièce",
+      "le grand frère"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "el primo = le cousin.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-prima-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "la cousine",
+    "promptLang": "fr",
+    "answer": "la prima",
+    "accept": [],
+    "distractors": [
+      "el sobrino",
+      "el hijo único",
+      "la hermana menor"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "la prima = la cousine.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-prima-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "la prima",
+    "answer": "la cousine",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "le neveu",
+      "le fils unique",
+      "la petite sœur"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "la prima = la cousine.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-sobrino-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 2,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "le neveu",
+    "promptLang": "fr",
+    "answer": "el sobrino",
+    "accept": [],
+    "distractors": [
+      "la sobrina",
+      "el hermano mayor",
+      "los gemelos"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "el sobrino = le neveu.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-sobrino-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "el sobrino",
+    "answer": "le neveu",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "la nièce",
+      "le grand frère",
+      "les jumeaux"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "el sobrino = le neveu.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-sobrina-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 2,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "la nièce",
+    "promptLang": "fr",
+    "answer": "la sobrina",
+    "accept": [],
+    "distractors": [
+      "el hijo único",
+      "la hermana menor",
+      "el padre"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "la sobrina = la nièce.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-sobrina-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-extendida"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "la sobrina",
+    "answer": "la nièce",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "le fils unique",
+      "la petite sœur",
+      "le père"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "la sobrina = la nièce.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hijo-unico-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 3,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "le fils unique",
+    "promptLang": "fr",
+    "answer": "el hijo único",
+    "accept": [],
+    "distractors": [
+      "el hermano mayor",
+      "los gemelos",
+      "la madre"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "el hijo único = le fils unique.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hijo-unico-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "el hijo único",
+    "answer": "le fils unique",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "le grand frère",
+      "les jumeaux",
+      "la mère"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "el hijo único = le fils unique.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hermano-mayor-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 3,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "le grand frère",
+    "promptLang": "fr",
+    "answer": "el hermano mayor",
+    "accept": [],
+    "distractors": [
+      "la hermana menor",
+      "el padre",
+      "los padres"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "el hermano mayor = le grand frère.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hermano-mayor-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "el hermano mayor",
+    "answer": "le grand frère",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "la petite sœur",
+      "le père",
+      "les parents"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "el hermano mayor = le grand frère.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hermana-menor-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 3,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "la petite sœur",
+    "promptLang": "fr",
+    "answer": "la hermana menor",
+    "accept": [],
+    "distractors": [
+      "los gemelos",
+      "la madre",
+      "el hermano"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "la hermana menor = la petite sœur.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-hermana-menor-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "la hermana menor",
+    "answer": "la petite sœur",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "les jumeaux",
+      "la mère",
+      "le frère"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "la hermana menor = la petite sœur.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-gemelos-es",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 3,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "les jumeaux",
+    "promptLang": "fr",
+    "answer": "los gemelos",
+    "accept": [],
+    "distractors": [
+      "el padre",
+      "los padres",
+      "la hermana"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "los gemelos = les jumeaux.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-gemelos-fr",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-padres"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "los gemelos",
+    "answer": "les jumeaux",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "le père",
+      "les parents",
+      "la sœur"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "los gemelos = les jumeaux.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-rel-padre-padre",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": 2,
+    "label": "Les liens de parenté",
+    "prompt": "El padre de mi padre es mi ___.",
+    "answer": "abuelo",
+    "accept": [],
+    "distractors": [
+      "tío",
+      "primo",
+      "hermano"
+    ],
+    "writable": true,
+    "translation": "Le père de mon père est mon grand-père.",
+    "explanation": "Le père de mon père est mon grand-père. (abuelo)",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-rel-madre-madre",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": 2,
+    "label": "Les liens de parenté",
+    "prompt": "La madre de mi madre es mi ___.",
+    "answer": "abuela",
+    "accept": [],
+    "distractors": [
+      "tía",
+      "prima",
+      "hermana"
+    ],
+    "writable": true,
+    "translation": "La mère de ma mère est ma grand-mère.",
+    "explanation": "La mère de ma mère est ma grand-mère. (abuela)",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-rel-hermano-padre",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": 2,
+    "label": "Les liens de parenté",
+    "prompt": "El hermano de mi padre es mi ___.",
+    "answer": "tío",
+    "accept": [],
+    "distractors": [
+      "abuelo",
+      "primo",
+      "sobrino"
+    ],
+    "writable": true,
+    "translation": "Le frère de mon père est mon oncle.",
+    "explanation": "Le frère de mon père est mon oncle. (tío)",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-rel-hermana-madre",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": 2,
+    "label": "Les liens de parenté",
+    "prompt": "La hermana de mi madre es mi ___.",
+    "answer": "tía",
+    "accept": [],
+    "distractors": [
+      "abuela",
+      "prima",
+      "sobrina"
+    ],
+    "writable": true,
+    "translation": "La sœur de ma mère est ma tante.",
+    "explanation": "La sœur de ma mère est ma tante. (tía)",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-rel-hijo-tio",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": 2,
+    "label": "Les liens de parenté",
+    "prompt": "El hijo de mi tío es mi ___.",
+    "answer": "primo",
+    "accept": [],
+    "distractors": [
+      "sobrino",
+      "hermano",
+      "nieto"
+    ],
+    "writable": true,
+    "translation": "Le fils de mon oncle est mon cousin.",
+    "explanation": "Le fils de mon oncle est mon cousin. (primo)",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-rel-hija-tia",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": 2,
+    "label": "Les liens de parenté",
+    "prompt": "La hija de mi tía es mi ___.",
+    "answer": "prima",
+    "accept": [],
+    "distractors": [
+      "sobrina",
+      "hermana",
+      "nieta"
+    ],
+    "writable": true,
+    "translation": "La fille de ma tante est ma cousine.",
+    "explanation": "La fille de ma tante est ma cousine. (prima)",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-rel-hijo-hermano",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": 3,
+    "label": "Les liens de parenté",
+    "prompt": "El hijo de mi hermano es mi ___.",
+    "answer": "sobrino",
+    "accept": [],
+    "distractors": [
+      "primo",
+      "nieto",
+      "tío"
+    ],
+    "writable": true,
+    "translation": "Le fils de mon frère est mon neveu.",
+    "explanation": "Le fils de mon frère est mon neveu. (sobrino)",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-rel-hija-hermana",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": 3,
+    "label": "Les liens de parenté",
+    "prompt": "La hija de mi hermana es mi ___.",
+    "answer": "sobrina",
+    "accept": [],
+    "distractors": [
+      "prima",
+      "nieta",
+      "tía"
+    ],
+    "writable": true,
+    "translation": "La fille de ma sœur est ma nièce.",
+    "explanation": "La fille de ma sœur est ma nièce. (sobrina)",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-rel-nieto",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": 3,
+    "label": "Les liens de parenté",
+    "prompt": "Para mi abuelo, yo soy su ___.",
+    "answer": "nieto",
+    "accept": [],
+    "distractors": [
+      "hijo",
+      "sobrino",
+      "primo"
+    ],
+    "writable": true,
+    "translation": "Pour mon grand-père, je suis son petit-fils.",
+    "explanation": "Pour mon grand-père, je suis son petit-fils. (nieto)",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-rel-marido-tia",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": 3,
+    "label": "Les liens de parenté",
+    "prompt": "El marido de mi tía es mi ___.",
+    "answer": "tío",
+    "accept": [],
+    "distractors": [
+      "abuelo",
+      "primo",
+      "padre"
+    ],
+    "writable": true,
+    "translation": "Le mari de ma tante est mon oncle.",
+    "explanation": "Le mari de ma tante est mon oncle. (tío)",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-rel-madre-primo",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": 3,
+    "label": "Les liens de parenté",
+    "prompt": "La madre de mi primo es mi ___.",
+    "answer": "tía",
+    "accept": [],
+    "distractors": [
+      "abuela",
+      "hermana",
+      "prima"
+    ],
+    "writable": true,
+    "translation": "La mère de mon cousin est ma tante.",
+    "explanation": "La mère de mon cousin est ma tante. (tía)",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-rel-padres-padres",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": 2,
+    "label": "Les liens de parenté",
+    "prompt": "Los padres de mis padres son mis ___.",
+    "answer": "abuelos",
+    "accept": [],
+    "distractors": [
+      "tíos",
+      "primos",
+      "hermanos"
+    ],
+    "writable": true,
+    "translation": "Les parents de mes parents sont mes grands-parents.",
+    "explanation": "Les parents de mes parents sont mes grands-parents. (abuelos)",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-rel-hijos-tios",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": 3,
+    "label": "Les liens de parenté",
+    "prompt": "Los hijos de mis tíos son mis ___.",
+    "answer": "primos",
+    "accept": [],
+    "distractors": [
+      "sobrinos",
+      "hermanos",
+      "nietos"
+    ],
+    "writable": true,
+    "translation": "Les enfants de mes oncles et tantes sont mes cousins.",
+    "explanation": "Les enfants de mes oncles et tantes sont mes cousins. (primos)",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-rel-hijo-unico",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": "jefe",
+    "label": "Les liens de parenté",
+    "prompt": "No tengo hermanos ni hermanas: soy hijo ___.",
+    "answer": "único",
+    "accept": [],
+    "distractors": [
+      "mayor",
+      "menor",
+      "gemelo"
+    ],
+    "writable": true,
+    "translation": "Je n’ai ni frère ni sœur : je suis fils unique.",
+    "explanation": "Je n’ai ni frère ni sœur : je suis fils unique. (único)",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "fam-rel-mujer-abuelo",
+    "type": "qcm",
+    "theme": "vocabulario",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": "jefe",
+    "label": "Les liens de parenté",
+    "prompt": "La mujer de mi abuelo es mi ___.",
+    "answer": "abuela",
+    "accept": [],
+    "distractors": [
+      "madre",
+      "tía",
+      "nieta"
+    ],
+    "writable": true,
+    "translation": "La femme de mon grand-père est ma grand-mère.",
+    "explanation": "La femme de mon grand-père est ma grand-mère. (abuela)",
+    "source": "contenu-familia"
+  }
+]

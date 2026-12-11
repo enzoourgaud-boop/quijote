@@ -49,12 +49,12 @@ test('une partie courte entière (les trois actes raccourcis)', async ({ page })
 test('l’élève choisit ce qu’il veut travailler', async ({ page }) => {
   await page.fill('#pseudo', 'Bot');
   await page.click('text=Créer et jouer');
-  await page.locator('.temas-eleccion label:has-text("Conjugación") input').check();
-  await expect(page.locator('.temas-eleccion')).toContainText('seulement sur : Conjugación');
+  await page.locator('.temas-eleccion label:has-text("Ser, tener, llevar") input').check();
+  await expect(page.locator('.temas-eleccion')).toContainText('seulement sur : Ser, tener, llevar');
   await page.getByRole('button', { name: 'Commencer le chemin' }).click();
   await page.locator('.sala.puede').first().click();
   for (let i = 0; i < 4; i++) {
-    await expect(page.locator('.qa .tag').first()).toHaveText('Conjugación');
+    await expect(page.locator('.qa .tag').first()).toHaveText('Ser, tener, llevar');
     await answerCurrent(page, data);
     const next = page.locator('.combate .fb .btn');
     if (await next.count()) await next.click();
@@ -66,7 +66,7 @@ test('espace professeur : code de classe appliqué côté élève', async ({ pag
   await page.goto('./#prof');
   await page.fill('#prof-code', 'profe2026');
   await page.click('text=Entrer');
-  await page.locator('label.check:has-text("Vocabulario") input').click();
+  await page.getByLabel('La familia', { exact: true }).click();
   await page.locator('label.check:has-text("Activer le chrono") input').click();
   const code = (await page.locator('.codigo').textContent())!.trim();
   const eleve = await context.newPage();
@@ -76,7 +76,7 @@ test('espace professeur : code de classe appliqué côté élève', async ({ pag
   await expect(eleve.locator('.clase')).toContainText('Avec chrono');
   await eleve.getByRole('button', { name: 'Commencer le chemin' }).click();
   await eleve.locator('.sala.puede').first().click();
-  await expect(eleve.locator('.qa .tag')).not.toHaveText('Vocabulario');
+  await expect(eleve.locator('.qa .tag')).not.toHaveText('La familia');
   await expect(eleve.locator('.crono')).toHaveCount(1); // le professeur a activé le chrono (coupé par défaut)
 });
 
@@ -235,6 +235,7 @@ test('páginas perdidas : les questions ratées attendent au début de la partie
   await expect(page.locator('.calentamiento .fb')).toContainText('Página recuperada');
   await expect(page.locator('.calentamiento')).toContainText('16 PV');
   await page.getByRole('button', { name: 'Page suivante' }).click();
+  await expect(page.locator('.qa.quiz[data-qid]:not(:has(.fb))')).toBeVisible(); // attendre la question suivante
   await answerCurrent(page, data, true);
   await page.getByRole('button', { name: 'Commencer le chemin' }).click();
   // sur la carte : 16 PV au lieu de 15, et une âme attend encore

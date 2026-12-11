@@ -1,7 +1,7 @@
 {
   "id": "quijote",
   "title": "Molinos y gigantes",
-  "tagline": "Roguelike d'espagnol · séquence Presentarse con Don Quijote",
+  "tagline": "Roguelike d'espagnol · séquence La familia : présenter sa famille et la décrire",
   "intro": "Un mago a ensorcelé La Mancha : les livres volent, les fromages roulent, et les moulins ressemblent à des géants. Accompagne don Quijote du pueblo jusqu'au Toboso et réponds en espagnol pour montrer le monde tel qu'il est « en realidad ». Au bout t'attend le Mago.",
   "victory": "Tu as vaincu le Mago. ¡No es un gigante, es un molino! La Mancha est redevenue réelle grâce à toi.",
   "defeatTitle": "¡Qué pena!",
@@ -15,7 +15,7 @@
   "themes": [
     {
       "id": "vocabulario",
-      "label": "Vocabulario",
+      "label": "La familia",
       "color": "#2a9d8f",
       "translationOptional": true,
       "check": {
@@ -23,124 +23,100 @@
       }
     },
     {
+      "id": "descripcion",
+      "label": "Descripción física",
+      "color": "#d1495b",
+      "translationOptional": true,
+      "check": {
+        "ignoreArticles": true
+      }
+    },
+    {
       "id": "conjugacion",
-      "label": "Conjugación",
+      "label": "Ser, tener, llevar",
       "color": "#e9a23b"
     },
     {
-      "id": "identidad",
-      "label": "Presentarse",
+      "id": "presentar",
+      "label": "Presentar a la familia",
       "color": "#8e6cc9"
-    },
-    {
-      "id": "personajes",
-      "label": "Personajes y textos",
-      "color": "#d1495b"
     }
   ],
   "notions": [
     {
-      "id": "voc-objetos",
-      "label": "Vocabulaire : objets, animaux et lieux (caballo, molino, lanza…)"
+      "id": "fam-padres",
+      "label": "La famille proche : padre, madre, hermano, hijo…"
     },
     {
-      "id": "voc-personas",
-      "label": "Vocabulaire : les personnes (caballero, escudero, vecino…)"
+      "id": "fam-extendida",
+      "label": "La famille élargie : abuelo, tío, primo, nieto…"
     },
     {
-      "id": "voc-adjetivos",
-      "label": "Vocabulaire : décrire quelqu'un (fiel, joven, rápido…)"
+      "id": "fam-relaciones",
+      "label": "Les liens : « la hermana de mi madre es mi tía »"
     },
     {
-      "id": "voc-video",
-      "label": "Lexique de la vidéo (fiel, hay que, siempre listo, ayudar)"
+      "id": "pelo",
+      "label": "Les cheveux : rubio, moreno, largo, corto, rizado…"
     },
     {
-      "id": "alfabeto",
-      "label": "L'alphabet espagnol et le Ñ"
+      "id": "ojos",
+      "label": "Les yeux : azules, verdes, marrones, negros"
+    },
+    {
+      "id": "estatura",
+      "label": "La taille : alto, bajo, de estatura media"
+    },
+    {
+      "id": "corpulencia",
+      "label": "La corpulence : delgado, gordo"
+    },
+    {
+      "id": "accesorios",
+      "label": "Gafas, barba, bigote"
+    },
+    {
+      "id": "acuerdo",
+      "label": "L'accord de l'adjectif (alto / alta / altos)"
     },
     {
       "id": "ser",
-      "label": "SER au présent (soy, eres, es)"
-    },
-    {
-      "id": "estar",
-      "label": "ESTAR au présent (estoy, estás, está)"
+      "label": "SER au présent (soy, eres, es, somos, sois, son)"
     },
     {
       "id": "tener",
-      "label": "TENER au présent (tengo, tienes, tiene)"
+      "label": "TENER au présent (tengo, tienes, tiene, tenemos, tenéis, tienen)"
     },
     {
-      "id": "verbos-regulares",
-      "label": "Verbes réguliers au présent (-AR, -ER, -IR)"
+      "id": "llevar",
+      "label": "LLEVAR au présent (llevo, llevas, lleva, llevamos, lleváis, llevan)"
     },
     {
-      "id": "gustar",
-      "label": "Me gusta / me gustan"
+      "id": "ser-tener-llevar",
+      "label": "Choisir entre SER, TENER et LLEVAR"
     },
     {
-      "id": "presentarse",
-      "label": "Se présenter (me llamo, soy, tengo… años, vivo en)"
+      "id": "posesivos",
+      "label": "Les possessifs : mi / mis, tu / tus, su / sus"
     },
     {
       "id": "presentar",
-      "label": "Présenter quelqu'un (se llama, es, tiene, vive)"
+      "label": "Présenter sa famille (este es mi padre, se llama…)"
     },
     {
-      "id": "interrogativos",
-      "label": "Les mots interrogatifs (quién, cómo, dónde, cuántos)"
-    },
-    {
-      "id": "ficha",
-      "label": "La fiche d'identité (nombre, apellido, edad…)"
+      "id": "preguntas",
+      "label": "Les questions : ¿Cuántos hermanos tienes? ¿Cómo es?"
     },
     {
       "id": "numeros",
-      "label": "Les nombres (tres, veinte, cuarenta, cincuenta)"
-    },
-    {
-      "id": "personajes",
-      "label": "Les personnages et leurs relations"
-    },
-    {
-      "id": "mancha-cervantes",
-      "label": "La Mancha, Cervantes et les adaptations"
-    },
-    {
-      "id": "teatro-dulcinea",
-      "label": "La scène de théâtre « ¡Hermosa Dulcinea! »"
-    },
-    {
-      "id": "hors-documents",
-      "label": "Hors documents (à vérifier)"
+      "label": "Les nombres et l'âge"
     }
   ],
   "sources": [
     {
-      "id": "intro",
-      "title": "Enquêtes : mots codés et phrases en désordre",
-      "file": "sources/intro.pdf"
-    },
-    {
-      "id": "dq1",
-      "title": "Don Quijote de la Mancha : Ayuda, fiche, Observa",
-      "file": "sources/DQ1.pdf"
-    },
-    {
-      "id": "dq2",
-      "title": "Paso 3 : ¿Quién es él?, ¿y ella?",
-      "file": "sources/DQ_2.pdf"
-    },
-    {
-      "id": "conjugacion",
-      "title": "Exercices : ser, estar, tener",
-      "file": "sources/exercice_conjugaison_ser_estar_tener_x2.pdf"
-    },
-    {
-      "id": "dulcinea",
-      "title": "¡Hermosa Dulcinea! (théâtre)",
-      "file": "sources/Hermosa_Dulcinea.pdf"
+      "id": "contenu-familia",
+      "title": "Contenu rédigé pour le jeu (pas de document fourni) : à vérifier",
+      "file": "sources/contenu-sequence.md"
     }
   ],
   "player": {

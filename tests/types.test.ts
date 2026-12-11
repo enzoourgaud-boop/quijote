@@ -39,13 +39,13 @@ describe('nouveaux types de questions', () => {
   });
 
   it('scène : une position laissée libre sur un axe accepte toute rangée', () => {
-    const q = byType('scene').find(x => x.type === 'scene' && x.scene.items.some(it => !it.row)) as Extract<Question, { type: 'scene' }>;
+    const q = byType('scene').find(x => x.type === 'scene' && x.scene.items.some(it => !it.row || !it.col)) as Extract<Question, { type: 'scene' }>;
     expect(q).toBeTruthy();
-    const free = q.scene.items.find(it => !it.row)!;
+    const free = q.scene.items.find(it => !it.row || !it.col)!;
     const decor = content().scenes.decors.find(d => d.id === q.scene.decor)!;
     const v = JSON.parse(canonicalValue(q)) as Record<string, string>;
-    for (const r of decor.rows) {
-      v[free.object] = `${r[0]}|${free.col}`;
+    for (const cell of free.row ? decor.cols.map(c => `${free.row}|${c[0]}`) : decor.rows.map(r => `${r[0]}|${free.col}`)) {
+      v[free.object] = cell;
       expect(judgeQuestion(q, 'place', JSON.stringify(v), DEFAULT_CHECK)).toBe('ok');
     }
   });

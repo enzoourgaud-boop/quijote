@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { canonicalValue, wrongValue } from '../src/engine/questions';
 import { DEFAULT_SETTINGS, Game } from '../src/engine/game';
-import { content } from './helpers';
+import { content, contentWithDisabled } from './helpers';
 import { simulate } from './sim';
 
 const S = { ...DEFAULT_SETTINGS, chrono: true }; // chrono coupé par défaut : on l'active pour tester son effet
@@ -131,15 +131,16 @@ describe('moteur de partie', () => {
   });
 
   it('les thèmes désactivés ne sont jamais posés', () => {
-    const g = Game.newRun(content(), { ...S, themes: ['personajes'] }, 'THEME-1');
-    autoplay(g, 600, () => false, () => expect(g.question!.theme).toBe('personajes'));
+    const g = Game.newRun(content(), { ...S, themes: ['descripcion'] }, 'THEME-1');
+    autoplay(g, 600, () => false, () => expect(g.question!.theme).toBe('descripcion'));
   });
 
   it('les questions désactivées ne sont jamais posées', () => {
-    const disabled = new Set(content().questions.filter(q => q.disabled).map(q => q.id));
+    const c = contentWithDisabled();
+    const disabled = new Set(c.questions.filter(q => q.disabled).map(q => q.id));
     expect(disabled.size).toBeGreaterThan(0);
     for (let i = 0; i < 30; i++) {
-      const g = Game.newRun(content(), { ...S, themes: ['personajes'] }, `DIS-${i}`);
+      const g = Game.newRun(c, { ...S, themes: ['descripcion'] }, `DIS-${i}`);
       autoplay(g, 200, k => k % 3 === 0, () => expect(disabled.has(g.question!.id)).toBe(false));
     }
   });

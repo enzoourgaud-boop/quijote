@@ -1,348 +1,237 @@
 [
   {
-    "id": "vf-sancho-vecino",
+    "id": "vf-des-1",
     "type": "vrai-faux",
-    "theme": "personajes",
+    "theme": "descripcion",
     "notions": [
-      "personajes"
+      "pelo"
     ],
     "level": 1,
     "label": "¿Verdadero o falso?",
-    "prompt": "Sancho es el vecino de don Quijote.",
-    "answer": "verdadero",
-    "translation": "Sancho est le voisin de don Quichotte.",
-    "explanation": "Verdadero : es vecino y fiel compañero de don Quijote.",
-    "source": "dq2"
-  },
-  {
-    "id": "vf-sancho-caballo",
-    "type": "vrai-faux",
-    "theme": "personajes",
-    "notions": [
-      "personajes"
-    ],
-    "level": 1,
-    "label": "¿Verdadero o falso?",
-    "prompt": "Sancho tiene un caballo.",
+    "prompt": "Tiene el pelo corto.",
+    "emoji": "svg:retrato-rubio-largo",
     "answer": "falso",
-    "translation": "Sancho a un cheval.",
-    "explanation": "Falso : la montura de Sancho es un burro, Rucio.",
-    "source": "dq2"
+    "translation": "",
+    "explanation": "Falso : tiene el pelo largo.",
+    "source": "contenu-familia"
   },
   {
-    "id": "vf-rucio-amigo",
+    "id": "vf-des-2",
     "type": "vrai-faux",
-    "theme": "personajes",
+    "theme": "descripcion",
     "notions": [
-      "personajes"
+      "pelo"
     ],
     "level": 1,
     "label": "¿Verdadero o falso?",
-    "prompt": "Rucio es muy amigo de Rocinante.",
+    "prompt": "Es rubia.",
+    "emoji": "svg:retrato-rubio-largo",
     "answer": "verdadero",
-    "translation": "Rucio est très ami avec Rocinante.",
-    "explanation": "Verdadero : ¡Es muy amigo de Rocinante!",
-    "source": "dq2"
+    "translation": "",
+    "explanation": "Verdadero : tiene el pelo rubio.",
+    "source": "contenu-familia"
   },
   {
-    "id": "vf-dulcinea-aldonza",
+    "id": "vf-des-3",
     "type": "vrai-faux",
-    "theme": "personajes",
+    "theme": "descripcion",
     "notions": [
-      "mancha-cervantes"
+      "pelo"
     ],
     "level": 1,
     "label": "¿Verdadero o falso?",
-    "prompt": "Dulcinea se llama en realidad Aldonza Lorenzo.",
+    "prompt": "Lleva barba.",
+    "emoji": "svg:retrato-calvo-barba",
     "answer": "verdadero",
-    "translation": "Dulcinée s’appelle en réalité Aldonza Lorenzo.",
-    "explanation": "Verdadero.",
-    "source": "dq2"
+    "translation": "",
+    "explanation": "Verdadero : es calvo y lleva barba.",
+    "source": "contenu-familia"
   },
   {
-    "id": "vf-dulcinea-ciudad",
+    "id": "vf-des-4",
     "type": "vrai-faux",
-    "theme": "personajes",
+    "theme": "descripcion",
     "notions": [
-      "mancha-cervantes"
+      "pelo"
+    ],
+    "level": 1,
+    "label": "¿Verdadero o falso?",
+    "prompt": "Tiene el pelo rizado.",
+    "emoji": "svg:retrato-calvo-barba",
+    "answer": "falso",
+    "translation": "",
+    "explanation": "Falso : es calvo, no tiene pelo.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "vf-des-5",
+    "type": "vrai-faux",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 1,
+    "label": "¿Verdadero o falso?",
+    "prompt": "Lleva gafas.",
+    "emoji": "svg:retrato-castano-corto-gafas",
+    "answer": "verdadero",
+    "translation": "",
+    "explanation": "Verdadero : lleva gafas.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "vf-des-6",
+    "type": "vrai-faux",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 1,
+    "label": "¿Verdadero o falso?",
+    "prompt": "Es moreno.",
+    "emoji": "svg:retrato-pelirrojo-rizado",
+    "answer": "falso",
+    "translation": "",
+    "explanation": "Falso : es pelirrojo.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "vf-des-7",
+    "type": "vrai-faux",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
     ],
     "level": 2,
     "label": "¿Verdadero o falso?",
-    "prompt": "Dulcinea vive en una ciudad.",
-    "answer": "falso",
-    "translation": "Dulcinée habite dans une ville.",
-    "explanation": "Falso : vive en el pueblo del Toboso (un pueblo = un village).",
-    "source": "dq2"
+    "prompt": "Lleva bigote.",
+    "emoji": "svg:retrato-moreno-corto-bigote",
+    "answer": "verdadero",
+    "translation": "",
+    "explanation": "Verdadero : lleva bigote.",
+    "source": "contenu-familia"
   },
   {
-    "id": "vf-dulcinea-edad",
+    "id": "vf-des-8",
     "type": "vrai-faux",
-    "theme": "personajes",
+    "theme": "descripcion",
     "notions": [
-      "mancha-cervantes"
+      "ojos"
     ],
     "level": 2,
     "label": "¿Verdadero o falso?",
-    "prompt": "Dulcinea tiene veinte años.",
+    "prompt": "Tiene los ojos verdes.",
+    "emoji": "svg:retrato-rubio-corto-nino-ojosazules",
     "answer": "falso",
-    "translation": "Dulcinée a vingt ans.",
-    "explanation": "Falso : su edad es un misterio, pero es joven. La que tiene veinte años es Antonia, la sobrina.",
-    "source": "dq2"
+    "translation": "",
+    "explanation": "Falso : tiene los ojos azules.",
+    "source": "contenu-familia"
   },
   {
-    "id": "vf-quijote-solo",
+    "id": "vf-des-9",
     "type": "vrai-faux",
-    "theme": "personajes",
+    "theme": "descripcion",
     "notions": [
-      "personajes"
-    ],
-    "level": 1,
-    "label": "¿Verdadero o falso?",
-    "prompt": "Don Quijote vive solo.",
-    "answer": "falso",
-    "translation": "Don Quichotte vit seul.",
-    "explanation": "Falso : vive con su sobrina, una sirvienta y un galgo.",
-    "source": "dq2"
-  },
-  {
-    "id": "vf-antonia-sobrina",
-    "type": "vrai-faux",
-    "theme": "personajes",
-    "notions": [
-      "personajes"
-    ],
-    "level": 1,
-    "label": "¿Verdadero o falso?",
-    "prompt": "Antonia Quijana es la sobrina de don Quijote.",
-    "answer": "verdadero",
-    "translation": "Antonia Quijana est la nièce de don Quichotte.",
-    "explanation": "Verdadero : su sobrina de veinte años, Antonia Quijana.",
-    "source": "dq2"
-  },
-  {
-    "id": "vf-antonia-cuarenta",
-    "type": "vrai-faux",
-    "theme": "personajes",
-    "notions": [
-      "personajes"
+      "pelo"
     ],
     "level": 2,
     "label": "¿Verdadero o falso?",
-    "prompt": "Antonia Quijana tiene cuarenta años.",
+    "prompt": "Es joven.",
+    "emoji": "svg:retrato-canoso-corto-mayor-gafas",
     "answer": "falso",
-    "translation": "Antonia Quijana a quarante ans.",
-    "explanation": "Falso : tiene veinte años. La sirvienta tiene unos cuarenta años.",
-    "source": "dq2"
+    "translation": "",
+    "explanation": "Falso : es mayor, tiene el pelo blanco.",
+    "source": "contenu-familia"
   },
   {
-    "id": "vf-galgo-rapido",
+    "id": "vf-des-10",
     "type": "vrai-faux",
-    "theme": "personajes",
+    "theme": "descripcion",
     "notions": [
-      "personajes"
-    ],
-    "level": 1,
-    "label": "¿Verdadero o falso?",
-    "prompt": "El galgo de don Quijote es rápido.",
-    "answer": "verdadero",
-    "translation": "Le lévrier de don Quichotte est rapide.",
-    "explanation": "Verdadero : un galgo rápido, ¡su fiel perro!",
-    "source": "dq2"
-  },
-  {
-    "id": "vf-sancho-realista",
-    "type": "vrai-faux",
-    "theme": "personajes",
-    "notions": [
-      "personajes"
-    ],
-    "level": 1,
-    "label": "¿Verdadero o falso?",
-    "prompt": "Sancho es realista y sencillo.",
-    "answer": "verdadero",
-    "translation": "Sancho est réaliste et simple.",
-    "explanation": "Verdadero.",
-    "source": "dq2"
-  },
-  {
-    "id": "vf-quijote-gigantes",
-    "type": "vrai-faux",
-    "theme": "personajes",
-    "notions": [
-      "personajes"
-    ],
-    "level": 1,
-    "label": "¿Verdadero o falso?",
-    "prompt": "A don Quijote le gustan los gigantes.",
-    "answer": "falso",
-    "translation": "Don Quichotte aime les géants.",
-    "explanation": "Falso : «No me gustan los gigantes». Le gustan los libros.",
-    "source": "intro"
-  },
-  {
-    "id": "vf-quijote-cincuenta",
-    "type": "vrai-faux",
-    "theme": "personajes",
-    "notions": [
-      "personajes"
-    ],
-    "level": 1,
-    "label": "¿Verdadero o falso?",
-    "prompt": "Don Quijote tiene cincuenta años.",
-    "answer": "verdadero",
-    "translation": "Don Quichotte a cinquante ans.",
-    "explanation": "Verdadero : «Tengo 50 años».",
-    "source": "dq1"
-  },
-  {
-    "id": "vf-mancha-molinos",
-    "type": "vrai-faux",
-    "theme": "personajes",
-    "notions": [
-      "mancha-cervantes"
-    ],
-    "level": 1,
-    "label": "¿Verdadero o falso?",
-    "prompt": "En La Mancha hay molinos.",
-    "answer": "verdadero",
-    "translation": "Dans la Manche, il y a des moulins.",
-    "explanation": "Verdadero : La Mancha est célèbre pour ses moulins à vent (¡Fíjate!).",
-    "source": "dq1"
-  },
-  {
-    "id": "vf-mancha-francia",
-    "type": "vrai-faux",
-    "theme": "personajes",
-    "notions": [
-      "mancha-cervantes"
-    ],
-    "level": 1,
-    "label": "¿Verdadero o falso?",
-    "prompt": "La Mancha es una región de Francia.",
-    "answer": "falso",
-    "translation": "La Manche est une région de France.",
-    "explanation": "Falso : es una región de España (Castilla-La Mancha). Attention : la Manche française n’a rien à voir !",
-    "source": "dq1"
-  },
-  {
-    "id": "vf-cervantes-ingles",
-    "type": "vrai-faux",
-    "theme": "personajes",
-    "notions": [
-      "mancha-cervantes"
+      "ojos"
     ],
     "level": 2,
     "label": "¿Verdadero o falso?",
-    "prompt": "Miguel de Cervantes es un escritor inglés.",
+    "prompt": "Tiene los ojos verdes.",
+    "emoji": "svg:retrato-moreno-largo-ojosverdes",
+    "answer": "verdadero",
+    "translation": "",
+    "explanation": "Verdadero : tiene los ojos verdes.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "vf-lucia-1",
+    "type": "vrai-faux",
+    "theme": "presentar",
+    "notions": [
+      "presentar"
+    ],
+    "level": 2,
+    "label": "¿Verdadero o falso?",
+    "prompt": "La familia de Lucía: Lucía es hija única.",
     "answer": "falso",
-    "translation": "Miguel de Cervantès est un écrivain anglais.",
-    "explanation": "Falso : es un escritor español.",
-    "source": "dulcinea"
+    "translation": "D’après la présentation de Lucía (questions « La familia de Lucía »).",
+    "explanation": "Falso : tiene un hermano (Luis) y una hermana (Eva).",
+    "source": "contenu-familia"
   },
   {
-    "id": "vf-1605",
+    "id": "vf-lucia-2",
     "type": "vrai-faux",
-    "theme": "personajes",
+    "theme": "presentar",
     "notions": [
-      "mancha-cervantes"
+      "presentar"
     ],
     "level": 2,
     "label": "¿Verdadero o falso?",
-    "prompt": "Don Quijote de la Mancha es de 1605.",
+    "prompt": "La familia de Lucía: La madre de Lucía es rubia.",
     "answer": "verdadero",
-    "translation": "Don Quichotte de la Manche date de 1605.",
-    "explanation": "Verdadero : Miguel de Cervantes, Don Quijote de la Mancha, 1605.",
-    "source": "dulcinea"
+    "translation": "D’après la présentation de Lucía (questions « La familia de Lucía »).",
+    "explanation": "Verdadero : tiene el pelo largo y rubio.",
+    "source": "contenu-familia"
   },
   {
-    "id": "vf-adaptaciones-cine",
+    "id": "vf-lucia-3",
     "type": "vrai-faux",
-    "theme": "personajes",
+    "theme": "presentar",
     "notions": [
-      "mancha-cervantes"
+      "presentar"
     ],
     "level": 2,
     "label": "¿Verdadero o falso?",
-    "prompt": "Hay adaptaciones del Quijote para el cine.",
+    "prompt": "La familia de Lucía: Paco y Lola son los padres de la madre de Lucía.",
     "answer": "verdadero",
-    "translation": "Il y a des adaptations du Quichotte pour le cinéma.",
-    "explanation": "Verdadero : incluso para cine o televisión.",
-    "source": "dulcinea"
+    "translation": "D’après la présentation de Lucía (questions « La familia de Lucía »).",
+    "explanation": "Verdadero : son los abuelos de Lucía.",
+    "source": "contenu-familia"
   },
   {
-    "id": "vf-aldonza-princesa",
+    "id": "vf-lucia-4",
     "type": "vrai-faux",
-    "theme": "personajes",
+    "theme": "presentar",
     "notions": [
-      "teatro-dulcinea"
+      "presentar"
     ],
     "level": 2,
     "label": "¿Verdadero o falso?",
-    "prompt": "Aldonza dice: «Soy una princesa».",
+    "prompt": "La familia de Lucía: Tomás tiene el pelo largo.",
     "answer": "falso",
-    "translation": "Aldonza dit : « Je suis une princesse ».",
-    "explanation": "Falso : dice «¡No soy princesa!».",
-    "source": "dulcinea"
+    "translation": "D’après la présentation de Lucía (questions « La familia de Lucía »).",
+    "explanation": "Falso : Tomás es calvo.",
+    "source": "contenu-familia"
   },
   {
-    "id": "vf-aldeanas-prisa",
+    "id": "vf-lucia-5",
     "type": "vrai-faux",
-    "theme": "personajes",
+    "theme": "presentar",
     "notions": [
-      "teatro-dulcinea"
+      "presentar"
     ],
     "level": 2,
     "label": "¿Verdadero o falso?",
-    "prompt": "Las aldeanas tienen prisa.",
-    "answer": "verdadero",
-    "translation": "Les villageoises sont pressées.",
-    "explanation": "Verdadero : «¡Tenemos prisa!»",
-    "source": "dulcinea"
-  },
-  {
-    "id": "vf-escena-pintura",
-    "type": "vrai-faux",
-    "theme": "personajes",
-    "notions": [
-      "teatro-dulcinea"
-    ],
-    "level": 2,
-    "label": "¿Verdadero o falso?",
-    "prompt": "La escena de «¡Hermosa Dulcinea!» es una pintura.",
+    "prompt": "La familia de Lucía: Eva es la hermana mayor de Lucía.",
     "answer": "falso",
-    "translation": "La scène de « ¡Hermosa Dulcinea! » est une peinture.",
-    "explanation": "Falso : es teatro (una compañía de teatro, 2021).",
-    "source": "dulcinea"
-  },
-  {
-    "id": "vf-sancho-escudero",
-    "type": "vrai-faux",
-    "theme": "personajes",
-    "notions": [
-      "teatro-dulcinea"
-    ],
-    "level": 1,
-    "label": "¿Verdadero o falso?",
-    "prompt": "Sancho Panza es el escudero de don Quijote.",
-    "answer": "verdadero",
-    "translation": "Sancho Panza est l’écuyer de don Quichotte.",
-    "explanation": "Verdadero : «yo soy Sancho Panza, el escudero».",
-    "source": "dulcinea"
-  },
-  {
-    "id": "vf-rocinante-caballo",
-    "type": "vrai-faux",
-    "theme": "personajes",
-    "notions": [
-      "personajes"
-    ],
-    "level": 1,
-    "label": "¿Verdadero o falso?",
-    "prompt": "Rocinante es el caballo de don Quijote.",
-    "answer": "verdadero",
-    "translation": "Rocinante est le cheval de don Quichotte.",
-    "explanation": "Verdadero. Attention : le texte ne le dit pas en toutes lettres ; on le déduit de la carte « Rocinante ».",
-    "source": "dq2",
-    "disabled": true
+    "translation": "D’après la présentation de Lucía (questions « La familia de Lucía »).",
+    "explanation": "Falso : Eva es su hermana pequeña.",
+    "source": "contenu-familia"
   }
 ]

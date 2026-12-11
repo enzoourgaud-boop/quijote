@@ -35,13 +35,13 @@ describe('l’élève choisit ce qu’il travaille', () => {
   });
   it('le choix reste dans les thèmes du professeur', () => {
     const prof = { ...DEFAULT_SETTINGS, themes: ['vocabulario', 'conjugacion'] };
-    expect(Game.newRun(content(), prof, 'P1', 0, { focus: ['conjugacion', 'personajes'] }).activeThemes()).toEqual(['conjugacion']);
+    expect(Game.newRun(content(), prof, 'P1', 0, { focus: ['conjugacion', 'descripcion'] }).activeThemes()).toEqual(['conjugacion']);
     // un choix entièrement hors des thèmes du professeur : on garde ceux du professeur
-    expect(Game.newRun(content(), prof, 'P2', 0, { focus: ['personajes'] }).activeThemes()).toEqual(['vocabulario', 'conjugacion']);
+    expect(Game.newRun(content(), prof, 'P2', 0, { focus: ['descripcion'] }).activeThemes()).toEqual(['vocabulario', 'conjugacion']);
   });
   it('changer les options en cours de partie ne fait pas perdre le choix', () => {
-    const g = Game.newRun(content(), DEFAULT_SETTINGS, 'OPT', 0, { focus: ['identidad'] });
+    const g = Game.newRun(content(), DEFAULT_SETTINGS, 'OPT', 0, { focus: ['presentar'] });
     g.updateSettings({ ...DEFAULT_SETTINGS, chrono: true });
-    expect(g.activeThemes()).toEqual(['identidad']);
+    expect(g.activeThemes()).toEqual(['presentar']);
   });
 });

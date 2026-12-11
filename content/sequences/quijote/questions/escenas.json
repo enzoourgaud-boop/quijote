@@ -1,288 +1,308 @@
 [
   {
-    "id": "esc-donde-1",
+    "id": "esc-arbol-1",
     "type": "scene",
-    "theme": "personajes",
+    "theme": "presentar",
     "notions": [
-      "personajes"
+      "fam-relaciones"
     ],
     "level": 1,
-    "label": "Place les personnages sur la carte",
-    "prompt": "Dulcinea vive en el Toboso. Don Quijote vive en un pueblo de la Mancha.",
+    "label": "Place la famille dans l’arbre",
+    "prompt": "Lola es la madre de Ana. Luis es el hijo de Ana.",
     "scene": {
-      "decor": "mancha",
+      "decor": "arbol",
       "items": [
         {
-          "object": "dulcinea",
-          "col": "toboso"
+          "object": "lola",
+          "row": "abuelos"
         },
         {
-          "object": "quijote",
-          "col": "pueblo"
+          "object": "ana",
+          "row": "padres"
+        },
+        {
+          "object": "luis",
+          "row": "hijos"
         }
       ]
     },
-    "translation": "Dulcinée habite au Toboso. Don Quichotte habite dans un village de la Manche.",
-    "explanation": "vivir en = habiter à. Dulcinea (Aldonza) y las aldeanas viven en el Toboso ; don Quijote vive en un pueblo de la Mancha con su sobrina, una sirvienta y un galgo ; Sancho es su vecino.",
-    "source": "dq2"
+    "translation": "Lola est la mère d’Ana. Luis est le fils d’Ana.",
+    "explanation": "Dans l’arbre : en haut les grands-parents (Paco, Lola), au milieu leurs enfants (Ana, Pedro, Tomás), en bas les petits-enfants (Luis, Eva, Nico).",
+    "source": "contenu-familia"
   },
   {
-    "id": "esc-donde-2",
+    "id": "esc-arbol-2",
     "type": "scene",
-    "theme": "personajes",
+    "theme": "presentar",
     "notions": [
-      "personajes"
+      "fam-relaciones"
     ],
     "level": 1,
-    "label": "Place les personnages sur la carte",
-    "prompt": "Antonia vive con don Quijote. Las aldeanas viven en el Toboso.",
+    "label": "Place la famille dans l’arbre",
+    "prompt": "Paco es el abuelo de Eva. Pedro es el padre de Eva.",
     "scene": {
-      "decor": "mancha",
+      "decor": "arbol",
       "items": [
         {
-          "object": "antonia",
-          "col": "pueblo"
+          "object": "paco",
+          "row": "abuelos"
         },
         {
-          "object": "aldeanas",
-          "col": "toboso"
+          "object": "pedro",
+          "row": "padres"
+        },
+        {
+          "object": "eva",
+          "row": "hijos"
         }
       ]
     },
-    "translation": "Antonia habite avec don Quichotte. Les villageoises habitent au Toboso.",
-    "explanation": "vivir en = habiter à. Dulcinea (Aldonza) y las aldeanas viven en el Toboso ; don Quijote vive en un pueblo de la Mancha con su sobrina, una sirvienta y un galgo ; Sancho es su vecino.",
-    "source": "dq2"
+    "translation": "Paco est le grand-père d’Eva. Pedro est le père d’Eva.",
+    "explanation": "Dans l’arbre : en haut les grands-parents (Paco, Lola), au milieu leurs enfants (Ana, Pedro, Tomás), en bas les petits-enfants (Luis, Eva, Nico).",
+    "source": "contenu-familia"
   },
   {
-    "id": "esc-donde-3",
+    "id": "esc-arbol-3",
     "type": "scene",
-    "theme": "personajes",
+    "theme": "presentar",
     "notions": [
-      "personajes"
-    ],
-    "level": 1,
-    "label": "Place les personnages sur la carte",
-    "prompt": "El galgo vive con don Quijote. Dulcinea vive en el Toboso.",
-    "scene": {
-      "decor": "mancha",
-      "items": [
-        {
-          "object": "galgo",
-          "col": "pueblo"
-        },
-        {
-          "object": "dulcinea",
-          "col": "toboso"
-        }
-      ]
-    },
-    "translation": "Le lévrier habite avec don Quichotte. Dulcinée habite au Toboso.",
-    "explanation": "vivir en = habiter à. Dulcinea (Aldonza) y las aldeanas viven en el Toboso ; don Quijote vive en un pueblo de la Mancha con su sobrina, una sirvienta y un galgo ; Sancho es su vecino.",
-    "source": "dq2"
-  },
-  {
-    "id": "esc-donde-4",
-    "type": "scene",
-    "theme": "personajes",
-    "notions": [
-      "personajes"
+      "fam-relaciones"
     ],
     "level": 2,
-    "label": "Place les personnages sur la carte",
-    "prompt": "Sancho es el vecino de don Quijote. Las aldeanas son del Toboso.",
+    "label": "Place la famille dans l’arbre",
+    "prompt": "Tomás es el tío de Luis. Nico es el hijo de Tomás.",
     "scene": {
-      "decor": "mancha",
+      "decor": "arbol",
       "items": [
         {
-          "object": "sancho",
-          "col": "pueblo"
+          "object": "tomas",
+          "row": "padres"
         },
         {
-          "object": "aldeanas",
-          "col": "toboso"
+          "object": "nico",
+          "row": "hijos"
         }
       ]
     },
-    "translation": "Sancho est le voisin de don Quichotte. Les villageoises sont du Toboso.",
-    "explanation": "vivir en = habiter à. Dulcinea (Aldonza) y las aldeanas viven en el Toboso ; don Quijote vive en un pueblo de la Mancha con su sobrina, una sirvienta y un galgo ; Sancho es su vecino.",
-    "source": "dq2"
+    "translation": "Tomás est l’oncle de Luis. Nico est le fils de Tomás.",
+    "explanation": "Dans l’arbre : en haut les grands-parents (Paco, Lola), au milieu leurs enfants (Ana, Pedro, Tomás), en bas les petits-enfants (Luis, Eva, Nico).",
+    "source": "contenu-familia"
   },
   {
-    "id": "esc-donde-5",
+    "id": "esc-arbol-4",
     "type": "scene",
-    "theme": "personajes",
+    "theme": "presentar",
     "notions": [
-      "personajes"
+      "fam-relaciones"
     ],
     "level": 2,
-    "label": "Place les personnages sur la carte",
-    "prompt": "Don Quijote vive con su sobrina y con una sirvienta. Dulcinea no vive con él.",
+    "label": "Place la famille dans l’arbre",
+    "prompt": "Eva y Luis son hermanos. Ana es su madre.",
     "scene": {
-      "decor": "mancha",
+      "decor": "arbol",
       "items": [
         {
-          "object": "antonia",
-          "col": "pueblo"
+          "object": "eva",
+          "row": "hijos"
         },
         {
-          "object": "sirvienta",
-          "col": "pueblo"
+          "object": "luis",
+          "row": "hijos"
         },
         {
-          "object": "dulcinea",
-          "col": "toboso"
+          "object": "ana",
+          "row": "padres"
         }
       ]
     },
-    "translation": "Don Quichotte habite avec sa nièce et une servante. Dulcinée n’habite pas avec lui.",
-    "explanation": "vivir en = habiter à. Dulcinea (Aldonza) y las aldeanas viven en el Toboso ; don Quijote vive en un pueblo de la Mancha con su sobrina, una sirvienta y un galgo ; Sancho es su vecino.",
-    "source": "dq2"
+    "translation": "Eva et Luis sont frère et sœur. Ana est leur mère.",
+    "explanation": "Dans l’arbre : en haut les grands-parents (Paco, Lola), au milieu leurs enfants (Ana, Pedro, Tomás), en bas les petits-enfants (Luis, Eva, Nico).",
+    "source": "contenu-familia"
   },
   {
-    "id": "esc-donde-6",
+    "id": "esc-arbol-5",
     "type": "scene",
-    "theme": "personajes",
+    "theme": "presentar",
     "notions": [
-      "personajes"
-    ],
-    "level": 3,
-    "label": "Place les personnages sur la carte",
-    "prompt": "Aldonza Lorenzo vive en el pueblo del Toboso. La sirvienta y el galgo viven con don Quijote.",
-    "scene": {
-      "decor": "mancha",
-      "items": [
-        {
-          "object": "dulcinea",
-          "col": "toboso"
-        },
-        {
-          "object": "sirvienta",
-          "col": "pueblo"
-        },
-        {
-          "object": "galgo",
-          "col": "pueblo"
-        }
-      ]
-    },
-    "translation": "Aldonza Lorenzo habite dans le village du Toboso. La servante et le lévrier habitent avec don Quichotte.",
-    "explanation": "vivir en = habiter à. Dulcinea (Aldonza) y las aldeanas viven en el Toboso ; don Quijote vive en un pueblo de la Mancha con su sobrina, una sirvienta y un galgo ; Sancho es su vecino.",
-    "source": "dq2"
-  },
-  {
-    "id": "esc-donde-7",
-    "type": "scene",
-    "theme": "personajes",
-    "notions": [
-      "personajes"
-    ],
-    "level": 3,
-    "label": "Place les personnages sur la carte",
-    "prompt": "Sancho Panza vive en un pueblo de la Mancha, como don Quijote. Tres jóvenes viven en el Toboso.",
-    "scene": {
-      "decor": "mancha",
-      "items": [
-        {
-          "object": "sancho",
-          "col": "pueblo"
-        },
-        {
-          "object": "quijote",
-          "col": "pueblo"
-        },
-        {
-          "object": "aldeanas",
-          "col": "toboso"
-        }
-      ]
-    },
-    "translation": "Sancho Panza habite dans un village de la Manche, comme don Quichotte. Trois jeunes filles habitent au Toboso.",
-    "explanation": "vivir en = habiter à. Dulcinea (Aldonza) y las aldeanas viven en el Toboso ; don Quijote vive en un pueblo de la Mancha con su sobrina, una sirvienta y un galgo ; Sancho es su vecino.",
-    "source": "dq2"
-  },
-  {
-    "id": "esc-donde-8",
-    "type": "scene",
-    "theme": "personajes",
-    "notions": [
-      "personajes"
-    ],
-    "level": 1,
-    "label": "Place les personnages sur la carte",
-    "prompt": "Sancho vive en un pueblo de la Mancha. Aldonza vive en el Toboso.",
-    "scene": {
-      "decor": "mancha",
-      "items": [
-        {
-          "object": "sancho",
-          "col": "pueblo"
-        },
-        {
-          "object": "dulcinea",
-          "col": "toboso"
-        }
-      ]
-    },
-    "translation": "Sancho habite dans un village de la Manche. Aldonza habite au Toboso.",
-    "explanation": "vivir en = habiter à. Dulcinea (Aldonza) y las aldeanas viven en el Toboso ; don Quijote vive en un pueblo de la Mancha con su sobrina, una sirvienta y un galgo ; Sancho es su vecino.",
-    "source": "dq2"
-  },
-  {
-    "id": "esc-donde-9",
-    "type": "scene",
-    "theme": "personajes",
-    "notions": [
-      "personajes"
+      "fam-relaciones"
     ],
     "level": 2,
-    "label": "Place les personnages sur la carte",
-    "prompt": "La sirvienta vive con don Quijote. Las tres jóvenes son del Toboso.",
+    "label": "Place la famille dans l’arbre",
+    "prompt": "Paco y Lola son los abuelos de Nico.",
     "scene": {
-      "decor": "mancha",
+      "decor": "arbol",
       "items": [
         {
-          "object": "sirvienta",
-          "col": "pueblo"
+          "object": "paco",
+          "row": "abuelos"
         },
         {
-          "object": "aldeanas",
-          "col": "toboso"
+          "object": "lola",
+          "row": "abuelos"
+        },
+        {
+          "object": "nico",
+          "row": "hijos"
         }
       ]
     },
-    "translation": "La servante habite avec don Quichotte. Les trois jeunes filles sont du Toboso.",
-    "explanation": "vivir en = habiter à. Dulcinea (Aldonza) y las aldeanas viven en el Toboso ; don Quijote vive en un pueblo de la Mancha con su sobrina, una sirvienta y un galgo ; Sancho es su vecino.",
-    "source": "dq2"
+    "translation": "Paco et Lola sont les grands-parents de Nico.",
+    "explanation": "Dans l’arbre : en haut les grands-parents (Paco, Lola), au milieu leurs enfants (Ana, Pedro, Tomás), en bas les petits-enfants (Luis, Eva, Nico).",
+    "source": "contenu-familia"
   },
   {
-    "id": "esc-donde-10",
+    "id": "esc-arbol-6",
     "type": "scene",
-    "theme": "personajes",
+    "theme": "presentar",
     "notions": [
-      "personajes"
+      "fam-relaciones"
     ],
     "level": 3,
-    "label": "Place les personnages sur la carte",
-    "prompt": "Don Quijote no vive solo: vive con su galgo y con su sobrina. Dulcinea vive en el Toboso.",
+    "label": "Place la famille dans l’arbre",
+    "prompt": "Pedro es el marido de Ana. Lola es la madre de Ana.",
     "scene": {
-      "decor": "mancha",
+      "decor": "arbol",
       "items": [
         {
-          "object": "galgo",
-          "col": "pueblo"
+          "object": "pedro",
+          "row": "padres"
         },
         {
-          "object": "antonia",
-          "col": "pueblo"
+          "object": "ana",
+          "row": "padres"
         },
         {
-          "object": "dulcinea",
-          "col": "toboso"
+          "object": "lola",
+          "row": "abuelos"
         }
       ]
     },
-    "translation": "Don Quichotte ne vit pas seul : il vit avec son lévrier et sa nièce. Dulcinée habite au Toboso.",
-    "explanation": "vivir en = habiter à. Dulcinea (Aldonza) y las aldeanas viven en el Toboso ; don Quijote vive en un pueblo de la Mancha con su sobrina, una sirvienta y un galgo ; Sancho es su vecino.",
-    "source": "dq2"
+    "translation": "Pedro est le mari d’Ana. Lola est la mère d’Ana.",
+    "explanation": "Dans l’arbre : en haut les grands-parents (Paco, Lola), au milieu leurs enfants (Ana, Pedro, Tomás), en bas les petits-enfants (Luis, Eva, Nico).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "esc-arbol-7",
+    "type": "scene",
+    "theme": "presentar",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": 3,
+    "label": "Place la famille dans l’arbre",
+    "prompt": "Nico es el primo de Eva. Tomás es el padre de Nico.",
+    "scene": {
+      "decor": "arbol",
+      "items": [
+        {
+          "object": "nico",
+          "row": "hijos"
+        },
+        {
+          "object": "tomas",
+          "row": "padres"
+        }
+      ]
+    },
+    "translation": "Nico est le cousin d’Eva. Tomás est le père de Nico.",
+    "explanation": "Dans l’arbre : en haut les grands-parents (Paco, Lola), au milieu leurs enfants (Ana, Pedro, Tomás), en bas les petits-enfants (Luis, Eva, Nico).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "esc-arbol-8",
+    "type": "scene",
+    "theme": "presentar",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": 3,
+    "label": "Place la famille dans l’arbre",
+    "prompt": "Luis es el nieto de Paco. Tomás es el hijo de Paco.",
+    "scene": {
+      "decor": "arbol",
+      "items": [
+        {
+          "object": "luis",
+          "row": "hijos"
+        },
+        {
+          "object": "tomas",
+          "row": "padres"
+        },
+        {
+          "object": "paco",
+          "row": "abuelos"
+        }
+      ]
+    },
+    "translation": "Luis est le petit-fils de Paco. Tomás est le fils de Paco.",
+    "explanation": "Dans l’arbre : en haut les grands-parents (Paco, Lola), au milieu leurs enfants (Ana, Pedro, Tomás), en bas les petits-enfants (Luis, Eva, Nico).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "esc-arbol-9",
+    "type": "scene",
+    "theme": "presentar",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": "jefe",
+    "label": "Place la famille dans l’arbre",
+    "prompt": "Ana es la hija de Paco. Eva es la nieta de Lola.",
+    "scene": {
+      "decor": "arbol",
+      "items": [
+        {
+          "object": "ana",
+          "row": "padres"
+        },
+        {
+          "object": "paco",
+          "row": "abuelos"
+        },
+        {
+          "object": "eva",
+          "row": "hijos"
+        },
+        {
+          "object": "lola",
+          "row": "abuelos"
+        }
+      ]
+    },
+    "translation": "Ana est la fille de Paco. Eva est la petite-fille de Lola.",
+    "explanation": "Dans l’arbre : en haut les grands-parents (Paco, Lola), au milieu leurs enfants (Ana, Pedro, Tomás), en bas les petits-enfants (Luis, Eva, Nico).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "esc-arbol-10",
+    "type": "scene",
+    "theme": "presentar",
+    "notions": [
+      "fam-relaciones"
+    ],
+    "level": "jefe",
+    "label": "Place la famille dans l’arbre",
+    "prompt": "Pedro es el padre de Luis. Nico es el sobrino de Pedro.",
+    "scene": {
+      "decor": "arbol",
+      "items": [
+        {
+          "object": "pedro",
+          "row": "padres"
+        },
+        {
+          "object": "luis",
+          "row": "hijos"
+        },
+        {
+          "object": "nico",
+          "row": "hijos"
+        }
+      ]
+    },
+    "translation": "Pedro est le père de Luis. Nico est le neveu de Pedro.",
+    "explanation": "Dans l’arbre : en haut les grands-parents (Paco, Lola), au milieu leurs enfants (Ana, Pedro, Tomás), en bas les petits-enfants (Luis, Eva, Nico).",
+    "source": "contenu-familia"
   }
 ]

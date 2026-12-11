@@ -11,6 +11,7 @@ const FR_POS: Record<string, string> = {
   arriba: 'en haut', abajo: 'en bas', fondo: 'au fond', segundo: 'au second plan', primero: 'au premier plan',
   izquierda: 'à gauche', centro: 'au centre', derecha: 'à droite',
   p1: 'place 1', p2: 'place 2', pueblo: 'au village de don Quichotte', toboso: 'au Toboso',
+  abuelos: 'avec les grands-parents', padres: 'avec les parents', hijos: 'avec les enfants', a: 'place 1', b: 'place 2',
 };
 
 /* ======================= Vrai / faux ======================= */

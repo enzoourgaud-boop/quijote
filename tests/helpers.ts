@@ -10,3 +10,10 @@ export function content(): Content {
   cached = content;
   return content;
 }
+
+/** Le contenu avec une question désactivée de chaque thème (pour tester les désactivations sans dépendre de la banque). */
+export function contentWithDisabled(): Content {
+  const c = content();
+  const off = new Set(c.sequence.themes.map(t => c.questions.find(q => q.theme === t.id && !q.disabled)!.id));
+  return { ...c, questions: c.questions.map(q => (off.has(q.id) ? { ...q, disabled: true } : q)) };
+}

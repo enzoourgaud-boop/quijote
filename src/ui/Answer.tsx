@@ -5,6 +5,7 @@ import type { Asked } from '../engine/game';
 import { answerText, givenText, isChoice } from '../engine/questions';
 import type { Question, Scenes } from '../engine/schema';
 import { ListenBar, MatchBoard, OrderBoard, PlaceBoard, SceneView, sceneCells, TrueFalse } from './Boards';
+import { figureName, figureSrc } from './figures';
 
 const ACCENTS = [...'áéíóúñü¿¡'];
 
@@ -19,11 +20,15 @@ export function Prompt({ q, revealed }: { q: Question; revealed: boolean }) {
     : q.prompt;
   return (
     <div class="enun" lang={q.promptLang}>
-      {q.emoji && (
-        <span class="emo" aria-hidden="true">
-          {q.emoji}
-        </span>
-      )}
+      {q.emoji &&
+        (figureSrc(q.emoji) ? (
+          // dessin porteur d'information (portrait à décrire) : décrit en français pour les lecteurs d'écran
+          <img class="emo figura-enun" src={figureSrc(q.emoji)!} alt={figureName(q.emoji)} width="96" height="96" />
+        ) : (
+          <span class="emo" aria-hidden="true">
+            {q.emoji}
+          </span>
+        ))}
       {body}
     </div>
   );

@@ -1,0 +1,1903 @@
+[
+  {
+    "id": "des-pelo-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "les cheveux",
+    "promptLang": "fr",
+    "emoji": "svg:retrato-castano-largo",
+    "answer": "el pelo",
+    "accept": [],
+    "distractors": [
+      "rubio",
+      "castaño",
+      "canoso"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "el pelo = les cheveux.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-pelo-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "el pelo",
+    "answer": "les cheveux",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "blond",
+      "châtain",
+      "aux cheveux blancs"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "el pelo = les cheveux.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-rubio-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "blond",
+    "promptLang": "fr",
+    "emoji": "svg:retrato-rubio-corto",
+    "answer": "rubio",
+    "accept": [],
+    "distractors": [
+      "moreno",
+      "pelirrojo",
+      "largo"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "rubio = blond.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-rubio-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "rubio",
+    "answer": "blond",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "brun",
+      "roux",
+      "long"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "rubio = blond.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-moreno-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "brun",
+    "promptLang": "fr",
+    "emoji": "svg:retrato-moreno-corto",
+    "answer": "moreno",
+    "accept": [],
+    "distractors": [
+      "castaño",
+      "canoso",
+      "corto"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "moreno = brun.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-moreno-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "moreno",
+    "answer": "brun",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "châtain",
+      "aux cheveux blancs",
+      "court"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "moreno = brun.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-castano-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "châtain",
+    "promptLang": "fr",
+    "emoji": "svg:retrato-castano-corto",
+    "answer": "castaño",
+    "accept": [],
+    "distractors": [
+      "pelirrojo",
+      "largo",
+      "rizado"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "castaño = châtain.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-castano-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "castaño",
+    "answer": "châtain",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "roux",
+      "long",
+      "frisé"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "castaño = châtain.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-pelirrojo-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "roux",
+    "promptLang": "fr",
+    "emoji": "svg:retrato-pelirrojo-corto",
+    "answer": "pelirrojo",
+    "accept": [],
+    "distractors": [
+      "canoso",
+      "corto",
+      "liso"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "pelirrojo = roux.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-pelirrojo-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "pelirrojo",
+    "answer": "roux",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "aux cheveux blancs",
+      "court",
+      "raide (lisse)"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "pelirrojo = roux.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-canoso-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 2,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "aux cheveux blancs",
+    "promptLang": "fr",
+    "emoji": "svg:retrato-canoso-corto-mayor",
+    "answer": "canoso",
+    "accept": [],
+    "distractors": [
+      "largo",
+      "rizado",
+      "calvo"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "canoso = aux cheveux blancs.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-canoso-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "canoso",
+    "answer": "aux cheveux blancs",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "long",
+      "frisé",
+      "chauve"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "canoso = aux cheveux blancs.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-largo-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "long",
+    "promptLang": "fr",
+    "emoji": "svg:retrato-rubio-largo",
+    "answer": "largo",
+    "accept": [],
+    "distractors": [
+      "corto",
+      "liso",
+      "los ojos"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "largo = long.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-largo-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "largo",
+    "answer": "long",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "court",
+      "raide (lisse)",
+      "les yeux"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "largo = long.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-corto-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "court",
+    "promptLang": "fr",
+    "emoji": "svg:retrato-moreno-corto",
+    "answer": "corto",
+    "accept": [],
+    "distractors": [
+      "rizado",
+      "calvo",
+      "azules"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "corto = court.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-corto-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "corto",
+    "answer": "court",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "frisé",
+      "chauve",
+      "bleus"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "corto = court.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-rizado-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "frisé",
+    "promptLang": "fr",
+    "emoji": "svg:retrato-castano-rizado",
+    "answer": "rizado",
+    "accept": [],
+    "distractors": [
+      "liso",
+      "los ojos",
+      "verdes"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "rizado = frisé.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-rizado-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "rizado",
+    "answer": "frisé",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "raide (lisse)",
+      "les yeux",
+      "verts"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "rizado = frisé.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-liso-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 2,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "raide (lisse)",
+    "promptLang": "fr",
+    "emoji": "svg:retrato-moreno-largo",
+    "answer": "liso",
+    "accept": [],
+    "distractors": [
+      "calvo",
+      "azules",
+      "marrones"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "liso = raide (lisse).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-liso-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "liso",
+    "answer": "raide (lisse)",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "chauve",
+      "bleus",
+      "marron"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "liso = raide (lisse).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-calvo-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "chauve",
+    "promptLang": "fr",
+    "emoji": "svg:retrato-calvo",
+    "answer": "calvo",
+    "accept": [],
+    "distractors": [
+      "los ojos",
+      "verdes",
+      "negros"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "calvo = chauve.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-calvo-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "calvo",
+    "answer": "chauve",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "les yeux",
+      "verts",
+      "noirs"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "calvo = chauve.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-ojos-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "ojos"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "les yeux",
+    "promptLang": "fr",
+    "emoji": "svg:ojos-marrones",
+    "answer": "los ojos",
+    "accept": [],
+    "distractors": [
+      "azules",
+      "marrones",
+      "alto"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "los ojos = les yeux.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-ojos-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "ojos"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "los ojos",
+    "answer": "les yeux",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "bleus",
+      "marron",
+      "grand"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "los ojos = les yeux.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-azules-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "ojos"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "bleus",
+    "promptLang": "fr",
+    "emoji": "svg:ojos-azules",
+    "answer": "azules",
+    "accept": [],
+    "distractors": [
+      "verdes",
+      "negros",
+      "bajo"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "azules = bleus.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-azules-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "ojos"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "azules",
+    "answer": "bleus",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "verts",
+      "noirs",
+      "petit"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "azules = bleus.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-verdes-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "ojos"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "verts",
+    "promptLang": "fr",
+    "emoji": "svg:ojos-verdes",
+    "answer": "verdes",
+    "accept": [],
+    "distractors": [
+      "marrones",
+      "alto",
+      "de estatura media"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "verdes = verts.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-verdes-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "ojos"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "verdes",
+    "answer": "verts",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "marron",
+      "grand",
+      "de taille moyenne"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "verdes = verts.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-marrones-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "ojos"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "marron",
+    "promptLang": "fr",
+    "emoji": "svg:ojos-marrones",
+    "answer": "marrones",
+    "accept": [],
+    "distractors": [
+      "negros",
+      "bajo",
+      "delgado"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "marrones = marron.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-marrones-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "ojos"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "marrones",
+    "answer": "marron",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "noirs",
+      "petit",
+      "mince"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "marrones = marron.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-negros-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "ojos"
+    ],
+    "level": 2,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "noirs",
+    "promptLang": "fr",
+    "emoji": "svg:ojos-negros",
+    "answer": "negros",
+    "accept": [],
+    "distractors": [
+      "alto",
+      "de estatura media",
+      "gordo"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "negros = noirs.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-negros-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "ojos"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "negros",
+    "answer": "noirs",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "grand",
+      "de taille moyenne",
+      "gros"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "negros = noirs.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-alto-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "estatura"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "grand",
+    "promptLang": "fr",
+    "emoji": "svg:cuerpo-alto",
+    "answer": "alto",
+    "accept": [],
+    "distractors": [
+      "bajo",
+      "delgado",
+      "las gafas"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "alto = grand.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-alto-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "estatura"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "alto",
+    "answer": "grand",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "petit",
+      "mince",
+      "les lunettes"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "alto = grand.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-bajo-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "estatura"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "petit",
+    "promptLang": "fr",
+    "emoji": "svg:cuerpo-bajo",
+    "answer": "bajo",
+    "accept": [],
+    "distractors": [
+      "de estatura media",
+      "gordo",
+      "la barba"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "bajo = petit.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-bajo-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "estatura"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "bajo",
+    "answer": "petit",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "de taille moyenne",
+      "gros",
+      "la barbe"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "bajo = petit.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-estatura-media-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "estatura"
+    ],
+    "level": 2,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "de taille moyenne",
+    "promptLang": "fr",
+    "answer": "de estatura media",
+    "accept": [],
+    "distractors": [
+      "delgado",
+      "las gafas",
+      "el bigote"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "de estatura media = de taille moyenne.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-estatura-media-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "estatura"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "de estatura media",
+    "answer": "de taille moyenne",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "mince",
+      "les lunettes",
+      "la moustache"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "de estatura media = de taille moyenne.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-delgado-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "corpulencia"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "mince",
+    "promptLang": "fr",
+    "emoji": "svg:cuerpo-delgado",
+    "answer": "delgado",
+    "accept": [],
+    "distractors": [
+      "gordo",
+      "la barba",
+      "joven"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "delgado = mince.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-delgado-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "corpulencia"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "delgado",
+    "answer": "mince",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "gros",
+      "la barbe",
+      "jeune"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "delgado = mince.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-gordo-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "corpulencia"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "gros",
+    "promptLang": "fr",
+    "emoji": "svg:cuerpo-gordo",
+    "answer": "gordo",
+    "accept": [],
+    "distractors": [
+      "las gafas",
+      "el bigote",
+      "mayor"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "gordo = gros.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-gordo-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "corpulencia"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "gordo",
+    "answer": "gros",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "les lunettes",
+      "la moustache",
+      "âgé"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "gordo = gros.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-gafas-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "accesorios"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "les lunettes",
+    "promptLang": "fr",
+    "emoji": "svg:retrato-castano-corto-gafas",
+    "answer": "las gafas",
+    "accept": [],
+    "distractors": [
+      "la barba",
+      "joven",
+      "el pelo"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "las gafas = les lunettes.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-gafas-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "accesorios"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "las gafas",
+    "answer": "les lunettes",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "la barbe",
+      "jeune",
+      "les cheveux"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "las gafas = les lunettes.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-barba-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "accesorios"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "la barbe",
+    "promptLang": "fr",
+    "emoji": "svg:retrato-moreno-corto-barba",
+    "answer": "la barba",
+    "accept": [],
+    "distractors": [
+      "el bigote",
+      "mayor",
+      "rubio"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "la barba = la barbe.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-barba-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "accesorios"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "la barba",
+    "answer": "la barbe",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "la moustache",
+      "âgé",
+      "blond"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "la barba = la barbe.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-bigote-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "accesorios"
+    ],
+    "level": 1,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "la moustache",
+    "promptLang": "fr",
+    "emoji": "svg:retrato-castano-corto-bigote",
+    "answer": "el bigote",
+    "accept": [],
+    "distractors": [
+      "joven",
+      "el pelo",
+      "moreno"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "el bigote = la moustache.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-bigote-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "accesorios"
+    ],
+    "level": 2,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "el bigote",
+    "answer": "la moustache",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "jeune",
+      "les cheveux",
+      "brun"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "el bigote = la moustache.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-joven-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "estatura"
+    ],
+    "level": 2,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "jeune",
+    "promptLang": "fr",
+    "emoji": "svg:retrato-rubio-corto-nino",
+    "answer": "joven",
+    "accept": [],
+    "distractors": [
+      "mayor",
+      "rubio",
+      "castaño"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "joven = jeune.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-joven-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "estatura"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "joven",
+    "answer": "jeune",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "âgé",
+      "blond",
+      "châtain"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "joven = jeune.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mayor-es",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "estatura"
+    ],
+    "level": 2,
+    "label": "Comment dit-on en espagnol ?",
+    "prompt": "âgé",
+    "promptLang": "fr",
+    "emoji": "svg:retrato-canoso-corto-mayor-gafas",
+    "answer": "mayor",
+    "accept": [],
+    "distractors": [
+      "el pelo",
+      "moreno",
+      "pelirrojo"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "mayor = âgé.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mayor-fr",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "estatura"
+    ],
+    "level": 3,
+    "label": "Que veut dire ce mot ?",
+    "prompt": "mayor",
+    "answer": "âgé",
+    "answerLang": "fr",
+    "accept": [],
+    "distractors": [
+      "les cheveux",
+      "brun",
+      "roux"
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "mayor = âgé.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-rubio-largo",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 1,
+    "label": "Regarde le portrait",
+    "prompt": "¿Cómo es esta persona?",
+    "emoji": "svg:retrato-rubio-largo",
+    "answer": "Tiene el pelo rubio y largo.",
+    "accept": [],
+    "distractors": [
+      "Tiene el pelo moreno y largo.",
+      "Tiene el pelo rubio y corto.",
+      "Tiene el pelo pelirrojo y rizado."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Regarde bien le portrait : Tiene el pelo rubio y largo.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-moreno-corto",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 1,
+    "label": "Regarde le portrait",
+    "prompt": "¿Cómo es esta persona?",
+    "emoji": "svg:retrato-moreno-corto",
+    "answer": "Tiene el pelo moreno y corto.",
+    "accept": [],
+    "distractors": [
+      "Tiene el pelo rubio y corto.",
+      "Tiene el pelo moreno y largo.",
+      "Es calvo."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Regarde bien le portrait : Tiene el pelo moreno y corto.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-pelirrojo-rizado",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 1,
+    "label": "Regarde le portrait",
+    "prompt": "¿Cómo es esta persona?",
+    "emoji": "svg:retrato-pelirrojo-rizado",
+    "answer": "Tiene el pelo pelirrojo y rizado.",
+    "accept": [],
+    "distractors": [
+      "Tiene el pelo rubio y rizado.",
+      "Tiene el pelo pelirrojo y liso.",
+      "Tiene el pelo moreno y corto."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Regarde bien le portrait : Tiene el pelo pelirrojo y rizado.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-canoso-corto-mayor",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 2,
+    "label": "Regarde le portrait",
+    "prompt": "¿Cómo es esta persona?",
+    "emoji": "svg:retrato-canoso-corto-mayor",
+    "answer": "Tiene el pelo blanco y corto.",
+    "accept": [],
+    "distractors": [
+      "Tiene el pelo rubio y largo.",
+      "Es calvo.",
+      "Tiene el pelo pelirrojo."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Regarde bien le portrait : Tiene el pelo blanco y corto.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-calvo-barba",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "accesorios"
+    ],
+    "level": 2,
+    "label": "Regarde le portrait",
+    "prompt": "¿Cómo es esta persona?",
+    "emoji": "svg:retrato-calvo-barba",
+    "answer": "Es calvo y lleva barba.",
+    "accept": [],
+    "distractors": [
+      "Tiene el pelo largo y lleva gafas.",
+      "Es rubio y lleva bigote.",
+      "Es calvo y lleva gafas."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Regarde bien le portrait : Es calvo y lleva barba.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-castano-corto-gafas",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "accesorios"
+    ],
+    "level": 1,
+    "label": "Regarde le portrait",
+    "prompt": "¿Cómo es esta persona?",
+    "emoji": "svg:retrato-castano-corto-gafas",
+    "answer": "Lleva gafas.",
+    "accept": [],
+    "distractors": [
+      "Lleva barba.",
+      "Lleva bigote.",
+      "Es calvo."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Regarde bien le portrait : Lleva gafas.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-moreno-corto-bigote",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "accesorios"
+    ],
+    "level": 1,
+    "label": "Regarde le portrait",
+    "prompt": "¿Cómo es esta persona?",
+    "emoji": "svg:retrato-moreno-corto-bigote",
+    "answer": "Lleva bigote.",
+    "accept": [],
+    "distractors": [
+      "Lleva gafas.",
+      "Es calvo.",
+      "Tiene el pelo largo."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Regarde bien le portrait : Lleva bigote.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-rubio-largo-gafas-ojosazules",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "accesorios"
+    ],
+    "level": 2,
+    "label": "Regarde le portrait",
+    "prompt": "¿Cómo es esta persona?",
+    "emoji": "svg:retrato-rubio-largo-gafas-ojosazules",
+    "answer": "Es rubia, tiene el pelo largo y lleva gafas.",
+    "accept": [],
+    "distractors": [
+      "Es morena, tiene el pelo corto y lleva gafas.",
+      "Es rubia, tiene el pelo corto y lleva barba.",
+      "Es pelirroja y tiene el pelo rizado."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Regarde bien le portrait : Es rubia, tiene el pelo largo y lleva gafas.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-moreno-largo-ojosverdes",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 2,
+    "label": "Regarde le portrait",
+    "prompt": "¿Cómo es esta persona?",
+    "emoji": "svg:retrato-moreno-largo-ojosverdes",
+    "answer": "Tiene el pelo moreno, largo y liso.",
+    "accept": [],
+    "distractors": [
+      "Tiene el pelo moreno, corto y rizado.",
+      "Tiene el pelo rubio, largo y liso.",
+      "Es calva."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Regarde bien le portrait : Tiene el pelo moreno, largo y liso.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-rubio-rizado-nino",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
+    ],
+    "level": 2,
+    "label": "Regarde le portrait",
+    "prompt": "¿Cómo es esta persona?",
+    "emoji": "svg:retrato-rubio-rizado-nino",
+    "answer": "Es un niño rubio con el pelo rizado.",
+    "accept": [],
+    "distractors": [
+      "Es un abuelo calvo.",
+      "Es un niño moreno con el pelo liso.",
+      "Es una mujer pelirroja."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Regarde bien le portrait : Es un niño rubio con el pelo rizado.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-canoso-corto-mayor-gafas-bigote",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "accesorios"
+    ],
+    "level": 3,
+    "label": "Regarde le portrait",
+    "prompt": "¿Cómo es esta persona?",
+    "emoji": "svg:retrato-canoso-corto-mayor-gafas-bigote",
+    "answer": "Es mayor, tiene el pelo blanco, lleva gafas y bigote.",
+    "accept": [],
+    "distractors": [
+      "Es joven, es rubio y lleva barba.",
+      "Es mayor, es calvo y no lleva gafas.",
+      "Es joven, tiene el pelo largo y lleva gafas."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Regarde bien le portrait : Es mayor, tiene el pelo blanco, lleva gafas y bigote.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-pelirrojo-largo-gafas",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "accesorios"
+    ],
+    "level": 3,
+    "label": "Regarde le portrait",
+    "prompt": "¿Cómo es esta persona?",
+    "emoji": "svg:retrato-pelirrojo-largo-gafas",
+    "answer": "Es pelirroja, tiene el pelo largo y lleva gafas.",
+    "accept": [],
+    "distractors": [
+      "Es pelirroja, tiene el pelo corto y no lleva gafas.",
+      "Es rubia, tiene el pelo largo y lleva gafas.",
+      "Es morena, tiene el pelo rizado y lleva bigote."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Regarde bien le portrait : Es pelirroja, tiene el pelo largo y lleva gafas.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-cuerpo-alto",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "estatura"
+    ],
+    "level": 1,
+    "label": "Regarde le dessin",
+    "prompt": "¿Cómo es esta persona? (Compare avec la porte.)",
+    "emoji": "svg:cuerpo-alto",
+    "answer": "Es alto.",
+    "accept": [],
+    "distractors": [
+      "Es bajo.",
+      "Es gordo.",
+      "Es calvo."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Es alto. Compare la personne avec la porte.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-cuerpo-bajo",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "estatura"
+    ],
+    "level": 1,
+    "label": "Regarde le dessin",
+    "prompt": "¿Cómo es esta persona? (Compare avec la porte.)",
+    "emoji": "svg:cuerpo-bajo",
+    "answer": "Es bajo.",
+    "accept": [],
+    "distractors": [
+      "Es alto.",
+      "Lleva gafas.",
+      "Es calvo."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Es bajo. Compare la personne avec la porte.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-cuerpo-delgado",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "corpulencia"
+    ],
+    "level": 1,
+    "label": "Regarde le dessin",
+    "prompt": "¿Cómo es esta persona? (Compare avec la porte.)",
+    "emoji": "svg:cuerpo-delgado",
+    "answer": "Es delgado.",
+    "accept": [],
+    "distractors": [
+      "Es gordo.",
+      "Es bajo.",
+      "Lleva barba."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Es delgado. Compare la personne avec la porte.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-cuerpo-gordo",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "corpulencia"
+    ],
+    "level": 1,
+    "label": "Regarde le dessin",
+    "prompt": "¿Cómo es esta persona? (Compare avec la porte.)",
+    "emoji": "svg:cuerpo-gordo",
+    "answer": "Es gordo.",
+    "accept": [],
+    "distractors": [
+      "Es delgado.",
+      "Es alto.",
+      "Lleva bigote."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Es gordo. Compare la personne avec la porte.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-ojos-azules",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "ojos"
+    ],
+    "level": 1,
+    "label": "Regarde le dessin",
+    "prompt": "¿De qué color tiene los ojos?",
+    "emoji": "svg:ojos-azules",
+    "answer": "Tiene los ojos azules.",
+    "accept": [],
+    "distractors": [
+      "Tiene los ojos verdes.",
+      "Tiene los ojos marrones.",
+      "Tiene los ojos negros."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Tiene los ojos azules.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-ojos-verdes",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "ojos"
+    ],
+    "level": 1,
+    "label": "Regarde le dessin",
+    "prompt": "¿De qué color tiene los ojos?",
+    "emoji": "svg:ojos-verdes",
+    "answer": "Tiene los ojos verdes.",
+    "accept": [],
+    "distractors": [
+      "Tiene los ojos azules.",
+      "Tiene los ojos marrones.",
+      "Tiene los ojos negros."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Tiene los ojos verdes.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-ojos-marrones",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "ojos"
+    ],
+    "level": 1,
+    "label": "Regarde le dessin",
+    "prompt": "¿De qué color tiene los ojos?",
+    "emoji": "svg:ojos-marrones",
+    "answer": "Tiene los ojos marrones.",
+    "accept": [],
+    "distractors": [
+      "Tiene los ojos azules.",
+      "Tiene los ojos verdes.",
+      "Tiene los ojos negros."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Tiene los ojos marrones.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-mira-ojos-negros",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "ojos"
+    ],
+    "level": 1,
+    "label": "Regarde le dessin",
+    "prompt": "¿De qué color tiene los ojos?",
+    "emoji": "svg:ojos-negros",
+    "answer": "Tiene los ojos negros.",
+    "accept": [],
+    "distractors": [
+      "Tiene los ojos azules.",
+      "Tiene los ojos verdes.",
+      "Tiene los ojos marrones."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "Tiene los ojos negros.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-acuerdo-1",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "acuerdo"
+    ],
+    "level": 1,
+    "label": "Accorde l’adjectif",
+    "prompt": "Mi madre es ___. (alto)",
+    "answer": "alta",
+    "accept": [],
+    "distractors": [
+      "alto",
+      "altos",
+      "altas"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "madre est féminin singulier : alta.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-acuerdo-2",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "acuerdo"
+    ],
+    "level": 2,
+    "label": "Accorde l’adjectif",
+    "prompt": "Mis hermanos son ___. (rubio)",
+    "answer": "rubios",
+    "accept": [],
+    "distractors": [
+      "rubio",
+      "rubia",
+      "rubias"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "hermanos est masculin pluriel : rubios.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-acuerdo-3",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "acuerdo"
+    ],
+    "level": 1,
+    "label": "Accorde l’adjectif",
+    "prompt": "Mi abuela es ___. (delgado)",
+    "answer": "delgada",
+    "accept": [],
+    "distractors": [
+      "delgado",
+      "delgados",
+      "delgadas"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "abuela est féminin singulier : delgada.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-acuerdo-4",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "acuerdo"
+    ],
+    "level": 2,
+    "label": "Accorde l’adjectif",
+    "prompt": "Mis primas son ___. (moreno)",
+    "answer": "morenas",
+    "accept": [],
+    "distractors": [
+      "moreno",
+      "morena",
+      "morenos"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "primas est féminin pluriel : morenas.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-acuerdo-5",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "acuerdo"
+    ],
+    "level": 2,
+    "label": "Accorde l’adjectif",
+    "prompt": "Tiene los ojos ___. (azul)",
+    "answer": "azules",
+    "accept": [],
+    "distractors": [
+      "azul",
+      "azula",
+      "azulas"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "ojos est pluriel : azul → azules (on ajoute -es après une consonne).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-acuerdo-6",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "acuerdo"
+    ],
+    "level": 1,
+    "label": "Accorde l’adjectif",
+    "prompt": "Mi tío es ___. (bajo)",
+    "answer": "bajo",
+    "accept": [],
+    "distractors": [
+      "baja",
+      "bajos",
+      "bajas"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "tío est masculin singulier : bajo.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-acuerdo-7",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "acuerdo"
+    ],
+    "level": 3,
+    "label": "Accorde l’adjectif",
+    "prompt": "Mis abuelos son ___. (mayor)",
+    "answer": "mayores",
+    "accept": [],
+    "distractors": [
+      "mayor",
+      "mayora",
+      "mayoras"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "mayor est invariable en genre ; au pluriel : mayores.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-acuerdo-8",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "acuerdo"
+    ],
+    "level": 2,
+    "label": "Accorde l’adjectif",
+    "prompt": "Mi hermana es ___. (pelirrojo)",
+    "answer": "pelirroja",
+    "accept": [],
+    "distractors": [
+      "pelirrojo",
+      "pelirrojos",
+      "pelirrojas"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "hermana est féminin singulier : pelirroja.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-acuerdo-9",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "acuerdo"
+    ],
+    "level": 3,
+    "label": "Accorde l’adjectif",
+    "prompt": "Mis padres son ___. (joven)",
+    "answer": "jóvenes",
+    "accept": [],
+    "distractors": [
+      "joven",
+      "jóvena",
+      "jóvenas"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "joven au pluriel : jóvenes (avec accent).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "des-acuerdo-10",
+    "type": "qcm",
+    "theme": "descripcion",
+    "notions": [
+      "acuerdo"
+    ],
+    "level": 1,
+    "label": "Accorde l’adjectif",
+    "prompt": "Tiene el pelo ___. (largo)",
+    "answer": "largo",
+    "accept": [],
+    "distractors": [
+      "larga",
+      "largos",
+      "largas"
+    ],
+    "writable": true,
+    "translation": "",
+    "explanation": "el pelo est masculin singulier : largo.",
+    "source": "contenu-familia"
+  }
+]

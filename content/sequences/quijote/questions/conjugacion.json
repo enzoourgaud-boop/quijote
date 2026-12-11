@@ -13,16 +13,16 @@
     "accept": [],
     "distractors": [
       "eres",
-      "es",
-      "estoy"
+      "somos",
+      "tengo"
     ],
     "writable": true,
     "check": {
       "optionalSubject": true
     },
-    "translation": "ser = être (qui l’on est, ce qu’est une chose, comment elle est) · yo = je",
-    "explanation": "SER : yo soy, tú eres, él / ella es.",
-    "source": "conjugacion"
+    "translation": "ser = être · yo = je",
+    "explanation": "SER : yo soy, tú eres, él / ella es, nosotros somos, vosotros sois, ellos / ellas son.",
+    "source": "contenu-familia"
   },
   {
     "id": "conj-ser-tu",
@@ -37,17 +37,17 @@
     "answer": "eres",
     "accept": [],
     "distractors": [
-      "soy",
       "es",
-      "estás"
+      "sois",
+      "tienes"
     ],
     "writable": true,
     "check": {
       "optionalSubject": true
     },
-    "translation": "ser = être (qui l’on est, ce qu’est une chose, comment elle est) · tú = tu",
-    "explanation": "SER : yo soy, tú eres, él / ella es.",
-    "source": "conjugacion"
+    "translation": "ser = être · tú = tu",
+    "explanation": "SER : yo soy, tú eres, él / ella es, nosotros somos, vosotros sois, ellos / ellas son.",
+    "source": "contenu-familia"
   },
   {
     "id": "conj-ser-el",
@@ -62,92 +62,92 @@
     "answer": "es",
     "accept": [],
     "distractors": [
+      "somos",
+      "son",
+      "tiene"
+    ],
+    "writable": true,
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "ser = être · él / ella = il / elle",
+    "explanation": "SER : yo soy, tú eres, él / ella es, nosotros somos, vosotros sois, ellos / ellas son.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-ser-nosotros",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "ser"
+    ],
+    "level": 2,
+    "label": "Conjugue SER au présent",
+    "prompt": "ser — nosotros …",
+    "answer": "somos",
+    "accept": [],
+    "distractors": [
+      "sois",
       "soy",
+      "tenemos"
+    ],
+    "writable": true,
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "ser = être · nosotros = nous",
+    "explanation": "SER : yo soy, tú eres, él / ella es, nosotros somos, vosotros sois, ellos / ellas son.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-ser-vosotros",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "ser"
+    ],
+    "level": 2,
+    "label": "Conjugue SER au présent",
+    "prompt": "ser — vosotros …",
+    "answer": "sois",
+    "accept": [],
+    "distractors": [
+      "son",
       "eres",
-      "está"
+      "tenéis"
     ],
     "writable": true,
     "check": {
       "optionalSubject": true
     },
-    "translation": "ser = être (qui l’on est, ce qu’est une chose, comment elle est) · él / ella = il / elle",
-    "explanation": "SER : yo soy, tú eres, él / ella es.",
-    "source": "conjugacion"
+    "translation": "ser = être · vosotros = vous",
+    "explanation": "SER : yo soy, tú eres, él / ella es, nosotros somos, vosotros sois, ellos / ellas son.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-estar-yo",
+    "id": "conj-ser-ellos",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
-      "estar"
+      "ser"
     ],
-    "level": 1,
-    "label": "Conjugue ESTAR au présent",
-    "prompt": "estar — yo …",
-    "answer": "estoy",
+    "level": 2,
+    "label": "Conjugue SER au présent",
+    "prompt": "ser — ellos / ellas …",
+    "answer": "son",
     "accept": [],
     "distractors": [
-      "estás",
-      "está",
-      "soy"
+      "soy",
+      "es",
+      "tienen"
     ],
     "writable": true,
     "check": {
       "optionalSubject": true
     },
-    "translation": "estar = être (où l’on est, comment on se sent) · yo = je",
-    "explanation": "ESTAR : yo estoy, tú estás, él / ella está.",
-    "source": "conjugacion"
-  },
-  {
-    "id": "conj-estar-tu",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "estar"
-    ],
-    "level": 1,
-    "label": "Conjugue ESTAR au présent",
-    "prompt": "estar — tú …",
-    "answer": "estás",
-    "accept": [],
-    "distractors": [
-      "estoy",
-      "está",
-      "eres"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "estar = être (où l’on est, comment on se sent) · tú = tu",
-    "explanation": "ESTAR : yo estoy, tú estás, él / ella está.",
-    "source": "conjugacion"
-  },
-  {
-    "id": "conj-estar-el",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "estar"
-    ],
-    "level": 1,
-    "label": "Conjugue ESTAR au présent",
-    "prompt": "estar — él / ella …",
-    "answer": "está",
-    "accept": [],
-    "distractors": [
-      "estoy",
-      "estás",
-      "es"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "estar = être (où l’on est, comment on se sent) · él / ella = il / elle",
-    "explanation": "ESTAR : yo estoy, tú estás, él / ella está.",
-    "source": "conjugacion"
+    "translation": "ser = être · ellos / ellas = ils / elles",
+    "explanation": "SER : yo soy, tú eres, él / ella es, nosotros somos, vosotros sois, ellos / ellas son.",
+    "source": "contenu-familia"
   },
   {
     "id": "conj-tener-yo",
@@ -163,16 +163,16 @@
     "accept": [],
     "distractors": [
       "tienes",
-      "tiene",
-      "soy"
+      "tenemos",
+      "llevo"
     ],
     "writable": true,
     "check": {
       "optionalSubject": true
     },
     "translation": "tener = avoir · yo = je",
-    "explanation": "TENER : yo tengo, tú tienes, él / ella tiene.",
-    "source": "conjugacion"
+    "explanation": "TENER : yo tengo, tú tienes, él / ella tiene, nosotros tenemos, vosotros tenéis, ellos / ellas tienen.",
+    "source": "contenu-familia"
   },
   {
     "id": "conj-tener-tu",
@@ -187,17 +187,17 @@
     "answer": "tienes",
     "accept": [],
     "distractors": [
-      "tengo",
       "tiene",
-      "eres"
+      "tenéis",
+      "llevas"
     ],
     "writable": true,
     "check": {
       "optionalSubject": true
     },
     "translation": "tener = avoir · tú = tu",
-    "explanation": "TENER : yo tengo, tú tienes, él / ella tiene.",
-    "source": "conjugacion"
+    "explanation": "TENER : yo tengo, tú tienes, él / ella tiene, nosotros tenemos, vosotros tenéis, ellos / ellas tienen.",
+    "source": "contenu-familia"
   },
   {
     "id": "conj-tener-el",
@@ -212,128 +212,348 @@
     "answer": "tiene",
     "accept": [],
     "distractors": [
-      "tengo",
-      "tienes",
-      "es"
+      "tenemos",
+      "tienen",
+      "lleva"
     ],
     "writable": true,
     "check": {
       "optionalSubject": true
     },
     "translation": "tener = avoir · él / ella = il / elle",
-    "explanation": "TENER : yo tengo, tú tienes, él / ella tiene.",
-    "source": "conjugacion"
+    "explanation": "TENER : yo tengo, tú tienes, él / ella tiene, nosotros tenemos, vosotros tenéis, ellos / ellas tienen.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-ex1-1",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "ser"
-    ],
-    "level": 1,
-    "label": "Exercice 1 : conjugue le verbe",
-    "prompt": "Yo ___ Sancho Panza. (ser)",
-    "answer": "soy",
-    "accept": [],
-    "distractors": [
-      "es",
-      "eres",
-      "estoy"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Je suis Sancho Panza.",
-    "explanation": "SER pour dire qui l’on est : yo soy.",
-    "source": "conjugacion"
-  },
-  {
-    "id": "conj-ex1-2",
+    "id": "conj-tener-nosotros",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
       "tener"
     ],
-    "level": 1,
-    "label": "Exercice 1 : conjugue le verbe",
-    "prompt": "Don Quijote ___ cincuenta años. (tener)",
-    "answer": "tiene",
+    "level": 2,
+    "label": "Conjugue TENER au présent",
+    "prompt": "tener — nosotros …",
+    "answer": "tenemos",
     "accept": [],
     "distractors": [
+      "tenéis",
       "tengo",
-      "tienes",
-      "es"
+      "llevamos"
     ],
     "writable": true,
     "check": {
       "optionalSubject": true
     },
-    "translation": "Don Quichotte a cinquante ans.",
-    "explanation": "L’âge se dit avec TENER : él tiene… años.",
-    "source": "conjugacion"
+    "translation": "tener = avoir · nosotros = nous",
+    "explanation": "TENER : yo tengo, tú tienes, él / ella tiene, nosotros tenemos, vosotros tenéis, ellos / ellas tienen.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-ex1-3",
+    "id": "conj-tener-vosotros",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
-      "estar"
+      "tener"
     ],
-    "level": 1,
-    "label": "Exercice 1 : conjugue le verbe",
-    "prompt": "¿Tú ___ en La Mancha? (estar)",
-    "answer": "estás",
+    "level": 2,
+    "label": "Conjugue TENER au présent",
+    "prompt": "tener — vosotros …",
+    "answer": "tenéis",
     "accept": [],
     "distractors": [
-      "estoy",
-      "está",
+      "tienen",
+      "tienes",
+      "lleváis"
+    ],
+    "writable": true,
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "tener = avoir · vosotros = vous",
+    "explanation": "TENER : yo tengo, tú tienes, él / ella tiene, nosotros tenemos, vosotros tenéis, ellos / ellas tienen.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-tener-ellos",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "tener"
+    ],
+    "level": 2,
+    "label": "Conjugue TENER au présent",
+    "prompt": "tener — ellos / ellas …",
+    "answer": "tienen",
+    "accept": [],
+    "distractors": [
+      "tengo",
+      "tiene",
+      "llevan"
+    ],
+    "writable": true,
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "tener = avoir · ellos / ellas = ils / elles",
+    "explanation": "TENER : yo tengo, tú tienes, él / ella tiene, nosotros tenemos, vosotros tenéis, ellos / ellas tienen.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-llevar-yo",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "llevar"
+    ],
+    "level": 1,
+    "label": "Conjugue LLEVAR au présent",
+    "prompt": "llevar — yo …",
+    "answer": "llevo",
+    "accept": [],
+    "distractors": [
+      "llevas",
+      "llevamos",
+      "soy"
+    ],
+    "writable": true,
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "llevar = porter (lunettes, barbe…) · yo = je",
+    "explanation": "LLEVAR : yo llevo, tú llevas, él / ella lleva, nosotros llevamos, vosotros lleváis, ellos / ellas llevan.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-llevar-tu",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "llevar"
+    ],
+    "level": 1,
+    "label": "Conjugue LLEVAR au présent",
+    "prompt": "llevar — tú …",
+    "answer": "llevas",
+    "accept": [],
+    "distractors": [
+      "lleva",
+      "lleváis",
       "eres"
     ],
     "writable": true,
     "check": {
       "optionalSubject": true
     },
-    "translation": "Tu es dans la Manche ?",
-    "explanation": "ESTAR pour dire où l’on est : tú estás.",
-    "source": "conjugacion"
+    "translation": "llevar = porter (lunettes, barbe…) · tú = tu",
+    "explanation": "LLEVAR : yo llevo, tú llevas, él / ella lleva, nosotros llevamos, vosotros lleváis, ellos / ellas llevan.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-ex1-4",
+    "id": "conj-llevar-el",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
-      "ser"
+      "llevar"
     ],
     "level": 1,
-    "label": "Exercice 1 : conjugue le verbe",
-    "prompt": "El vecino ___ muy simpático. (ser)",
-    "answer": "es",
+    "label": "Conjugue LLEVAR au présent",
+    "prompt": "llevar — él / ella …",
+    "answer": "lleva",
     "accept": [],
     "distractors": [
-      "soy",
-      "eres",
-      "está"
+      "llevamos",
+      "llevan",
+      "es"
     ],
     "writable": true,
     "check": {
       "optionalSubject": true
     },
-    "translation": "Le voisin est très sympathique.",
-    "explanation": "SER pour dire comment est quelqu’un : él es.",
-    "source": "conjugacion"
+    "translation": "llevar = porter (lunettes, barbe…) · él / ella = il / elle",
+    "explanation": "LLEVAR : yo llevo, tú llevas, él / ella lleva, nosotros llevamos, vosotros lleváis, ellos / ellas llevan.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-ex1-5",
+    "id": "conj-llevar-nosotros",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "llevar"
+    ],
+    "level": 2,
+    "label": "Conjugue LLEVAR au présent",
+    "prompt": "llevar — nosotros …",
+    "answer": "llevamos",
+    "accept": [],
+    "distractors": [
+      "lleváis",
+      "llevo",
+      "somos"
+    ],
+    "writable": true,
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "llevar = porter (lunettes, barbe…) · nosotros = nous",
+    "explanation": "LLEVAR : yo llevo, tú llevas, él / ella lleva, nosotros llevamos, vosotros lleváis, ellos / ellas llevan.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-llevar-vosotros",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "llevar"
+    ],
+    "level": 2,
+    "label": "Conjugue LLEVAR au présent",
+    "prompt": "llevar — vosotros …",
+    "answer": "lleváis",
+    "accept": [],
+    "distractors": [
+      "llevan",
+      "llevas",
+      "sois"
+    ],
+    "writable": true,
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "llevar = porter (lunettes, barbe…) · vosotros = vous",
+    "explanation": "LLEVAR : yo llevo, tú llevas, él / ella lleva, nosotros llevamos, vosotros lleváis, ellos / ellas llevan.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-llevar-ellos",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "llevar"
+    ],
+    "level": 2,
+    "label": "Conjugue LLEVAR au présent",
+    "prompt": "llevar — ellos / ellas …",
+    "answer": "llevan",
+    "accept": [],
+    "distractors": [
+      "llevo",
+      "lleva",
+      "son"
+    ],
+    "writable": true,
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "llevar = porter (lunettes, barbe…) · ellos / ellas = ils / elles",
+    "explanation": "LLEVAR : yo llevo, tú llevas, él / ella lleva, nosotros llevamos, vosotros lleváis, ellos / ellas llevan.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-padres-son",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "ser"
+    ],
+    "level": 2,
+    "prompt": "Mis padres ___ altos. (ser)",
+    "answer": "son",
+    "accept": [],
+    "distractors": [
+      "es",
+      "somos",
+      "tienen"
+    ],
+    "writable": true,
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "Mes parents sont grands.",
+    "explanation": "ellos (mis padres) → SER : son.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-nosotros-tenemos",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
       "tener"
     ],
-    "level": 1,
-    "label": "Exercice 1 : conjugue le verbe",
-    "prompt": "Yo ___ un burro. (tener)",
+    "level": 2,
+    "prompt": "Nosotros ___ el pelo moreno. (tener)",
+    "answer": "tenemos",
+    "accept": [],
+    "distractors": [
+      "tienen",
+      "tengo",
+      "somos"
+    ],
+    "writable": true,
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "Nous avons les cheveux bruns.",
+    "explanation": "nosotros → TENER : tenemos.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-vosotros-llevais",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "llevar"
+    ],
+    "level": 2,
+    "prompt": "¿Vosotros ___ gafas? (llevar)",
+    "answer": "lleváis",
+    "accept": [],
+    "distractors": [
+      "llevan",
+      "llevamos",
+      "tenéis"
+    ],
+    "writable": true,
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "Vous portez des lunettes ?",
+    "explanation": "vosotros → LLEVAR : lleváis (avec accent).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-abuelo-lleva",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "llevar"
+    ],
+    "level": 2,
+    "prompt": "Mi abuelo ___ bigote. (llevar)",
+    "answer": "lleva",
+    "accept": [],
+    "distractors": [
+      "llevo",
+      "llevan",
+      "es"
+    ],
+    "writable": true,
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "Mon grand-père porte une moustache.",
+    "explanation": "él (mi abuelo) → LLEVAR : lleva.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-yo-tengo",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "tener"
+    ],
+    "level": 2,
+    "prompt": "Yo ___ dos hermanos. (tener)",
     "answer": "tengo",
     "accept": [],
     "distractors": [
@@ -345,1161 +565,790 @@
     "check": {
       "optionalSubject": true
     },
-    "translation": "J'ai un âne.",
-    "explanation": "TENER : yo tengo.",
-    "source": "conjugacion"
+    "translation": "J'ai deux frères.",
+    "explanation": "yo → TENER : tengo.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-ex1-6",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "estar"
-    ],
-    "level": 1,
-    "label": "Exercice 1 : conjugue le verbe",
-    "prompt": "Don Quijote ___ cansado. (estar)",
-    "answer": "está",
-    "accept": [],
-    "distractors": [
-      "es",
-      "estoy",
-      "estás"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Don Quichotte est fatigué.",
-    "explanation": "ESTAR pour dire comment on se sent sur le moment : él está.",
-    "source": "conjugacion"
-  },
-  {
-    "id": "conj-ex1-7",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "ser"
-    ],
-    "level": 1,
-    "label": "Exercice 1 : conjugue le verbe",
-    "prompt": "Don Quijote, tú ___ un caballero. (ser)",
-    "answer": "eres",
-    "accept": [],
-    "distractors": [
-      "es",
-      "soy",
-      "estás"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Don Quichotte, tu es un chevalier.",
-    "explanation": "On parle à don Quijote : tú. SER : tú eres.",
-    "source": "conjugacion"
-  },
-  {
-    "id": "conj-ex1-8",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "verbos-regulares"
-    ],
-    "level": 1,
-    "label": "Exercice 1 : conjugue le verbe",
-    "prompt": "La vecina viv___ en el pueblo. (vivir)",
-    "answer": "e",
-    "accept": [],
-    "distractors": [
-      "o",
-      "es",
-      "a"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "La voisine habite au village.",
-    "explanation": "Verbe en -IR, él / ella : terminaison -e → vive.",
-    "source": "conjugacion"
-  },
-  {
-    "id": "conj-ex2-1",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "estar"
-    ],
-    "level": 1,
-    "label": "Exercice 2 : choisis la bonne forme",
-    "prompt": "Yo ___ en casa.",
-    "answer": "estoy",
-    "accept": [],
-    "distractors": [
-      "está",
-      "estás",
-      "soy"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Je suis à la maison.",
-    "explanation": "ESTAR pour dire où l’on est : yo estoy.",
-    "source": "conjugacion"
-  },
-  {
-    "id": "conj-ex2-2",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "tener"
-    ],
-    "level": 1,
-    "label": "Exercice 2 : choisis la bonne forme",
-    "prompt": "Sancho, ¿tú ___ un burro?",
-    "answer": "tienes",
-    "accept": [],
-    "distractors": [
-      "tengo",
-      "tiene",
-      "eres"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Sancho, tu as un âne ?",
-    "explanation": "On parle à Sancho : tú tienes.",
-    "source": "conjugacion"
-  },
-  {
-    "id": "conj-ex2-3",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "ser"
-    ],
-    "level": 1,
-    "label": "Exercice 2 : choisis la bonne forme",
-    "prompt": "Rocinante ___ un caballo.",
-    "answer": "es",
-    "accept": [],
-    "distractors": [
-      "soy",
-      "eres",
-      "está"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Rocinante est un cheval.",
-    "explanation": "SER pour dire ce qu’est une chose : es.",
-    "source": "conjugacion"
-  },
-  {
-    "id": "conj-ex2-4",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "verbos-regulares"
-    ],
-    "level": 1,
-    "label": "Exercice 2 : choisis la bonne forme",
-    "prompt": "Tú ___ queso.",
-    "answer": "comes",
-    "accept": [],
-    "distractors": [
-      "como",
-      "come",
-      "comas"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Tu manges du fromage.",
-    "explanation": "Verbe en -ER, tú : -es → comes.",
-    "source": "conjugacion"
-  },
-  {
-    "id": "conj-ex2-5",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "verbos-regulares"
-    ],
-    "level": 1,
-    "label": "Exercice 2 : choisis la bonne forme",
-    "prompt": "Don Quijote ___ un libro.",
-    "answer": "lee",
-    "accept": [],
-    "distractors": [
-      "leo",
-      "lees",
-      "lea"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Don Quichotte lit un livre.",
-    "explanation": "Verbe en -ER, él : -e → lee.",
-    "source": "conjugacion"
-  },
-  {
-    "id": "conj-sancho-tiene",
+    "id": "conj-tu-tienes",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
       "tener"
     ],
     "level": 2,
-    "prompt": "Sancho ___ un burro: se llama Rucio.",
-    "answer": "tiene",
+    "prompt": "Tú ___ los ojos verdes. (tener)",
+    "answer": "tienes",
     "accept": [],
     "distractors": [
+      "tiene",
       "tengo",
-      "tienes",
+      "eres"
+    ],
+    "writable": true,
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "Tu as les yeux verts.",
+    "explanation": "tú → TENER : tienes.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-hermana-y-yo",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "ser"
+    ],
+    "level": 2,
+    "prompt": "Mi hermana y yo ___ morenas. (ser)",
+    "answer": "somos",
+    "accept": [],
+    "distractors": [
+      "son",
+      "sois",
       "es"
     ],
     "writable": true,
     "check": {
       "optionalSubject": true
     },
-    "translation": "Sancho a un âne : il s’appelle Rucio.",
-    "explanation": "TENER : él tiene.",
-    "source": "dq2"
+    "translation": "Ma sœur et moi, nous sommes brunes.",
+    "explanation": "mi hermana y yo = nosotras → SER : somos.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-antonia-tiene",
+    "id": "conj-ellos-llevan",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
-      "tener"
+      "llevar"
     ],
     "level": 2,
-    "prompt": "Antonia ___ veinte años.",
-    "answer": "tiene",
+    "prompt": "Mis tíos ___ barba. (llevar)",
+    "answer": "llevan",
     "accept": [],
     "distractors": [
-      "es",
-      "tienes",
-      "está"
+      "lleva",
+      "lleváis",
+      "son"
     ],
     "writable": true,
     "check": {
       "optionalSubject": true
     },
-    "translation": "Antonia a vingt ans.",
-    "explanation": "L’âge se dit avec TENER : ella tiene veinte años.",
-    "source": "dq2"
+    "translation": "Mes oncles portent la barbe.",
+    "explanation": "ellos (mis tíos) → LLEVAR : llevan.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-sirvienta-tiene",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "tener"
-    ],
-    "level": 2,
-    "prompt": "La sirvienta ___ unos cuarenta años.",
-    "answer": "tiene",
-    "accept": [],
-    "distractors": [
-      "es",
-      "tengo",
-      "está"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "La servante a environ quarante ans.",
-    "explanation": "L’âge se dit avec TENER : ella tiene.",
-    "source": "dq2"
-  },
-  {
-    "id": "conj-tu-tienes-caballo",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "tener"
-    ],
-    "level": 2,
-    "prompt": "¿Tú ___ un caballo?",
-    "answer": "tienes",
-    "accept": [],
-    "distractors": [
-      "tiene",
-      "tengo",
-      "eres"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Tu as un cheval ?",
-    "explanation": "TENER : tú tienes.",
-    "source": "dq2"
-  },
-  {
-    "id": "conj-sancho-es",
+    "id": "conj-tu-eres",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
       "ser"
     ],
     "level": 2,
-    "prompt": "Sancho ___ realista y sencillo.",
-    "answer": "es",
-    "accept": [],
-    "distractors": [
-      "está",
-      "eres",
-      "tiene"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Sancho est réaliste et simple.",
-    "explanation": "SER pour dire comment est quelqu’un : él es.",
-    "source": "dq2"
-  },
-  {
-    "id": "conj-rucio-es",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "ser"
-    ],
-    "level": 2,
-    "prompt": "Rucio ___ un burro.",
-    "answer": "es",
-    "accept": [],
-    "distractors": [
-      "está",
-      "soy",
-      "tiene"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Rucio est un âne.",
-    "explanation": "SER pour dire ce qu’est une chose : es.",
-    "source": "dq2"
-  },
-  {
-    "id": "conj-tu-eres-escudero",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "ser"
-    ],
-    "level": 2,
-    "prompt": "Sancho, tú ___ un escudero.",
+    "prompt": "Tú ___ muy alto. (ser)",
     "answer": "eres",
     "accept": [],
     "distractors": [
       "es",
-      "estás",
-      "soy"
+      "soy",
+      "tienes"
     ],
     "writable": true,
     "check": {
       "optionalSubject": true
     },
-    "translation": "Sancho, tu es un écuyer.",
-    "explanation": "On parle à Sancho : tú eres.",
-    "source": "dq1"
+    "translation": "Tu es très grand.",
+    "explanation": "tú → SER : eres.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-dulcinea-es",
+    "id": "conj-vosotros-sois",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
       "ser"
     ],
     "level": 2,
-    "prompt": "Dulcinea ___ joven.",
-    "answer": "es",
+    "prompt": "Vosotros ___ hermanos. (ser)",
+    "answer": "sois",
     "accept": [],
     "distractors": [
-      "está",
-      "tiene",
-      "soy"
+      "son",
+      "somos",
+      "tenéis"
     ],
     "writable": true,
     "check": {
       "optionalSubject": true
     },
-    "translation": "Dulcinée est jeune.",
-    "explanation": "SER pour dire comment est quelqu’un : ella es.",
-    "source": "dq2"
+    "translation": "Vous êtes frères.",
+    "explanation": "vosotros → SER : sois.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-yo-cansado",
+    "id": "conj-abuela-tiene",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
-      "estar"
+      "tener"
     ],
     "level": 2,
-    "prompt": "Yo ___ cansado.",
-    "answer": "estoy",
+    "prompt": "¿Cuántos años ___ tu abuela? (tener)",
+    "answer": "tiene",
     "accept": [],
     "distractors": [
-      "soy",
-      "está",
+      "tienes",
+      "tienen",
+      "es"
+    ],
+    "writable": true,
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "Quel âge a ta grand-mère ?",
+    "explanation": "L'âge se dit avec TENER : ella tiene.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-yo-llevo",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "llevar"
+    ],
+    "level": 2,
+    "prompt": "Yo ___ gafas. (llevar)",
+    "answer": "llevo",
+    "accept": [],
+    "distractors": [
+      "lleva",
+      "llevas",
       "tengo"
     ],
     "writable": true,
     "check": {
       "optionalSubject": true
     },
-    "translation": "Je suis fatigué.",
-    "explanation": "ESTAR pour dire comment on se sent : yo estoy.",
-    "source": "conjugacion"
+    "translation": "Je porte des lunettes.",
+    "explanation": "yo → LLEVAR : llevo.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-tu-casa",
+    "id": "conj-primas-tienen",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
-      "estar"
+      "tener"
     ],
     "level": 2,
-    "prompt": "Tú ___ en casa.",
-    "answer": "estás",
+    "prompt": "Mis primas ___ el pelo rizado. (tener)",
+    "answer": "tienen",
     "accept": [],
     "distractors": [
-      "eres",
-      "está",
-      "estoy"
+      "tiene",
+      "tenemos",
+      "son"
     ],
     "writable": true,
     "check": {
       "optionalSubject": true
     },
-    "translation": "Tu es à la maison.",
-    "explanation": "ESTAR pour dire où l’on est : tú estás.",
-    "source": "conjugacion"
+    "translation": "Mes cousines ont les cheveux frisés.",
+    "explanation": "ellas → TENER : tienen.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-quijote-mancha",
+    "id": "conj-nosotros-llevamos",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
-      "estar"
+      "llevar"
     ],
     "level": 2,
-    "prompt": "Don Quijote ___ en La Mancha.",
-    "answer": "está",
+    "prompt": "Mi padre y yo ___ gafas. (llevar)",
+    "answer": "llevamos",
     "accept": [],
     "distractors": [
-      "es",
-      "estás",
+      "llevan",
+      "lleváis",
+      "lleva"
+    ],
+    "writable": true,
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "Mon père et moi, nous portons des lunettes.",
+    "explanation": "mi padre y yo = nosotros → LLEVAR : llevamos.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-vosotros-teneis",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "tener"
+    ],
+    "level": 2,
+    "prompt": "¿Vosotros ___ hermanos? (tener)",
+    "answer": "tenéis",
+    "accept": [],
+    "distractors": [
+      "tienen",
+      "tenemos",
+      "sois"
+    ],
+    "writable": true,
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "Vous avez des frères et sœurs ?",
+    "explanation": "vosotros → TENER : tenéis (avec accent).",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-madre-es",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "ser"
+    ],
+    "level": 2,
+    "prompt": "Mi madre ___ rubia. (ser)",
+    "answer": "es",
+    "accept": [],
+    "distractors": [
+      "son",
+      "eres",
       "tiene"
     ],
     "writable": true,
     "check": {
       "optionalSubject": true
     },
-    "translation": "Don Quichotte est dans la Manche.",
-    "explanation": "ESTAR pour dire où l’on est : él está.",
-    "source": "conjugacion"
+    "translation": "Ma mère est blonde.",
+    "explanation": "ella → SER : es.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-yo-leo",
+    "id": "conj-stl-alto",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
-      "verbos-regulares"
+      "ser-tener-llevar"
     ],
     "level": 2,
-    "prompt": "Yo ___ un libro.",
-    "answer": "leo",
+    "label": "SER, TENER ou LLEVAR ?",
+    "prompt": "Mi padre ___ alto.",
+    "answer": "es",
     "accept": [],
     "distractors": [
-      "lee",
-      "lees",
-      "lea"
+      "tiene",
+      "lleva",
+      "está"
     ],
     "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Je lis un livre.",
-    "explanation": "leer (-ER), yo : -o → leo. Verbes réguliers : -AR → o, as, a | -ER / -IR → o, es, e.",
-    "source": "conjugacion"
+    "translation": "Mon père est grand.",
+    "explanation": "SER + adjectif (alto, rubio, delgado) · TENER + el pelo / los ojos / … años · LLEVAR + gafas, barba, bigote. Ici : es.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-tu-lees",
+    "id": "conj-stl-pelo",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
-      "verbos-regulares"
+      "ser-tener-llevar"
     ],
     "level": 2,
-    "prompt": "Tú ___ muchos libros.",
-    "answer": "lees",
+    "label": "SER, TENER ou LLEVAR ?",
+    "prompt": "Mi padre ___ el pelo corto.",
+    "answer": "tiene",
     "accept": [],
     "distractors": [
-      "lee",
-      "leo",
-      "leas"
+      "es",
+      "lleva",
+      "está"
     ],
     "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Tu lis beaucoup de livres.",
-    "explanation": "leer (-ER), tú : -es → lees. Verbes réguliers : -AR → o, as, a | -ER / -IR → o, es, e.",
-    "source": "intro"
+    "translation": "Mon père a les cheveux courts.",
+    "explanation": "SER + adjectif (alto, rubio, delgado) · TENER + el pelo / los ojos / … años · LLEVAR + gafas, barba, bigote. Ici : tiene.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-yo-como",
+    "id": "conj-stl-gafas",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
-      "verbos-regulares"
+      "ser-tener-llevar"
     ],
     "level": 2,
-    "prompt": "Yo ___ queso.",
-    "answer": "como",
+    "label": "SER, TENER ou LLEVAR ?",
+    "prompt": "Mi padre ___ gafas.",
+    "answer": "lleva",
     "accept": [],
     "distractors": [
-      "come",
-      "comes",
-      "coma"
+      "es",
+      "está",
+      "son"
     ],
     "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Je mange du fromage.",
-    "explanation": "comer (-ER), yo : -o → como. Verbes réguliers : -AR → o, as, a | -ER / -IR → o, es, e.",
-    "source": "conjugacion"
+    "translation": "Mon père porte des lunettes.",
+    "explanation": "SER + adjectif (alto, rubio, delgado) · TENER + el pelo / los ojos / … años · LLEVAR + gafas, barba, bigote. Ici : lleva.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-sancho-come",
+    "id": "conj-stl-rubia",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
-      "verbos-regulares"
+      "ser-tener-llevar"
     ],
     "level": 2,
-    "prompt": "Sancho ___ queso.",
-    "answer": "come",
+    "label": "SER, TENER ou LLEVAR ?",
+    "prompt": "Mi tía ___ rubia.",
+    "answer": "es",
     "accept": [],
     "distractors": [
-      "como",
-      "comes",
-      "coma"
+      "tiene",
+      "lleva",
+      "son"
     ],
     "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Sancho mange du fromage.",
-    "explanation": "comer (-ER), él : -e → come. Verbes réguliers : -AR → o, as, a | -ER / -IR → o, es, e.",
-    "source": "conjugacion"
+    "translation": "Ma tante est blonde.",
+    "explanation": "SER + adjectif (alto, rubio, delgado) · TENER + el pelo / los ojos / … años · LLEVAR + gafas, barba, bigote. Ici : es.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-yo-vivo",
+    "id": "conj-stl-ojos",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
-      "verbos-regulares"
+      "ser-tener-llevar"
     ],
     "level": 2,
-    "prompt": "Yo ___ en un pueblo de la Mancha.",
-    "answer": "vivo",
+    "label": "SER, TENER ou LLEVAR ?",
+    "prompt": "Mi tía ___ los ojos azules.",
+    "answer": "tiene",
     "accept": [],
     "distractors": [
-      "vive",
-      "vives",
-      "viva"
+      "es",
+      "lleva",
+      "son"
     ],
     "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "J'habite dans un village de la Manche.",
-    "explanation": "vivir (-IR), yo : -o → vivo. Verbes réguliers : -AR → o, as, a | -ER / -IR → o, es, e.",
-    "source": "dq1"
+    "translation": "Ma tante a les yeux bleus.",
+    "explanation": "SER + adjectif (alto, rubio, delgado) · TENER + el pelo / los ojos / … años · LLEVAR + gafas, barba, bigote. Ici : tiene.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-tu-vives",
+    "id": "conj-stl-barba",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
-      "verbos-regulares"
-    ],
-    "level": 2,
-    "prompt": "¿Dónde ___ tú?",
-    "answer": "vives",
-    "accept": [],
-    "distractors": [
-      "vive",
-      "vivo",
-      "vivas"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Où habites-tu ?",
-    "explanation": "vivir (-IR), tú : -es → vives. Verbes réguliers : -AR → o, as, a | -ER / -IR → o, es, e.",
-    "source": "dq1"
-  },
-  {
-    "id": "conj-dulcinea-vive",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "verbos-regulares"
-    ],
-    "level": 2,
-    "prompt": "Dulcinea ___ en el pueblo del Toboso.",
-    "answer": "vive",
-    "accept": [],
-    "distractors": [
-      "vivo",
-      "vives",
-      "viva"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Dulcinée habite dans le village du Toboso.",
-    "explanation": "vivir (-IR), ella : -e → vive. Verbes réguliers : -AR → o, as, a | -ER / -IR → o, es, e.",
-    "source": "dq2"
-  },
-  {
-    "id": "conj-sancho-ayuda",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "verbos-regulares"
-    ],
-    "level": 2,
-    "prompt": "Sancho ___ a don Quijote.",
-    "answer": "ayuda",
-    "accept": [],
-    "distractors": [
-      "ayudo",
-      "ayudas",
-      "ayude"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Sancho aide don Quichotte.",
-    "explanation": "ayudar (-AR), él : -a → ayuda. Verbes réguliers : -AR → o, as, a | -ER / -IR → o, es, e.",
-    "source": "dq1"
-  },
-  {
-    "id": "conj-yo-ayudo",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "verbos-regulares"
-    ],
-    "level": 2,
-    "prompt": "Yo ___ a don Quijote.",
-    "answer": "ayudo",
-    "accept": [],
-    "distractors": [
-      "ayuda",
-      "ayudas",
-      "ayude"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "J'aide don Quichotte.",
-    "explanation": "ayudar (-AR), yo : -o → ayudo. Verbes réguliers : -AR → o, as, a | -ER / -IR → o, es, e.",
-    "source": "dq1"
-  },
-  {
-    "id": "conj-tu-ayudas",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "verbos-regulares"
-    ],
-    "level": 2,
-    "prompt": "Tú ___ a Sancho.",
-    "answer": "ayudas",
-    "accept": [],
-    "distractors": [
-      "ayuda",
-      "ayudo",
-      "ayudes"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Tu aides Sancho.",
-    "explanation": "ayudar (-AR), tú : -as → ayudas. Verbes réguliers : -AR → o, as, a | -ER / -IR → o, es, e.",
-    "source": "dq1"
-  },
-  {
-    "id": "conj-sancho-explica",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "verbos-regulares"
-    ],
-    "level": 2,
-    "prompt": "Sancho ___ a don Quijote cómo es el mundo.",
-    "answer": "explica",
-    "accept": [],
-    "distractors": [
-      "explico",
-      "explicas",
-      "explique"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Sancho explique à don Quichotte comment est le monde.",
-    "explanation": "explicar (-AR), él : -a → explica. Verbes réguliers : -AR → o, as, a | -ER / -IR → o, es, e.",
-    "source": "dq2"
-  },
-  {
-    "id": "conj-yo-explico",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "verbos-regulares"
-    ],
-    "level": 2,
-    "prompt": "Yo ___ cómo es el mundo en realidad.",
-    "answer": "explico",
-    "accept": [],
-    "distractors": [
-      "explica",
-      "explicas",
-      "explique"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "J'explique comment est le monde en réalité.",
-    "explanation": "explicar (-AR), yo : -o → explico. Verbes réguliers : -AR → o, as, a | -ER / -IR → o, es, e.",
-    "source": "dq2"
-  },
-  {
-    "id": "conj-quijote-decide",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "verbos-regulares"
-    ],
-    "level": 2,
-    "prompt": "Don Quijote ___ llamarla Dulcinea.",
-    "answer": "decide",
-    "accept": [],
-    "distractors": [
-      "decido",
-      "decides",
-      "decida"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Don Quichotte décide de l'appeler Dulcinée.",
-    "explanation": "decidir (-IR), él : -e → decide. Verbes réguliers : -AR → o, as, a | -ER / -IR → o, es, e.",
-    "source": "dq2"
-  },
-  {
-    "id": "conj-tu-miras",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "verbos-regulares"
-    ],
-    "level": 2,
-    "prompt": "Tú ___ a Dulcinea.",
-    "answer": "miras",
-    "accept": [],
-    "distractors": [
-      "mira",
-      "miro",
-      "mires"
-    ],
-    "writable": true,
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "Tu regardes Dulcinée.",
-    "explanation": "mirar (-AR), tú : -as → miras. Verbes réguliers : -AR → o, as, a | -ER / -IR → o, es, e.",
-    "source": "dulcinea"
-  },
-  {
-    "id": "conj-gustan-libros",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "gustar"
-    ],
-    "level": 1,
-    "prompt": "Me ___ los libros.",
-    "answer": "gustan",
-    "accept": [],
-    "distractors": [
-      "gusta",
-      "gusto",
-      "gustas"
-    ],
-    "writable": true,
-    "translation": "J'aime les livres.",
-    "explanation": "Me gusta + un nom singulier, me gustan + un nom pluriel. « los libros » est au pluriel : me gustan.",
-    "source": "intro"
-  },
-  {
-    "id": "conj-gustan-gigantes",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "gustar"
-    ],
-    "level": 1,
-    "prompt": "No me ___ los gigantes.",
-    "answer": "gustan",
-    "accept": [],
-    "distractors": [
-      "gusta",
-      "gusto",
-      "gustas"
-    ],
-    "writable": true,
-    "translation": "Je n'aime pas les géants.",
-    "explanation": "Me gusta + un nom singulier, me gustan + un nom pluriel. « los gigantes » est au pluriel : me gustan.",
-    "source": "intro"
-  },
-  {
-    "id": "conj-gusta-queso",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "gustar"
-    ],
-    "level": 2,
-    "prompt": "Me ___ el queso.",
-    "answer": "gusta",
-    "accept": [],
-    "distractors": [
-      "gustan",
-      "gusto",
-      "gustas"
-    ],
-    "writable": true,
-    "translation": "J'aime le fromage.",
-    "explanation": "Me gusta + un nom singulier, me gustan + un nom pluriel. « el queso » est au singulier : me gusta.",
-    "source": "intro"
-  },
-  {
-    "id": "conj-gusta-teatro",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "gustar"
-    ],
-    "level": 2,
-    "prompt": "Me ___ el teatro.",
-    "answer": "gusta",
-    "accept": [],
-    "distractors": [
-      "gustan",
-      "gusto",
-      "gustas"
-    ],
-    "writable": true,
-    "translation": "J'aime le théâtre.",
-    "explanation": "Me gusta + un nom singulier, me gustan + un nom pluriel. « el teatro » est au singulier : me gusta.",
-    "source": "intro"
-  },
-  {
-    "id": "conj-correcta-casa",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "estar"
+      "ser-tener-llevar"
     ],
     "level": 3,
-    "label": "Phrase correcte · Je suis à la maison.",
-    "prompt": "Quelle phrase est correcte ?",
-    "promptLang": "fr",
-    "answer": "Yo estoy en casa.",
+    "label": "SER, TENER ou LLEVAR ?",
+    "prompt": "Mi abuelo ___ barba blanca.",
+    "answer": "lleva",
+    "accept": [
+      "tiene"
+    ],
+    "distractors": [
+      "es",
+      "son",
+      "está"
+    ],
+    "writable": true,
+    "translation": "Mon grand-père porte une barbe blanche.",
+    "explanation": "SER + adjectif (alto, rubio, delgado) · TENER + el pelo / los ojos / … años · LLEVAR + gafas, barba, bigote. Ici : lleva. On dit aussi « tiene barba / bigote ».",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-stl-anos",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "ser-tener-llevar"
+    ],
+    "level": 2,
+    "label": "SER, TENER ou LLEVAR ?",
+    "prompt": "Mi hermano ___ quince años.",
+    "answer": "tiene",
     "accept": [],
     "distractors": [
-      "Yo soy en casa.",
-      "Yo tengo en casa.",
-      "Yo está en casa."
+      "es",
+      "lleva",
+      "está"
+    ],
+    "writable": true,
+    "translation": "Mon frère a quinze ans.",
+    "explanation": "SER + adjectif (alto, rubio, delgado) · TENER + el pelo / los ojos / … años · LLEVAR + gafas, barba, bigote. Ici : tiene.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-stl-delgados",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "ser-tener-llevar"
+    ],
+    "level": 3,
+    "label": "SER, TENER ou LLEVAR ?",
+    "prompt": "Mis primos ___ delgados.",
+    "answer": "son",
+    "accept": [],
+    "distractors": [
+      "tienen",
+      "llevan",
+      "es"
+    ],
+    "writable": true,
+    "translation": "Mes cousins sont minces.",
+    "explanation": "SER + adjectif (alto, rubio, delgado) · TENER + el pelo / los ojos / … años · LLEVAR + gafas, barba, bigote. Ici : son.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-stl-bigote",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "ser-tener-llevar"
+    ],
+    "level": 3,
+    "label": "SER, TENER ou LLEVAR ?",
+    "prompt": "Mi tío ___ bigote.",
+    "answer": "lleva",
+    "accept": [
+      "tiene"
+    ],
+    "distractors": [
+      "es",
+      "son",
+      "está"
+    ],
+    "writable": true,
+    "translation": "Mon oncle porte une moustache.",
+    "explanation": "SER + adjectif (alto, rubio, delgado) · TENER + el pelo / los ojos / … años · LLEVAR + gafas, barba, bigote. Ici : lleva. On dit aussi « tiene barba / bigote ».",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-stl-calvo",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "ser-tener-llevar"
+    ],
+    "level": 3,
+    "label": "SER, TENER ou LLEVAR ?",
+    "prompt": "Mi abuelo ___ calvo.",
+    "answer": "es",
+    "accept": [],
+    "distractors": [
+      "tiene",
+      "lleva",
+      "son"
+    ],
+    "writable": true,
+    "translation": "Mon grand-père est chauve.",
+    "explanation": "SER + adjectif (alto, rubio, delgado) · TENER + el pelo / los ojos / … años · LLEVAR + gafas, barba, bigote. Ici : es.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-ok-alta",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "ser-tener-llevar"
+    ],
+    "level": 3,
+    "label": "Phrase correcte · Ma mère est grande.",
+    "prompt": "Quelle phrase est correcte ?",
+    "promptLang": "fr",
+    "answer": "Mi madre es alta.",
+    "accept": [],
+    "distractors": [
+      "Mi madre tiene alta.",
+      "Mi madre lleva alta.",
+      "Mi madre es alto."
     ],
     "writable": false,
     "translation": "",
-    "explanation": "ESTAR pour dire où l’on est.",
-    "source": "conjugacion"
+    "explanation": "SER + adjectif, accordé : alta.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-correcta-anos",
+    "id": "conj-ok-pelo",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
-      "tener"
+      "ser-tener-llevar"
     ],
     "level": 3,
-    "label": "Phrase correcte · J'ai cinquante ans.",
+    "label": "Phrase correcte · J'ai les cheveux blonds.",
     "prompt": "Quelle phrase est correcte ?",
     "promptLang": "fr",
-    "answer": "Tengo cincuenta años.",
+    "answer": "Tengo el pelo rubio.",
     "accept": [],
     "distractors": [
-      "Soy cincuenta años.",
-      "Estoy cincuenta años.",
-      "Tiene cincuenta años yo."
+      "Soy el pelo rubio.",
+      "Llevo el pelo rubio.",
+      "Tengo el pelo rubia."
     ],
     "writable": false,
     "translation": "",
-    "explanation": "L’âge se dit avec TENER, comme en français « avoir 50 ans ».",
-    "source": "conjugacion"
+    "explanation": "TENER + el pelo ; el pelo est masculin : rubio.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-correcta-caballero",
+    "id": "conj-ok-gafas",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "llevar"
+    ],
+    "level": 3,
+    "label": "Phrase correcte · Mon frère porte des lunettes.",
+    "prompt": "Quelle phrase est correcte ?",
+    "promptLang": "fr",
+    "answer": "Mi hermano lleva gafas.",
+    "accept": [],
+    "distractors": [
+      "Mi hermano es gafas.",
+      "Mi hermano llevo gafas.",
+      "Mi hermano llevan gafas."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "LLEVAR + gafas ; él → lleva.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-ok-abuelos",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
       "ser"
     ],
     "level": 3,
-    "label": "Phrase correcte · Don Quichotte est un chevalier.",
+    "label": "Phrase correcte · Mes grands-parents sont âgés.",
     "prompt": "Quelle phrase est correcte ?",
     "promptLang": "fr",
-    "answer": "Don Quijote es un caballero.",
+    "answer": "Mis abuelos son mayores.",
     "accept": [],
     "distractors": [
-      "Don Quijote está un caballero.",
-      "Don Quijote tiene un caballero.",
-      "Don Quijote eres un caballero."
+      "Mis abuelos es mayores.",
+      "Mis abuelos tienen mayores.",
+      "Mis abuelos son mayor."
     ],
     "writable": false,
     "translation": "",
-    "explanation": "SER pour dire qui est quelqu’un : él es.",
-    "source": "conjugacion"
+    "explanation": "ellos → son ; mayor au pluriel : mayores.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-correcta-cansado",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "estar"
-    ],
-    "level": 3,
-    "label": "Phrase correcte · Rocinante est fatigué.",
-    "prompt": "Quelle phrase est correcte ?",
-    "promptLang": "fr",
-    "answer": "Rocinante está cansado.",
-    "accept": [],
-    "distractors": [
-      "Rocinante es cansado.",
-      "Rocinante tiene cansado.",
-      "Rocinante estoy cansado."
-    ],
-    "writable": false,
-    "translation": "",
-    "explanation": "ESTAR pour dire comment on se sent sur le moment.",
-    "source": "conjugacion"
-  },
-  {
-    "id": "conj-correcta-vive",
-    "type": "qcm",
-    "theme": "conjugacion",
-    "notions": [
-      "verbos-regulares"
-    ],
-    "level": 3,
-    "label": "Phrase correcte · Aldonza habite au Toboso.",
-    "prompt": "Quelle phrase est correcte ?",
-    "promptLang": "fr",
-    "answer": "Aldonza vive en el Toboso.",
-    "accept": [],
-    "distractors": [
-      "Aldonza vivo en el Toboso.",
-      "Aldonza vives en el Toboso.",
-      "Aldonza viva en el Toboso."
-    ],
-    "writable": false,
-    "translation": "",
-    "explanation": "vivir, ella : -e → vive.",
-    "source": "conjugacion"
-  },
-  {
-    "id": "conj-correcta-tienes",
+    "id": "conj-ok-ojos",
     "type": "qcm",
     "theme": "conjugacion",
     "notions": [
       "tener"
     ],
     "level": 3,
-    "label": "Phrase correcte · Tu as un lévrier ?",
+    "label": "Phrase correcte · Nous avons les yeux marron.",
     "prompt": "Quelle phrase est correcte ?",
     "promptLang": "fr",
-    "answer": "¿Tú tienes un galgo?",
+    "answer": "Tenemos los ojos marrones.",
     "accept": [],
     "distractors": [
-      "¿Tú tiene un galgo?",
-      "¿Tú tengo un galgo?",
-      "¿Tú eres un galgo?"
+      "Somos los ojos marrones.",
+      "Tenemos los ojos marrón.",
+      "Tienen los ojos marrones nosotros."
     ],
     "writable": false,
     "translation": "",
-    "explanation": "TENER : tú tienes.",
-    "source": "conjugacion"
+    "explanation": "nosotros → tenemos ; los ojos est pluriel : marrones.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-jefe-burro",
+    "id": "conj-ok-sois",
+    "type": "qcm",
+    "theme": "conjugacion",
+    "notions": [
+      "ser"
+    ],
+    "level": 3,
+    "label": "Phrase correcte · Vous êtes grands.",
+    "prompt": "Quelle phrase est correcte ?",
+    "promptLang": "fr",
+    "answer": "Vosotros sois altos.",
+    "accept": [],
+    "distractors": [
+      "Vosotros son altos.",
+      "Vosotros tenéis altos.",
+      "Vosotros sois alto."
+    ],
+    "writable": false,
+    "translation": "",
+    "explanation": "vosotros → sois ; altos au pluriel.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-jefe-ojos",
     "type": "ecrit",
     "theme": "conjugacion",
     "notions": [
       "tener"
     ],
     "level": "jefe",
-    "prompt": "Traduis : « Tu as un âne. »",
+    "prompt": "Traduis : « Ma sœur a les yeux verts. »",
     "promptLang": "fr",
-    "answer": "Tienes un burro",
-    "accept": [
-      "Tú tienes un burro"
-    ],
+    "answer": "Mi hermana tiene los ojos verdes",
+    "accept": [],
     "distractors": [
-      "Tiene un burro",
-      "Eres un burro",
-      "Tengo un burro"
+      "Mi hermana es los ojos verdes",
+      "Mi hermana lleva los ojos verdes",
+      "Mi hermana tiene los ojos verde"
     ],
     "check": {
       "optionalSubject": true
     },
     "translation": "",
-    "explanation": "TENER : tú tienes. Le pronom tú est facultatif.",
-    "source": "conjugacion"
+    "explanation": "Réponse : Mi hermana tiene los ojos verdes. SER + adjectif (alto, rubio, delgado) · TENER + el pelo / los ojos / … años · LLEVAR + gafas, barba, bigote.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-jefe-cansado",
+    "id": "conj-jefe-gafas",
     "type": "ecrit",
     "theme": "conjugacion",
     "notions": [
-      "estar"
+      "llevar"
     ],
     "level": "jefe",
-    "prompt": "Traduis : « Je suis fatigué. »",
+    "prompt": "Traduis : « Mon père porte des lunettes. »",
     "promptLang": "fr",
-    "answer": "Estoy cansado",
+    "answer": "Mi padre lleva gafas",
     "accept": [
-      "Yo estoy cansado",
-      "Estoy cansada"
+      "Mi padre lleva unas gafas"
     ],
     "distractors": [
-      "Soy cansado",
-      "Está cansado",
-      "Tengo cansado"
+      "Mi padre es gafas",
+      "Mi padre llevo gafas",
+      "Mi padre tiene gafa"
     ],
     "check": {
       "optionalSubject": true
     },
     "translation": "",
-    "explanation": "ESTAR pour dire comment on se sent : yo estoy.",
-    "source": "conjugacion"
+    "explanation": "Réponse : Mi padre lleva gafas. SER + adjectif (alto, rubio, delgado) · TENER + el pelo / los ojos / … años · LLEVAR + gafas, barba, bigote.",
+    "source": "contenu-familia"
   },
   {
-    "id": "conj-jefe-lee",
-    "type": "ecrit",
-    "theme": "conjugacion",
-    "notions": [
-      "verbos-regulares"
-    ],
-    "level": "jefe",
-    "prompt": "Traduis : « Il lit un livre. »",
-    "promptLang": "fr",
-    "answer": "Lee un libro",
-    "accept": [
-      "Él lee un libro"
-    ],
-    "distractors": [
-      "Leo un libro",
-      "Lees un libro",
-      "Es un libro"
-    ],
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "",
-    "explanation": "leer (-ER), él : -e → lee.",
-    "source": "conjugacion"
-  },
-  {
-    "id": "conj-jefe-vive",
-    "type": "ecrit",
-    "theme": "conjugacion",
-    "notions": [
-      "verbos-regulares"
-    ],
-    "level": "jefe",
-    "prompt": "Traduis : « Elle habite au Toboso. »",
-    "promptLang": "fr",
-    "answer": "Vive en el Toboso",
-    "accept": [
-      "Ella vive en el Toboso"
-    ],
-    "distractors": [
-      "Vivo en el Toboso",
-      "Vives en el Toboso",
-      "Está el Toboso"
-    ],
-    "check": {
-      "optionalSubject": true
-    },
-    "translation": "",
-    "explanation": "vivir (-IR), ella : -e → vive.",
-    "source": "conjugacion"
-  },
-  {
-    "id": "conj-jefe-caballero",
+    "id": "conj-jefe-bajos",
     "type": "ecrit",
     "theme": "conjugacion",
     "notions": [
       "ser"
     ],
     "level": "jefe",
-    "prompt": "Traduis : « Tu es un chevalier. »",
+    "prompt": "Traduis : « Mes grands-parents sont petits. »",
     "promptLang": "fr",
-    "answer": "Eres un caballero",
-    "accept": [
-      "Tú eres un caballero"
-    ],
+    "answer": "Mis abuelos son bajos",
+    "accept": [],
     "distractors": [
-      "Es un caballero",
-      "Estás un caballero",
-      "Soy un caballero"
+      "Mis abuelos es bajos",
+      "Mis abuelos tienen bajos",
+      "Mis abuelos son bajo"
     ],
     "check": {
       "optionalSubject": true
     },
     "translation": "",
-    "explanation": "SER : tú eres.",
-    "source": "conjugacion"
+    "explanation": "Réponse : Mis abuelos son bajos. SER + adjectif (alto, rubio, delgado) · TENER + el pelo / los ojos / … años · LLEVAR + gafas, barba, bigote.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-jefe-moreno",
+    "type": "ecrit",
+    "theme": "conjugacion",
+    "notions": [
+      "tener"
+    ],
+    "level": "jefe",
+    "prompt": "Traduis : « Nous avons les cheveux bruns. »",
+    "promptLang": "fr",
+    "answer": "Tenemos el pelo moreno",
+    "accept": [
+      "Nosotros tenemos el pelo moreno",
+      "Tenemos el pelo castaño"
+    ],
+    "distractors": [
+      "Somos el pelo moreno",
+      "Tienen el pelo moreno",
+      "Tenemos el pelo morenos"
+    ],
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "",
+    "explanation": "Réponse : Tenemos el pelo moreno. SER + adjectif (alto, rubio, delgado) · TENER + el pelo / los ojos / … años · LLEVAR + gafas, barba, bigote.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-jefe-altos",
+    "type": "ecrit",
+    "theme": "conjugacion",
+    "notions": [
+      "ser"
+    ],
+    "level": "jefe",
+    "prompt": "Traduis : « Vous êtes grands. » (vosotros)",
+    "promptLang": "fr",
+    "answer": "Sois altos",
+    "accept": [
+      "Vosotros sois altos",
+      "Sois altas",
+      "Vosotras sois altas"
+    ],
+    "distractors": [
+      "Son altos",
+      "Tenéis altos",
+      "Sois alto"
+    ],
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "",
+    "explanation": "Réponse : Sois altos. SER + adjectif (alto, rubio, delgado) · TENER + el pelo / los ojos / … años · LLEVAR + gafas, barba, bigote.",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "conj-jefe-barba",
+    "type": "ecrit",
+    "theme": "conjugacion",
+    "notions": [
+      "llevar"
+    ],
+    "level": "jefe",
+    "prompt": "Traduis : « Mes oncles portent la barbe. »",
+    "promptLang": "fr",
+    "answer": "Mis tíos llevan barba",
+    "accept": [
+      "Mis tíos tienen barba",
+      "Mis tíos llevan la barba"
+    ],
+    "distractors": [
+      "Mis tíos lleva barba",
+      "Mis tíos son barba",
+      "Mis tío llevan barba"
+    ],
+    "check": {
+      "optionalSubject": true
+    },
+    "translation": "",
+    "explanation": "Réponse : Mis tíos llevan barba. SER + adjectif (alto, rubio, delgado) · TENER + el pelo / los ojos / … años · LLEVAR + gafas, barba, bigote.",
+    "source": "contenu-familia"
   }
 ]

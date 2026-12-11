@@ -1,10 +1,10 @@
 [
   {
-    "id": "aso-enquete",
+    "id": "aso-fam-1",
     "type": "association",
     "theme": "vocabulario",
     "notions": [
-      "voc-objetos"
+      "fam-padres"
     ],
     "level": 1,
     "label": "Associe chaque mot à son image",
@@ -12,32 +12,32 @@
     "promptLang": "fr",
     "pairs": [
       [
-        "el molino",
-        "svg:molino"
+        "el padre",
+        "👨"
       ],
       [
-        "la lanza",
-        "svg:lanza"
+        "la madre",
+        "👩"
       ],
       [
-        "el gigante",
-        "svg:gigante"
+        "el abuelo",
+        "👴"
       ],
       [
-        "el libro",
-        "📖"
+        "la abuela",
+        "👵"
       ]
     ],
     "translation": "",
-    "explanation": "el molino = le moulin · la lanza = la lance · el gigante = le géant · el libro = le livre",
-    "source": "intro"
+    "explanation": "el padre = le père · la madre = la mère · el abuelo = le grand-père · la abuela = la grand-mère",
+    "source": "contenu-familia"
   },
   {
-    "id": "aso-objetos",
+    "id": "aso-fam-2",
     "type": "association",
     "theme": "vocabulario",
     "notions": [
-      "voc-objetos"
+      "fam-padres"
     ],
     "level": 1,
     "label": "Associe chaque mot à son image",
@@ -45,32 +45,65 @@
     "promptLang": "fr",
     "pairs": [
       [
-        "el caballo",
-        "🐎"
+        "el hermano",
+        "👦"
       ],
       [
-        "el escudo",
-        "🛡️"
+        "la hermana",
+        "👧"
       ],
       [
-        "el queso",
-        "🧀"
+        "el bebé",
+        "👶"
       ],
       [
-        "el libro",
-        "📖"
+        "el abuelo",
+        "👴"
       ]
     ],
     "translation": "",
-    "explanation": "el caballo = le cheval · el escudo = le bouclier · el queso = le fromage · el libro = le livre",
-    "source": "dq1"
+    "explanation": "el hermano = le frère · la hermana = la sœur · el bebé = le bébé · el abuelo = le grand-père",
+    "source": "contenu-familia"
   },
   {
-    "id": "aso-lugares",
+    "id": "aso-fam-3",
     "type": "association",
     "theme": "vocabulario",
     "notions": [
-      "voc-objetos"
+      "fam-padres"
+    ],
+    "level": 2,
+    "label": "Associe chaque mot à son image",
+    "prompt": "Relie chaque mot espagnol à la bonne image.",
+    "promptLang": "fr",
+    "pairs": [
+      [
+        "la madre",
+        "👩"
+      ],
+      [
+        "el hijo",
+        "👦"
+      ],
+      [
+        "la hija",
+        "👧"
+      ],
+      [
+        "la abuela",
+        "👵"
+      ]
+    ],
+    "translation": "",
+    "explanation": "la madre = la mère · el hijo = le fils · la hija = la fille · la abuela = la grand-mère",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "aso-des-pelo",
+    "type": "association",
+    "theme": "descripcion",
+    "notions": [
+      "pelo"
     ],
     "level": 1,
     "label": "Associe chaque mot à son image",
@@ -78,135 +111,32 @@
     "promptLang": "fr",
     "pairs": [
       [
-        "la casa",
-        "🏠"
+        "rubio",
+        "svg:retrato-rubio-corto"
       ],
       [
-        "el pueblo",
-        "🏘️"
+        "moreno",
+        "svg:retrato-moreno-corto"
       ],
       [
-        "la ciudad",
-        "🏙️"
+        "pelirrojo",
+        "svg:retrato-pelirrojo-corto"
       ],
       [
-        "el perro",
-        "🐕"
+        "calvo",
+        "svg:retrato-calvo"
       ]
     ],
     "translation": "",
-    "explanation": "la casa = la maison · el pueblo = le village · la ciudad = la ville · el perro = le chien",
-    "source": "dq1"
+    "explanation": "rubio = blond · moreno = brun · pelirrojo = roux · calvo = chauve",
+    "source": "contenu-familia"
   },
   {
-    "id": "aso-personas",
+    "id": "aso-des-forma",
     "type": "association",
-    "theme": "vocabulario",
+    "theme": "descripcion",
     "notions": [
-      "voc-personas"
-    ],
-    "level": 2,
-    "label": "Associe chaque mot à son image",
-    "prompt": "Relie chaque mot espagnol à la bonne image.",
-    "promptLang": "fr",
-    "pairs": [
-      [
-        "la princesa",
-        "👸"
-      ],
-      [
-        "la reina",
-        "👑"
-      ],
-      [
-        "el mago",
-        "🧙"
-      ],
-      [
-        "el caballo",
-        "🐎"
-      ]
-    ],
-    "translation": "",
-    "explanation": "la princesa = la princesse · la reina = la reine · el mago = le magicien · el caballo = le cheval",
-    "source": "dulcinea"
-  },
-  {
-    "id": "aso-artes",
-    "type": "association",
-    "theme": "vocabulario",
-    "notions": [
-      "voc-objetos"
-    ],
-    "level": 2,
-    "label": "Associe chaque mot à son image",
-    "prompt": "Relie chaque mot espagnol à la bonne image.",
-    "promptLang": "fr",
-    "pairs": [
-      [
-        "el teatro",
-        "🎭"
-      ],
-      [
-        "la pintura",
-        "🎨"
-      ],
-      [
-        "la música",
-        "🎵"
-      ],
-      [
-        "la televisión",
-        "📺"
-      ],
-      [
-        "el cine",
-        "🎬"
-      ]
-    ],
-    "translation": "",
-    "explanation": "el teatro = le théâtre · la pintura = la peinture · la música = la musique · la televisión = la télévision · el cine = le cinéma",
-    "source": "dulcinea"
-  },
-  {
-    "id": "aso-mancha",
-    "type": "association",
-    "theme": "vocabulario",
-    "notions": [
-      "voc-objetos"
-    ],
-    "level": 2,
-    "label": "Associe chaque mot à son image",
-    "prompt": "Relie chaque mot espagnol à la bonne image.",
-    "promptLang": "fr",
-    "pairs": [
-      [
-        "el molino",
-        "svg:molino"
-      ],
-      [
-        "el caballo",
-        "🐎"
-      ],
-      [
-        "el queso",
-        "🧀"
-      ],
-      [
-        "el mundo",
-        "🌍"
-      ]
-    ],
-    "translation": "",
-    "explanation": "el molino = le moulin · el caballo = le cheval · el queso = le fromage · el mundo = le monde",
-    "source": "dq2"
-  },
-  {
-    "id": "aso-casa",
-    "type": "association",
-    "theme": "vocabulario",
-    "notions": [
-      "voc-objetos"
+      "pelo"
     ],
     "level": 1,
     "label": "Associe chaque mot à son image",
@@ -214,32 +144,28 @@
     "promptLang": "fr",
     "pairs": [
       [
-        "la casa",
-        "🏠"
+        "largo",
+        "svg:retrato-castano-largo"
       ],
       [
-        "el queso",
-        "🧀"
+        "corto",
+        "svg:retrato-castano-corto"
       ],
       [
-        "el mundo",
-        "🌍"
-      ],
-      [
-        "la música",
-        "🎵"
+        "rizado",
+        "svg:retrato-castano-rizado"
       ]
     ],
     "translation": "",
-    "explanation": "la casa = la maison · el queso = le fromage · el mundo = le monde · la música = la musique",
-    "source": "conjugacion"
+    "explanation": "largo = long · corto = court · rizado = frisé",
+    "source": "contenu-familia"
   },
   {
-    "id": "aso-quijote",
+    "id": "aso-des-ojos",
     "type": "association",
-    "theme": "vocabulario",
+    "theme": "descripcion",
     "notions": [
-      "voc-objetos"
+      "ojos"
     ],
     "level": 1,
     "label": "Associe chaque mot à son image",
@@ -247,32 +173,65 @@
     "promptLang": "fr",
     "pairs": [
       [
-        "el gigante",
-        "svg:gigante"
+        "azules",
+        "svg:ojos-azules"
       ],
       [
-        "el molino",
-        "svg:molino"
+        "verdes",
+        "svg:ojos-verdes"
       ],
       [
-        "el caballo",
-        "🐎"
+        "marrones",
+        "svg:ojos-marrones"
       ],
       [
-        "el escudo",
-        "🛡️"
+        "negros",
+        "svg:ojos-negros"
       ]
     ],
     "translation": "",
-    "explanation": "el gigante = le géant · el molino = le moulin · el caballo = le cheval · el escudo = le bouclier",
-    "source": "intro"
+    "explanation": "azules = bleus · verdes = verts · marrones = marron · negros = noirs",
+    "source": "contenu-familia"
   },
   {
-    "id": "aso-varios",
+    "id": "aso-des-cuerpo",
     "type": "association",
-    "theme": "vocabulario",
+    "theme": "descripcion",
     "notions": [
-      "voc-personas"
+      "estatura"
+    ],
+    "level": 1,
+    "label": "Associe chaque mot à son image",
+    "prompt": "Relie chaque mot espagnol à la bonne image.",
+    "promptLang": "fr",
+    "pairs": [
+      [
+        "alto",
+        "svg:cuerpo-alto"
+      ],
+      [
+        "bajo",
+        "svg:cuerpo-bajo"
+      ],
+      [
+        "delgado",
+        "svg:cuerpo-delgado"
+      ],
+      [
+        "gordo",
+        "svg:cuerpo-gordo"
+      ]
+    ],
+    "translation": "",
+    "explanation": "alto = grand · bajo = petit · delgado = mince · gordo = gros",
+    "source": "contenu-familia"
+  },
+  {
+    "id": "aso-des-accesorios",
+    "type": "association",
+    "theme": "descripcion",
+    "notions": [
+      "accesorios"
     ],
     "level": 2,
     "label": "Associe chaque mot à son image",
@@ -280,32 +239,32 @@
     "promptLang": "fr",
     "pairs": [
       [
-        "el perro",
-        "🐕"
+        "las gafas",
+        "svg:retrato-castano-corto-gafas"
       ],
       [
-        "la princesa",
-        "👸"
+        "la barba",
+        "svg:retrato-calvo-barba"
       ],
       [
-        "el libro",
-        "📖"
+        "el bigote",
+        "svg:retrato-moreno-corto-bigote"
       ],
       [
-        "la lanza",
-        "svg:lanza"
+        "el pelo blanco",
+        "svg:retrato-canoso-corto-mayor"
       ]
     ],
     "translation": "",
-    "explanation": "el perro = le chien · la princesa = la princesse · el libro = le livre · la lanza = la lance",
-    "source": "dq2"
+    "explanation": "las gafas = les lunettes · la barba = la barbe · el bigote = la moustache · el pelo blanco = les cheveux blancs",
+    "source": "contenu-familia"
   },
   {
-    "id": "aso-teatro",
+    "id": "aso-fam-4",
     "type": "association",
     "theme": "vocabulario",
     "notions": [
-      "voc-personas"
+      "fam-extendida"
     ],
     "level": 2,
     "label": "Associe chaque mot à son image",
@@ -313,57 +272,57 @@
     "promptLang": "fr",
     "pairs": [
       [
-        "el teatro",
-        "🎭"
+        "el tío",
+        "🧔"
       ],
       [
-        "el cine",
-        "🎬"
+        "la abuela",
+        "👵"
       ],
       [
-        "la reina",
-        "👑"
+        "el bebé",
+        "👶"
       ],
       [
-        "el mago",
-        "🧙"
+        "la madre",
+        "👩"
       ]
     ],
     "translation": "",
-    "explanation": "el teatro = le théâtre · el cine = le cinéma · la reina = la reine · el mago = le magicien",
-    "source": "dulcinea"
+    "explanation": "el tío = l’oncle (ici, avec une barbe) · la abuela = la grand-mère · el bebé = le bébé · la madre = la mère",
+    "source": "contenu-familia"
   },
   {
-    "id": "aso-ciudad",
+    "id": "aso-des-mezcla",
     "type": "association",
-    "theme": "vocabulario",
+    "theme": "descripcion",
     "notions": [
-      "voc-objetos"
+      "pelo"
     ],
-    "level": 3,
+    "level": 2,
     "label": "Associe chaque mot à son image",
     "prompt": "Relie chaque mot espagnol à la bonne image.",
     "promptLang": "fr",
     "pairs": [
       [
-        "la ciudad",
-        "🏙️"
+        "rubio y largo",
+        "svg:retrato-rubio-largo"
       ],
       [
-        "el pueblo",
-        "🏘️"
+        "moreno y rizado",
+        "svg:retrato-moreno-rizado"
       ],
       [
-        "la pintura",
-        "🎨"
+        "pelirrojo y corto",
+        "svg:retrato-pelirrojo-corto"
       ],
       [
-        "la televisión",
-        "📺"
+        "blanco y corto",
+        "svg:retrato-canoso-corto-mayor"
       ]
     ],
     "translation": "",
-    "explanation": "la ciudad = la ville · el pueblo = le village · la pintura = la peinture · la televisión = la télévision",
-    "source": "dq1"
+    "explanation": "rubio y largo = blonds et longs · moreno y rizado = bruns et frisés · pelirrojo y corto = roux et courts · blanco y corto = blancs et courts",
+    "source": "contenu-familia"
   }
 ]

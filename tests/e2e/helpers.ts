@@ -65,7 +65,7 @@ export async function answerCurrent(page: Page, data: ReturnType<typeof loadBank
       const target = wrong ? items[(i + 1) % items.length] : it;
       let cell = target.row && target.col ? `${target.row}|${target.col}` : null;
       if (!cell) {
-        cell = [...free].find(c => c.endsWith(`|${target.col}`)) ?? [...free][0];
+        cell = [...free].find(c => (!target.row || c.startsWith(`${target.row}|`)) && (!target.col || c.endsWith(`|${target.col}`))) ?? [...free][0];
         free.delete(cell);
       }
       const es = data.scenes.objects.find(o => o.id === it.object)!.es;

@@ -309,3 +309,14 @@ Pour chacune, ma recommandation. Un « oui à tout » suffit.
 - **Le choix est rangé dans la partie** : il survit à la sauvegarde et à un changement d'options en cours de partie. Il s'applique partout où le moteur tire une question (combats, jefes, rencontres, coffres).
 - **Les páginas perdidas restent** : l'échauffement de début de partie repose les questions ratées, quel que soit le thème choisi.
 - Non fait : choisir par notion (ex. « les mots interrogatifs ») plutôt que par thème. C'est possible, mais demande de changer le tirage des questions.
+
+## 14. Étape 4 : la séquence « La familia » remplace « Presentarse con Don Quijote »
+
+- **Demande du professeur** : changer tout le contenu pour une séquence sur la famille (présentation de la famille, vocabulaire de la famille, description physique, *ser / tener / llevar*, cheveux, yeux, taille, corpulence).
+- **Choix du professeur** : pas de documents fournis (contenu rédigé pour le jeu, entièrement listé dans `A_VERIFIER.md`) ; même dépôt et même adresse ; univers de don Quijote gardé (combat, ennemis, objets, décors, personnages).
+- **Quatre thèmes** : *La familia* (`vocabulario`), *Descripción física* (`descripcion`), *Ser, tener, llevar* (`conjugacion`), *Presentar a la familia* (`presentar`). El Gigante pose désormais une question sur trois sur la présentation de la famille ; la phase « ¿Quién eres? » du Mago demande de présenter sa famille.
+- **Banque** : 323 questions, 7 types (244 QCM, 11 écrits, 23 écoutes, 15 vrai/faux, 10 phrases à ordonner, 10 associations, 10 scènes).
+- **Portraits dessinés** (`src/ui/figures.ts`) : un portrait se décrit par des mots-clés (`svg:retrato-rubio-largo-gafas`) ; aussi les yeux en gros plan et des silhouettes à côté d'une porte pour la taille et la corpulence. Ils s'affichent dans l'énoncé (« ¿Cómo es esta persona? »), dans les associations et les vrai/faux, avec une description française pour les lecteurs d'écran. Le validateur distingue deux questions de même énoncé et d'image différente.
+- **Scène « árbol genealógico »** : trois générations ; l'élève place la famille de Lucía d'après des phrases (*Lola es la madre de Ana. Luis es el hijo de Ana.*).
+- **Rencontres** réécrites sur la famille (l'enfant qui cherche sa mère décrite, le portrait de famille, le mariage du village…), avec les mêmes effets.
+- **Tests** : tests propres à la séquence (`tests/familia.test.ts`) ; les tests génériques ne dépendent plus d'identifiants ou de questions désactivées de la banque.

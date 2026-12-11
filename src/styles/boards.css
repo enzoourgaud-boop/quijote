@@ -67,6 +67,13 @@
 .decor-mancha .decor-fondo::before { content: 'El pueblo de don Quijote'; left: 2%; }
 .decor-mancha .decor-fondo::after { content: 'El Toboso'; left: 52%; }
 .decor-mancha .celdas { inset: 14% 2% 3%; }
+/* arbre généalogique : trois générations, de haut en bas */
+.decor-arbol .decor-fondo { background: linear-gradient(#e9a23b 0 33.2%, var(--tinta) 33.2% 33.6%, #d9b45a 33.6% 66.4%, var(--tinta) 66.4% 66.8%, #f2d16b 66.8%); }
+.decor-arbol .decor-fondo::before { content: 'Los abuelos'; position: absolute; top: 1%; left: 2%; }
+.decor-arbol .decor-fondo::after { content: 'Los padres y los tíos'; position: absolute; top: 34.5%; left: 2%; }
+.decor-arbol::after { content: 'Los hijos y los primos'; position: absolute; top: 67.8%; left: 2%; z-index: 1; pointer-events: none; }
+.decor-arbol .decor-fondo::before, .decor-arbol .decor-fondo::after, .decor-arbol::after { width: 27%; font: 700 clamp(.72rem, 2.3vw, .95rem) var(--body); color: var(--tinta); }
+.decor-arbol .celdas { inset: 6% 2% 2% 30%; }
 .celda { position: relative; display: grid; place-items: end center; padding-bottom: 6%; border: 2px dashed transparent; border-radius: 10px; background: transparent; font-size: 1rem; }
 button.celda { border-color: rgba(255, 241, 220, .35); cursor: pointer; }
 button.celda:hover, .celda.sobre { border-color: var(--turquesa); background: rgba(34, 209, 198, .15); }

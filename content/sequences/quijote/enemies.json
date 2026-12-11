@@ -276,7 +276,7 @@
     "traits": [
       "juicio"
     ],
-    "focusTheme": "personajes",
+    "focusTheme": "descripcion",
     "pattern": "cycle",
     "intents": [
       {
@@ -416,7 +416,7 @@
         ],
         "abanico": 4,
         "themes": [
-          "personajes",
+          "descripcion",
           "vocabulario"
         ],
         "intents": [
@@ -441,7 +441,7 @@
           "vanidad"
         ],
         "themes": [
-          "identidad"
+          "presentar"
         ],
         "intents": [
           {
@@ -455,7 +455,7 @@
             "value": 4
           }
         ],
-        "message": "El Mago te demande qui tu es : présente-toi ! Chaque erreur lui rend 1 PV."
+        "message": "El Mago te demande de présenter ta famille ! Chaque erreur lui rend 1 PV."
       },
       {
         "name": "La realidad",

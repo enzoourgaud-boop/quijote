@@ -45,6 +45,7 @@ a { color: var(--turquesa); }
 }
 .horizonte-molinos img { position: absolute; bottom: 8px; height: calc(56px * var(--t, 1)); transform: translateX(-50%); animation: viento 5s ease-in-out infinite; animation-delay: var(--d, 0s); transform-origin: bottom center; }
 .figura { width: 1em; height: 1em; vertical-align: -.12em; }
+.imagen .figura { width: 1.4em; height: 1.4em; }
 @keyframes viento { 0%, 100% { transform: translateX(-50%) rotate(-1.5deg); } 50% { transform: translateX(-50%) rotate(1.5deg); } }
 
 /* ---------- boutons ---------- */
@@ -277,3 +278,5 @@ a { color: var(--turquesa); }
   .sala { width: 46px; height: 46px; font-size: 1.35rem; }
   .sala.boss { width: 64px; height: 64px; font-size: 2rem; }
 }
+/* portrait à décrire dans l'énoncé */
+.enun .figura-enun { display: block; width: clamp(72px, 14vw, 112px); height: auto; margin: 0 0 6px; border-radius: 12px; background: var(--papel); }
