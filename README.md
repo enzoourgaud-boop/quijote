@@ -11,7 +11,7 @@ Un jeu vidéo pour réviser l'espagnol en 5e (niveau A1) sur la séquence **« L
 
 Le jeu reprend le moteur d'*El Camino de Cempasúchil* (même fonctionnement, mêmes règles de combat). Seuls changent le contenu, l'univers et les visuels.
 
-> **Où en est le projet.** Étapes 1 à 3 (le jeu, la partie courte, le choix des thèmes) en ligne. Étape 4 (la séquence « La familia » remplace « Presentarse con Don Quijote ») sur la branche `etape-4-familia`, captures dans [`docs/etape-4/`](docs/etape-4/). Points à valider : [`docs/A_VERIFIER.md`](docs/A_VERIFIER.md).
+> **Où en est le projet.** Étapes 1 à 4 validées et en ligne : le jeu, la partie courte, le choix des thèmes, et la séquence « La familia » (qui a remplacé « Presentarse con Don Quijote »). Captures dans `docs/etape-1/` à `docs/etape-4/`. Points à relire : [`docs/A_VERIFIER.md`](docs/A_VERIFIER.md).
 
 ---
 
