@@ -29,6 +29,20 @@ describe('salles hors combat', () => {
     expect(g.upgradable()).not.toContain('fijate');
   });
 
+  it('En casa : on peut toujours repartir, même avec la vie pleine et rien à améliorer', () => {
+    const g = Game.newRun(content(), S, 'REPOS-PLEIN');
+    g.state.inv = {};
+    g.state.hp = g.state.maxHp;
+    const rest = g.state.map.nodes.find(n => n.type === 'rest')!;
+    g.state.node = g.state.map.nodes.find(n => n.next.includes(rest.id))!.id;
+    expect(g.choose(rest.id)).toBe(true);
+    expect(g.state.screen).toBe('rest');
+    expect(g.upgradable()).toEqual([]);
+    g.restLeave();
+    expect(g.state.screen).toBe('map');
+    expect(g.state.node).toBe(rest.id);
+  });
+
   it('Queso+ soigne davantage', () => {
     const g = Game.newRun(content(), S, 'UP-1');
     g.state.inv.queso = 2;

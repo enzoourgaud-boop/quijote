@@ -1303,6 +1303,14 @@ export class Game {
     this.commit();
   }
 
+  /** Repartir sans se reposer : toujours possible (sinon, vie pleine et rien à améliorer = case bloquante). */
+  restLeave() {
+    const s = this.state;
+    if (s.screen !== 'rest' || !s.rest || s.rest.result) return;
+    this.toMap();
+    this.commit();
+  }
+
   restUpgrade(id: string) {
     const s = this.state;
     if (s.screen !== 'rest' || !s.rest || s.rest.result || !this.upgradable().includes(id)) return;

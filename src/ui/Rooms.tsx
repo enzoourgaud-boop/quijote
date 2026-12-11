@@ -222,6 +222,11 @@ export function RestScreen({ game }: { game: Game }) {
             <span class="nm">Améliorer une aide</span>
             <span class="ds">{up.length ? 'Une de tes aides devient plus puissante pour le reste de la partie.' : 'Aucune aide à améliorer.'}</span>
           </button>
+          <button class="item" onClick={() => game.restLeave()}>
+            <span class="ico" aria-hidden="true">🚶</span>
+            <span class="nm">Repartir</span>
+            <span class="ds">Reprendre le chemin sans t’arrêter.</span>
+          </button>
         </div>
       )}
       {!s.rest!.result && choosing && (
